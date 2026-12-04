@@ -3,132 +3,85 @@
 Scanning 50 symbols (40 from market discovery)
 AAPL   news +0.00   -1.17%  vol 0.7x  no signal
 MSFT   news +0.27   -1.98%  vol 0.7x  no signal
-NVDA   news -0.37   -0.76%  vol 0.7x  bearish  conv 0.23
+NVDA   news -0.36   -0.76%  vol 0.7x  bearish  conv 0.22
 AMZN   news +0.00   -1.41%  vol 0.7x  no signal
 GOOGL  news +0.17   +0.03%  vol 0.7x  no signal
 META   news -0.09   -2.91%  vol 0.6x  no signal
 TSLA   news +0.06   +0.04%  vol 0.7x  no signal
-AMD    news +0.33   +7.14%  vol 0.6x  no signal
+AMD    news +0.24   +7.14%  vol 0.6x  no signal
 NFLX   news +0.00   -0.70%  vol 0.9x  no signal
 PLTR   news +0.00   -1.13%  vol 0.7x  no signal
-AI     news -0.71  -34.46%  vol 7.9x  bearish  conv 0.80  <- candidate
-NTSK   news +0.79  +30.76%  vol 4.2x  bullish  conv 0.86  <- candidate
+AI     news -0.17  -34.46%  vol 7.9x  no signal
+NTSK   news +0.70  +30.76%  vol 4.2x  bullish  conv 0.81  <- candidate
 VSXY   news -0.29  -28.32%  vol 8.4x  no signal
 QNT    news +0.20  +27.64%  vol 4.1x  no signal
-BLBD   news -0.55  -24.22%  vol 12.8x  bearish  conv 0.71  <- candidate
-IONQ   news +0.74  +20.32%  vol 3.4x  bullish  conv 0.76  <- candidate
-ASST   news -0.17  -19.88%  vol 3.9x  no signal
-BIIB   news +0.50  +18.71%  vol 5.3x  bullish  conv 0.69  <- candidate
-FFIV   news +0.98  +18.14%  vol 3.5x  bullish  conv 0.97  <- candidate
+BLBD   news -0.54  -24.22%  vol 12.8x  bearish  conv 0.70  <- candidate
+IONQ   news +0.92  +20.32%  vol 3.4x  bullish  conv 0.87  <- candidate
+ASST   news -0.24  -19.88%  vol 3.9x  no signal
+BIIB   news +0.49  +18.71%  vol 5.3x  bullish  conv 0.69  <- candidate
+FFIV   news +0.99  +18.14%  vol 3.5x  bullish  conv 0.98  <- candidate
 LSCC   news +0.29  +18.09%  vol 4.2x  no signal
-RSI    news +0.45  +17.90%  vol 2.1x  bullish  conv 0.65  <- candidate
-SAIL   news +0.33  +17.65%  vol 2.1x  no signal
+RSI    news +0.31  +17.90%  vol 2.1x  no signal
+SAIL   news +0.45  +17.65%  vol 2.1x  bullish  conv 0.64  <- candidate
 RBRK   news +0.20  +16.40%  vol 1.9x  no signal
-RGTI   news +0.17  +16.12%  vol 3.1x  no signal
+RGTI   news +0.07  +16.12%  vol 3.1x  no signal
 DXCM   news -0.34  -15.92%  vol 4.6x  no signal
-MSTR   news -0.79  -15.49%  vol 4.2x  bearish  conv 0.82  <- candidate
-QLYS   news +0.34  +15.37%  vol 1.3x  no signal
+MSTR   news -0.87  -15.49%  vol 4.2x  bearish  conv 0.86  <- candidate
+QLYS   news +0.33  +15.37%  vol 1.3x  no signal
 ZS     news +0.08  +14.27%  vol 1.8x  no signal
-PANW   news +0.32  +14.17%  vol 2.4x  no signal
-QBTS   news +0.19  +13.43%  vol 3.1x  no signal
+PANW   news +0.21  +14.17%  vol 2.4x  no signal
+QBTS   news +0.11  +13.43%  vol 3.1x  no signal
 CRWD   news +0.41  +13.53%  vol 1.9x  bullish  conv 0.58  <- candidate
-NET    news +0.36  +13.23%  vol 2.3x  bullish  conv 0.53  <- candidate
-SAIC   news +0.89  +12.78%  vol 4.2x  bullish  conv 0.92  <- candidate
+NET    news +0.47  +13.23%  vol 2.3x  bullish  conv 0.60  <- candidate
+SAIC   news +0.96  +12.78%  vol 4.2x  bullish  conv 0.96  <- candidate
 BLSH   news +0.00  -12.66%  vol 1.8x  no signal
-SNDK   news +0.65  +12.27%  vol 1.2x  bullish  conv 0.52  <- candidate
+SNDK   news +0.64  +12.27%  vol 1.2x  bullish  conv 0.51  <- candidate
 NBIS   news +0.19  +12.25%  vol 0.9x  no signal
-TENB   news +0.47  +12.19%  vol 2.7x  bullish  conv 0.60  <- candidate
+TENB   news +0.52  +12.19%  vol 2.7x  bullish  conv 0.62  <- candidate
 QUBT   news +0.09  +11.89%  vol 3.3x  no signal
 URGN   news +0.00  -11.64%  vol 2.0x  no signal
 HRL    news -0.42  -11.60%  vol 4.2x  bearish  conv 0.63  <- candidate
   (FFIV already alerted bullish within 12h; skipping)
   (SAIC already alerted bullish within 12h; skipping)
-  (NTSK already alerted bullish within 12h; skipping)
-  (MSTR already alerted bearish within 12h; skipping)
-  (AI bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
   (IONQ already alerted bullish within 12h; skipping)
+  (MSTR already alerted bearish within 12h; skipping)
+  (NTSK already alerted bullish within 12h; skipping)
   (BLBD bearish but no liquid put within 10% of the price under $600; nothing tradable in a cash account, skipping)
+  (BIIB already alerted bullish within 12h; skipping)
 
 ======================================================================
-BIIB ▲ BULLISH  conviction 0.69  (news +0.50)
+SAIL ▲ BULLISH  conviction 0.64  (news +0.45)
 Found via: market mover
-Price $308.25 (+18.7% today, +4.3σ; 5d +17.9%), volume 5.3x normal
+Price $27.46 (+17.7% today, +3.4σ; 5d +20.1%), volume 2.1x normal
 News:
-  [+0.25 price up (news follows price)] Biogen Inc (BIIB) Shares Surge 18.7% -- What GF Score of 70 Tells Investors - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmFnR0JMaXQzS0lzeXNKcTc0MnVnZ1V0WEo0OUcxYkRMMmZGSms0Y3ktNmdSbHpFNXpkRzdvbkhUc1NFRDJ0UTBDazREejc2YzBDOXhwbWhmbV9RRUdmb05Lc2wwR0xQYjIwYmQxQWIwc1VwV2IzdGliSDMzUEpVSGNIVEZSWWlmaWlFcWlEc2xkZGZLeDZQSnQwbFdQUTFRRjVUbENCY0NHU0U?oc=5
-  [+0.25 price up (news follows price)] Biogen (BIIB) Valuation Check: Is the 18.7% Surge Justified? - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmVFTVllMFU2THNERVVPcU1NX0M2Zy04RGlyVDJXamlHMjhNWVF2d2RLSnhrZGF5VUdmMFp0MVJld200UW1rcHh1OEp3ZkpJcW5nT2hUXzFORXVBNWQ1SmdhMGRzMTFGdVRROVZ0RmlXZm4ycEt0TVl1Z3VJVXhjaDZ1NU53aE1MS214RzRtbWJkSTBXV0taSQ?oc=5
-  [+0.25 price up (news follows price)] Biogen (NASDAQ:BIIB) Rallies 15% as Litifilimab Wins in Phase 3 AMETHYST Skin Lupus Study - kalkine.ca (kalkine.ca)
-    https://news.google.com/rss/articles/CBMivAFBVV95cUxOLS05OFd6cE5kYkt0VmY5bnRJZkpNQkdPSlFHVWctUVcwQUx5bzVvTnlIajN2dTVuWGpyY1YxZUlUS1NyQnVrNXRhZjJaSTJWSHEwR1NVNWpRN2ItSnhzZTQ5RHVyXzl1MmRkbUVpUnIyajNmdG1wSGRocVNkTUExcUk4ZUZRUFN4dnE3Rlp4R3dhN3BibVNydm1fcXNBVUN0cjJzZk5xbUhrT3BOTUxIOHVSWUduX2ttNU5MSQ?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-
-======================================================================
-RSI ▲ BULLISH  conviction 0.65  (news +0.45)
-Found via: market mover
-Price $12.91 (+17.9% today, +3.9σ; 5d +11.1%), volume 2.1x normal
-News:
-  [+0.50 upgrade] RSI Upgraded by JP Morgan to Overweight, Price Target Held at $18 - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDZrUExSMjR5SXBodEFXcE5jRkZJUThwdWVuZWtoMDVDUlVuREpueFJ5WUlJOU1DUXpNeTRLbzBTczBfU1cyems0R3NsZUd0ZmY0YWVWZ2N5TzRRTWdJSWZMakhNcHhlRU8zUkJvcW5mT2RwVHhYWHFkZ0d0S0M1eFQ1SFpoX20yMlVGalVuMG81UnhOODZyMGVRQXZ1MzZuYVJMeA?oc=5
-  [+0.50 upgrade] JPMorgan Chase & Co. Upgrades Rush Street Interactive (NYSE:RSI) to "Overweight" - MarketBeat (MarketBeat)
-    https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVFQ0S2toTnl0VHpmcnFNT1lnOVNVOTdBOFQ3TlFBU3JLNWo0VzVsLUpQTk13aDZaREZHVHE0c2tmamlHY2NCcUxpUlFVMXAwWXNNam1XdV80TkRtbGV0RXhYak9CU1lBNGdacmFqR0lnajRKbUF6YVZFR0FuUEoySEZQd2p1X1AwVWw5cjcwZllQV3hjOXkwT0ZFRHFiUFpFTmZ3ZXpjNVRMSmVPZE9MWDY5bFZQN1JqMkxBb1Ryc0JhQ3pIZmJmdGZQemViOHRS?oc=5
-  [+0.50 upgrade] Rush Street Interactive upgraded by Analyst with a new price target - Quantisnow (Quantisnow)
-    https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXpTem90ZFBqelQ5MUZzWjBrQUtjakZfclpKclBLMHFWbkVsX1VyeE0wWk1MUzg2MTVoVGF5RXpLcDdwWkR6WXlucUgwWDY4X1lRVlJCUXFURGE1aEhpNUFKNzdibDdCUzB2SDdFQjFJNTl6eEFnNmtnMVo4bGgwSjNJUUd2OGpTUW9DYThLWU5WclpSdUt1dlZRQnpIR1BTOXFUZ2FR?oc=5
+  [+0.25 price up (news follows price)] SailPoint, Inc. (SAIL) Soars 17.7%: Is Further Upside Left in the Stock? - Yahoo Finance (Yahoo Finance)
+    https://news.google.com/rss/articles/CBMilwFBVV95cUxQWW4ybEhEeU8xOTEyeTVzOXB2RlZ0WG5SamtEWU9IdllZUllOWkUtanVWZmJ6NXNoUjJ1UFhEMGhBVTZnVG1fOFlGVjNxaDhHbEdSanh4VVVXX1dBWVQzX0dpTGkyanQ2bERqTkF6ajkwYmNwMmQwSDVPT2xVNDNaTWphczA3QkVDMWt6ZENBTEdNa0lCT2hV?oc=5
+  [+0.25 price up (news follows price)] SailPoint Soars 13% as Cybersecurity Stocks Rally on Post-Quantum Push: Cloudflare CEO Says “It Is Urgent” - TIKR.com (TIKR.com)
+    https://news.google.com/rss/articles/CBMixwFBVV95cUxQemdMOFZrVFo3eUVZcTVzWUk5SVQ3MDMzSFFhX1ZncmdCUXN1OHZKVjUwTFhlTEJDX2FJdkhyYXl0VGJtNnNjX3gyNGhNeEgwdWRSVzNPT0ppc0xZRWZTeWhiUjctNHAzS3ZvQ1dDRkFPMjJsZGJLVlZ0N2hSbUkzRndtOFhxYTBQaG16Z0ZLTjN1VFhLWkFmMkZ5Y0g4cUVOb19FTVpQeW5BWU9FandCNk1RZ1NwSGlkekpYOWlBRVh2bWNDUmJJ?oc=5
+  [+0.25 price up (news follows price)] SailPoint (NASDAQ:SAIL) Stock: Shares Advance 15% in Security Sector Rally as December 8 Results Approach - Kalkine (Kalkine)
+    https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXZpcmlkNDE4NXVDWElUVGdQVWt2ZTREenNUN1RERHFOcUJjbWNBUDViY3VDSnVmaHpVa0VzMzJ4OGVaLUhRNzA1cjE4MVc5OGh0UzFtZmtRTW5IS3dWN21wcTluREpKT3lCYnQ1TzRpTF9rdXViM0xnemxoemxNMFpxZG5aUG1Qc0pmdmJZZjItMkhHblVmcVc0ZDR1eFhMMU9JTklCOWRDRkg3dm9JRnpjZkxkajZGdjhnaDFPRVNZQU5PVjItb08zSG1aaENqTnhqYjZB?oc=5
 Idea: Buy calls (or shares).
   (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
 Screen, not advice. Check the news yourself before trading.
 ======================================================================
   (HRL bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
+  (TENB already alerted bullish within 12h; skipping)
+  (NET already alerted bullish within 12h; skipping)
+  (CRWD already alerted bullish within 12h; skipping)
 
 ======================================================================
-TENB ▲ BULLISH  conviction 0.60  (news +0.47)
+SNDK ▲ BULLISH  conviction 0.51  (news +0.64)
 Found via: market mover
-Price $55.97 (+12.2% today, +2.1σ; 5d +22.5%), volume 2.7x normal
+Price $101.12 (+12.3% today, +1.2σ; 5d +37.4%), volume 1.2x normal
 News:
-  [+0.80 guidance raise] Tenable (NASDAQ:TENB) Stock: 13% Surge as Post-Quantum Cryptography Advisory Lifts Cybersecurity and Guidance Rises - Kalkine (Kalkine)
-    https://news.google.com/rss/articles/CBMi4wFBVV95cUxOODgtb0tPSVltV2wtbmJ2M3lieXRVVmpXY1NrWHU2UzlmQ3Z1VmJaclhXUEdST2p5NEFRX3dFejlJYnJwaWcwTkxyZnlqVUVSTmxNOTZRNy1kSF9sWUY0cEZjajVUT0c4OHJnbTlMVkxzOVBQc2RCTkFXS1pHVVNwaU8xeVg0MmlQU1F1anZMMkJVOWR6al8tWnZpZzhCbnZBZVdLaEJnU3hLYnRZTXYtZk95OVBHam14THQxQ0NkZklNSFdXRG5PcDdvbjktV0ozZU9GSVJ4bGMySGRfRGg0aW1JQQ?oc=5
-  [+0.25 price up (news follows price)] Is Tenable Holdings Inc (TENB) Overvalued After 12.2% Rally? GF Value Says Overvalued - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcDl5NWZMM2Q4c0ZvZE53cldIeTlNT1FMZy1xM0c3R3JoZ2JHYnNIbDY4Um9EYWhaUEp1QnlDWUJKVXNUX25TQVdoMWRaaWZ2MUhkeUcwdHRhRDlxZGthLXVQVXJWVFVCcXFPbWhPTUM3MnJHVlZfU25RS2s1TjdvMldQWE9WNEtacUIwU2puVUdfVUt4b3ZkcDFtV0QxRkh0SFBPMW5MVllHWGFMNzVTMF9LUzZfYzNNTlhv?oc=5
-  [+0.25 price up (news follows price)] Tenable Holdings (TENB) Stock Surges 62% in Three Months: Is the Cybersecurity Firm Significantly Overvalued? - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVFlUY2FBcFpTVlI5WDFQTkhLOXFacXBGMVN5alk4aXpaVVd5UlFUZFVvSkswbTFCOVYxSmd0VXRDaEdLdTF1bDBCR0xYQ1ZxcThCcUhBMmZZcGhlck1nX3NkX0hRcWtUbXhQNFhCWEpWVFZwRXpIenB4eDdKemRxdUFCRUVtTGdQODJsRmFwS29ESEgyMFN2aDBWMzEycWtheTVBdTMzRndXa1hRVEdxUTVtMXFBUDE3ZGlMX0NFMTZaQWZ0UnhGWTJzN0FUR3QxbHE5UHlxVlRjM0U?oc=5
+  [+0.25 price up (news follows price)] SNDK Stock Surges 12.27% to $101.12 - JournalArta (JournalArta)
+    https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ25reF9aRXl0QWo4UUQyQk9yZmE5SVhaS0k4M3ZDNm11dF8yVGI5ZV92dlJuVjkzUUh6bTUwSGgzV19lMjhmd1VDOXlXUmVHUlg1bEJrQW95V1ZTdElUTnJtbkF2UkYzTHZTMDQ4SHRQQjdONVFLQTk5UzN2OXk1dkNPd1hJQm84QlhNVnk1Y1k5dUNrdjVB?oc=5
+  [+0.50 upgrade] SA analyst upgrades/downgrades: MSFT, SNDK, ARM, HPE (HPE:NYSE) - Seeking Alpha (Seeking Alpha)
+    https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHVjNlBpU0d5VHl5QVkyM1ZlYUZWV2dtVTJ6V01vRXFDTWo4WkMxQm02YXFwMEpUcmdrNXpxZjhYQTUzV0Q2amU3cFUzYXZid19sSzVfd0JOdXItR093LXZTMzFWaGh0VnNjZzFxT0ZFOU90cTdhOHE2dXlLVkEyT0pTcFdoRjgwQVk3NXRn?oc=5
+  [+0.50 upgrade] SA analyst upgrades/downgrades: MSFT, SNDK, ARM, HPE - TradingView (TradingView)
+    https://news.google.com/rss/articles/CBMisAFBVV95cUxQUTZidkdaSnpRX2o3eUpwQmNkLXYweVZiVjBEWWl2OEVjS1lDejZWME1kZmZHWmNwU1c1MkF4WFZDMXNURnFEY3JOTzdTOGFzNm80NU9iSGNwYVpaRFFOV1ZJLUhRZjdBdm5UTGFuRzFTR0QzQkJRLWM2UEhseUNjdzZqTXExZ3Q1TFZ2Q21KUXU4VENGUUYyLWNwYXR0d3RVc0pkTWVIUjBpWVp4Z1lReQ?oc=5
 Idea: Buy calls (or shares).
-  CALL 55 exp 2027-01-15 (42d) ~$5.70 ($570/contract), bid/ask spread 14.0%, OI 1437, IV 67.4%
-  Breakeven at expiry $60.70 = +8.5% from here. Max loss: the full premium.
+  (no option suggestion: no liquid call within 10% of the price under $600 (cheapest $740))
 Screen, not advice. Check the news yourself before trading.
 ======================================================================
-
-======================================================================
-CRWD ▲ BULLISH  conviction 0.58  (news +0.41)
-Found via: market mover
-Price $271.62 (+13.5% today, +2.5σ; 5d +29.8%), volume 1.9x normal
-News:
-  [+0.50 upgrade] CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. - Barchart.com (Barchart.com)
-    https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeV9ENUxGdDYtMG81b1pUc1lkekh4VVZCZTBTMkJiX3YtaFlLVnNrTWdZaDl3VUcxMzh2R2xzeEh1bGl5RGZmWHJGYWdpWUg1Q1JGMmNwVXB6b0NjTFFDemtzM0JLUU9IYUtQUlFKaEw3RkhrcmNqODZ6ZXhUekY5cUV3MjVGZE9QQjAxX3Vtb2hua3JDOER4MWlWT2JDWDNzbF9UOEZVUkhjcVBmR0lmUFVWcTdEX0VUaWdRSVJxRWtYTGlSamM0OWNydDNmMjB2ZEJ0Y1JESFMtUTZWNk5DcXFZZVJQMHVYXzRwR3dwVDFjdVVJbE1GZkctd0dIQWc?oc=5
-  [+0.50 upgrade] Cybersecurity, quantum stocks climb as tech firms urge encryption upgrades (CRWD:NASDAQ) - Seeking Alpha (Seeking Alpha)
-    https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUlNMEdDbHpzcWFNSVBJRkpLMUdIeWRQM1M5dnBHWXFybGxZNFpiSkhOZUk5dS13UmdWNzVSZUpxZlczVk5JZzh2N2I5ck1yQVJYdXZDS0FHZE12UjFrYVd5d1hNVFlUYkRfUURuR0pjWUpwSmhORDZCSkdLYTM1STFvZmVaRC1wRlplNjJKVkhvV1VCRUZXMHpqWlMwOHNTMERKTFRxdUNuOW8tVHF3Yg?oc=5
-  [+0.25 price up (news follows price)] CrowdStrike (NASDAQ:CRWD) Stock Jumps 8% Pre-Market Today as Cybersecurity Names Rally on an Encryption Warning - kalkine.com (kalkine.com)
-    https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY0ZqbnRRdW5PZXZrQ05OYzlKbHl0enN5aUs0YjhySWI2ZDJjSFFWX1RGeWV1cE9XN0RRN01FeVVKWUs2TU5jVHNiUDBSQ2JlcTFtS0s2OTZDLTB2Z0xEajNmSGg3VmxabEtYRnJhZDNHLUhsQlRRRUliUTRxVzFxVlhxcTdOZnpfN3JxUTJrMWxkWW54d3Bqc0Q3MV9hSlhoNDNoN0piYk41azJSTWZPc0Y3R2JYTTlXS0hkQ3dEcXBXUlNaZlZHanJUNkNnVUwxZjhsYWxlVmNfV1E?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: no liquid call within 10% of the price under $600)
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-
-======================================================================
-NET ▲ BULLISH  conviction 0.53  (news +0.36)
-Found via: market mover
-Price $373.65 (+13.2% today, +2.1σ; 5d +31.9%), volume 2.3x normal
-News:
-  [+0.50 upgrade] Cloudflare (NET) Stock Pops 9% as CEO Prince Pushes "Post-AI" Encryption Upgrade - Blockonomi (Blockonomi)
-    https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmt2N2RWbzdELUxCdmt5ang4M1JKdjVXeHZobzNYME5TMTc5bi1KMUtmU3FILUExeU13MkkzZElwRnNIeFNYRFFxRndBUUdqNlQ1RTNCbXFjU05CSFBxMDVudVNaUnM4ZlRHNG5PNFp2Ul9pTFZtQm9oZjFKZGduZGN4NnkwbjBCTXEyS21HTE9YLVpQZnJYMUM0dmJMVy1y?oc=5
-  [+0.25 price up (news follows price)] Cloudflare (NYSE:NET) Stock: NSA Post-Quantum Push Fuels 17% Surge Alongside 39% Sales Growth - Kalkine (Kalkine)
-    https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVk1YmJsVU9sSzlVb1dGNFFyZGlmTE1FOGVQSXV0bTllcWlIY0V0aVN5M21wTkVpT2t2ZE43cTlsdDhGZ3E0NURlWUZrQUM4bFBKMzBQTTlOS2dsX3lHOXlDdl9XVzZvaEVDRGNKaHJYUENGUDJRNmJZMlk0ZGtiblNNZC1PWi1xc3BmTG5UWGV6VGg1WmZTMEgyMWh1TTkxRER5RnNPUTNPcWhLRm9CdkFRZUQzMmFmXzJLdGpjS21VV240?oc=5
-  [+0.25 price up (news follows price)] Cloudflare (NET) Stock Jumps 17.4% to Record High on Federal Encryption Push - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjZnZUNQRFh0eGxZTEpWUUZzejVBV1JhaUl2TlQwTGpkTGY2Ql85MWpadGhBZG80dWJRVDFOV0lORFJtUEtpNXByM0V1SmF1SzN5X2NhTVZGYzBPSW1YWF8zNF9RbzlHUVFoOXJuR01zQlB4bS04QWphZ19DZDFQbnFiLVNMSl9mMUs4NlYzTHZzd0dwck51ZTlTbWhVTW9uU3gzQmtiTTh2TGE1MUdyZw?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: no liquid call within 10% of the price under $600 (cheapest $1825))
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-  (alert cap 5 reached; SNDK not sent)
-Done: 14 candidates, 5 alerts sent.
+Done: 13 candidates, 2 alerts sent.
