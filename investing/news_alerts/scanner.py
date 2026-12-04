@@ -670,35 +670,65 @@ def market_open(now=None):
     n = (now or datetime.now(NY)).astimezone(NY)
     return n.weekday() < 5 and (9, 15) <= (n.hour, n.minute) < (16, 15)  # includes a little pre/post buffer
 
+def fetch_price(http, sym):
+    """Latest trade price (one Nasdaq call; includes pre/after-market trades)."""
+    p = num((http.nasdaq(sym, "info").get("primaryData") or {}).get("lastSalePrice"))
+    if p <= 0:
+        raise ValueError("no price")
+    return p
+
+def outcomes(log_path, http=None):
+    """Each logged alert with the price then, the price now and whether the stock moved the predicted way."""
+    if not Path(log_path).exists():
+        return []
+    http, cache, out = http or Http(), {}, []
+    now = datetime.now(timezone.utc)
+    for r in csv.DictReader(open(log_path)):
+        sym = r["symbol"]
+        try:
+            if sym not in cache:
+                cache[sym] = fetch_price(http, sym); time.sleep(0.15)
+            now_p, then_p = cache[sym], float(r["price"])
+        except Exception as e:
+            print(f"  could not price {sym}: {e}", file=sys.stderr); continue
+        move = (now_p / then_p - 1) * 100
+        signed = move if r["direction"] == "bullish" else -move
+        at = datetime.strptime(r["time_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        out.append({"alerted_at": r["time_utc"], "date": at.astimezone(NY).strftime("%Y-%m-%d"),
+                    "days_since": round((now - at).total_seconds() / 86400, 1), "symbol": sym,
+                    "direction": r["direction"], "conviction": float(r["conviction"]),
+                    "price_then": then_p, "price_now": round(now_p, 2), "move_pct": round(move, 2),
+                    "move_in_favor_pct": round(signed, 2), "right": "yes" if signed > 0 else "no",
+                    "contract": r.get("contract") or "", "option_price_then": float(r["option_mid"]) if r.get("option_mid") else None,
+                    "headline": r.get("top_headline") or ""})
+    return out
+
+def write_outcomes_json(log_path, out_path, http=None):
+    rows = outcomes(log_path, http)
+    meta = [{"label": "Made by", "value": "scanner.py (outcomes) in GitHub Actions"},
+            {"label": "Prices", "value": "Nasdaq last trade at the time of the run"},
+            {"label": "Generated", "value": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}]
+    Path(out_path).write_text(json.dumps({"rows": rows, "meta": meta}, indent=1))
+    return rows
+
 def cmd_review(log_path):
     """For each logged alert, compare the price then with now. The honest test of whether this works."""
-    if not Path(log_path).exists():
+    rows = outcomes(log_path)
+    if not rows:
         print("No alerts logged yet."); return
-    rows = list(csv.DictReader(open(log_path)))
-    http, wins, total, rets = Http(), 0, 0, []
     print(f"{'when':20s} {'sym':6s} {'dir':8s} {'conv':>5s} {'then':>9s} {'now':>9s} {'move':>7s}  right?")
-    cache = {}
     for r in rows:
-        try:
-            if r["symbol"] not in cache:
-                cache[r["symbol"]] = fetch_quote(http, r["symbol"])["price"]
-            now_p, then_p = cache[r["symbol"]], float(r["price"])
-        except Exception as e:
-            print(f"{r['time_utc']:20s} {r['symbol']:6s} could not price: {e}"); continue
-        move = (now_p / then_p - 1) * 100
-        right = move > 0 if r["direction"] == "bullish" else move < 0
-        signed = move if r["direction"] == "bullish" else -move
-        wins += right; total += 1; rets.append(signed)
-        print(f"{r['time_utc']:20s} {r['symbol']:6s} {r['direction']:8s} {float(r['conviction']):5.2f} "
-              f"{then_p:9.2f} {now_p:9.2f} {move:+6.1f}%  {'yes' if right else 'no'}")
-    if total:
-        print(f"\nDirection right {wins}/{total} ({wins / total:.0%}); average move in the alert's favor {sum(rets) / total:+.2f}%.")
-        print("A coin flip gets ~50%. Options also need the move to beat the premium, so a stock hit rate near 50% "
-              "means the options lose money. Judge it after 30+ alerts, not 5.")
+        print(f"{r['alerted_at']:20s} {r['symbol']:6s} {r['direction']:8s} {r['conviction']:5.2f} "
+              f"{r['price_then']:9.2f} {r['price_now']:9.2f} {r['move_pct']:+6.1f}%  {r['right']}")
+    wins = sum(r["right"] == "yes" for r in rows); total = len(rows)
+    avg = sum(r["move_in_favor_pct"] for r in rows) / total
+    print(f"\nDirection right {wins}/{total} ({wins / total:.0%}); average move in the alert's favor {avg:+.2f}%.")
+    print("A coin flip gets ~50%. Options also need the move to beat the premium, so a stock hit rate near 50% "
+          "means the options lose money. Judge it after 30+ alerts, not 5.")
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["scan", "watch", "review", "test-alert"])
+    ap.add_argument("command", choices=["scan", "watch", "review", "outcomes", "test-alert"])
     ap.add_argument("--config", default=str(HERE / "config.json"))
     ap.add_argument("--symbols", help="comma-separated tickers to scan instead of the watchlist (turns off market discovery)")
     ap.add_argument("--data-dir", default=str(HERE), help="where state.json and alerts_log.csv live")
@@ -721,6 +751,9 @@ def main():
         scan(cfg, state, log)
     elif a.command == "review":
         cmd_review(log)
+    elif a.command == "outcomes":   # write dashboard.json for the dashboard page
+        rows = write_outcomes_json(log, data / "dashboard.json")
+        print(f"Wrote {data / 'dashboard.json'} with {len(rows)} alerts.")
     elif a.command == "test-alert":
         send_alert(cfg, "Scanner test", "Test alert from the stock news scanner. If you see this, alerts work.")
     else:
