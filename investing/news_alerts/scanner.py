@@ -46,8 +46,7 @@ DEFAULTS = {
     "market": {                   # whole-market discovery: today's unusual movers and fresh press releases
         "enabled": True, "max_candidates": 40, "min_price": 5.0,
         "min_dollar_volume": 20_000_000, "min_market_cap": 300_000_000,
-        "press_feeds": ["https://www.prnewswire.com/rss/news-releases-list.rss",
-                        "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"]},
+        "press_feeds": ["https://www.prnewswire.com/rss/news-releases-list.rss"]},
     "max_alerts_per_run": 5,
     "names": {},                  # optional {"AAPL": "Apple"}: helps filter irrelevant Google News hits
     "lookback_hours": 24,
@@ -73,6 +72,7 @@ class Http:
     def __init__(self):
         self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CookieJar()))
         self.asset_class = {}
+        self.refused = set()   # news sources that refused us this run (e.g. Yahoo's 429 from cloud servers)
 
     def get(self, url, timeout=20, accept="*/*"):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
@@ -152,9 +152,14 @@ def fetch_news(http, sym, name=None):
          urllib.parse.quote(f'"{sym}" OR "{name or sym}" stock when:2d') + "&hl=en-US&gl=US&ceid=US:en", True),
     ]
     for label, url, filter_relevance in sources:
+        if label in http.refused:
+            continue
         try:
             items = parse_rss(http.get(url), label)
         except Exception as e:  # one dead feed shouldn't kill the scan
+            if isinstance(e, urllib.error.HTTPError) and e.code in (403, 429):
+                http.refused.add(label)
+                e = f"{e} (skipping {label} for the rest of this run)"
             errors.append(f"{label}: {e}"); continue
         out += [i for i in items if not filter_relevance or is_relevant(i["title"], sym, name)]
     seen, uniq = set(), []

@@ -7,7 +7,7 @@ on:
     - cron: "7,37 13-21 * * 1-5"
   workflow_dispatch: {}
   push:
-    # Test run when this file changes on the development branch (remove once merged).
+    # Test run when this file changes on the development branch.
     branches: [claude/happy-davinci-99geta]
     paths: [".github/workflows/stock-scanner.yml"]
 
@@ -37,7 +37,9 @@ jobs:
 
       - name: Scan
         env:
-          SCANNER_NTFY_TOPIC: ${{ secrets.SCANNER_NTFY_TOPIC }}
+          # Phone alerts via the ntfy app. The repo is public, so alerts are visible in run logs anyway;
+          # set a SCANNER_NTFY_TOPIC secret to override this (worth doing if you make the repo private).
+          SCANNER_NTFY_TOPIC: ${{ secrets.SCANNER_NTFY_TOPIC || 'stocks-4st8c6cqh2zxjzlt' }}
           SCANNER_DISCORD_WEBHOOK: ${{ secrets.SCANNER_DISCORD_WEBHOOK }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |

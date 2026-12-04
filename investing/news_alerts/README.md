@@ -24,18 +24,25 @@ python3 -m unittest test_scanner       # offline tests
 Discord/Slack: paste a webhook URL. Email: fill `alerts.email` and set `SCANNER_SMTP_PASSWORD` in your environment.
 
 ## Running automatically (GitHub Actions, no computer needed)
-`.github/workflows/stock-scanner.yml` runs a scan every 30 minutes during market hours on GitHub's servers.
-1. The workflow must be on the repo's **default branch**: scheduled workflows only run from there.
-2. Install the ntfy app, subscribe to a long random topic, then in GitHub: Settings → Secrets and variables →
-   Actions → New repository secret, name `SCANNER_NTFY_TOPIC`, value = the topic.
-   (Optional: `SCANNER_DISCORD_WEBHOOK`, `ANTHROPIC_API_KEY` with `"use_claude": true`.)
-3. State and `alerts_log.csv` are saved on the `scanner-data` branch; `last_run.log` there shows the latest run.
-   To review: `git fetch origin scanner-data && git show origin/scanner-data:alerts_log.csv > alerts_log.csv &&
-   python3 scanner.py review`.
+`.github/workflows/stock-scanner.yml` scans every 30 minutes on weekdays during market hours on GitHub's servers.
+- Scheduled workflows only run from the repo's **default branch**.
+- **Phone alerts:** install the free ntfy app, tap +, subscribe to topic `stocks-4st8c6cqh2zxjzlt`.
+  The repo is public, so run logs (and therefore alerts) are public; anyone could also post to this topic.
+  If you make the repo private, add a secret `SCANNER_NTFY_TOPIC` with a new random topic to replace it.
+- State and `alerts_log.csv` live on the `scanner-data` branch; `last_run.log` there shows the latest run.
+  Review: `git fetch origin scanner-data && git show origin/scanner-data:alerts_log.csv > alerts_log.csv && python3 scanner.py review`
+- GitHub can start scheduled runs 5-20 minutes late, and disables schedules after 60 days without repo
+  activity (the scanner's own commits to `scanner-data` should count, but check the Actions tab if alerts stop).
 
-Caveats: the repo is public, so run logs and the alert log are public (your ntfy topic stays secret).
-GitHub's scheduled runs can start 5-20 minutes late at busy times, and GitHub disables schedules in a repo
-with no activity for 60 days; re-enable under the Actions tab if that happens.
+## Running on your own computer instead
+`python install_schedule.py` schedules a scan every 15 minutes (Task Scheduler / launchd / cron) and sets up a
+private ntfy topic. `--uninstall` removes it.
+
+## Data sources
+Prices, history, whole-market screener and option chains: Nasdaq's public quote API (no key; unofficial, can change).
+News: Google News and Yahoo Finance RSS per ticker, PR Newswire for press releases. Yahoo refuses cloud servers,
+so on GitHub the news comes from Google News and PR Newswire. Implied volatility is computed from option prices
+(Black-Scholes), because Nasdaq's IV column is empty.
 
 ## Cash account (no margin)
 `"margin_account": false` (default): no shorting shares and no spreads (most brokers require margin for both).
@@ -43,8 +50,8 @@ Bullish = calls or shares, bearish = puts only. A bearish signal with no afforda
 Suggested contracts cost at most `options.max_cost_per_contract` ($600) and are within 10% of the stock price.
 
 ## How it decides
-0. **Universe**: Yahoo's day gainers / losers / most-active screens and tickers tagged in PR Newswire and
-   GlobeNewswire releases, filtered to US stocks over $5 with $20M+/day traded and $300M+ market cap; the 40 most
+0. **Universe**: every US-listed stock in Nasdaq's screener ranked by today's move, plus tickers tagged in
+   PR Newswire releases, filtered to US stocks over $5 with $20M+/day traded and $300M+ market cap; the 40 most
    unusual are scanned each run, plus your watchlist. At most 5 alerts per run, strongest first.
 1. **News**: Yahoo Finance + Google News RSS for each ticker, last 24h, de-duplicated. Each headline gets a
    score from a keyword list (earnings beat/miss, guidance raise/cut, upgrades, FDA, M&A, probes, offerings...),
