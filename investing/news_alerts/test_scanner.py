@@ -1,0 +1,99 @@
+"""Offline tests: python3 -m unittest test_scanner (run from this folder)."""
+import json, time, unittest
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+import scanner as s
+
+NOW = datetime(2026, 12, 4, 16, 0, tzinfo=timezone.utc)
+
+def rss(*items):
+    body = "".join(f"<item><title>{t}</title><link>https://x/{i}</link><pubDate>{format_datetime(NOW - timedelta(hours=h))}</pubDate></item>"
+                   for i, (t, h) in enumerate(items))
+    return f"<?xml version='1.0'?><rss><channel>{body}</channel></rss>".encode()
+
+def cfg():
+    return json.loads(json.dumps(s.DEFAULTS))
+
+def flat_quote(change_pct=0.0, rel_vol=1.0, chg5=0.0):
+    return {"price": 100 * (1 + change_pct / 100), "prev_close": 100, "change_pct": change_pct,
+            "move_z": change_pct / 1.5, "rel_volume": rel_vol, "change_5d_pct": chg5, "realized_vol": 0.24}
+
+class Scoring(unittest.TestCase):
+    def test_keywords(self):
+        self.assertGreater(s.keyword_score("Acme beats estimates, raises full-year guidance")[0], 0.7)
+        self.assertLess(s.keyword_score("Acme cuts outlook as demand slows")[0], -0.7)
+        self.assertLess(s.keyword_score("Analyst downgrades Acme to Sell")[0], 0)
+        self.assertEqual(s.keyword_score("Acme to host investor day in March")[0], 0)
+        self.assertLess(abs(s.keyword_score("3 stocks to buy after Acme upgrade")[0]), 0.2)  # listicle damped
+
+    def test_parse_and_dedupe(self):
+        items = s.parse_rss(rss(("Acme beats estimates - Reuters", 1), ("Acme beats estimates - CNBC", 2)), "t")
+        self.assertEqual(len(items), 2)
+        self.assertEqual(s.headline_id(items[0]["title"]), s.headline_id(items[1]["title"]))
+
+    def test_recency_and_lookback(self):
+        items = s.parse_rss(rss(("Acme beats estimates", 1), ("Acme misses estimates", 40)), "t")
+        for i in items: i["id"] = s.headline_id(i["title"])
+        score, scored = s.news_signal(items, NOW, 24)
+        self.assertEqual(len(scored), 1)  # 40h-old item outside lookback
+        self.assertGreater(score, 0.4)
+
+    def test_relevance(self):
+        self.assertTrue(s.is_relevant("AMD shares jump", "AMD", None))
+        self.assertFalse(s.is_relevant("Samd rally", "AMD", None))
+        self.assertTrue(s.is_relevant("Apple unveils new chip", "AAPL", "Apple"))
+
+class Decision(unittest.TestCase):
+    def test_confirmed_bullish_alerts(self):
+        sig = s.evaluate("ACME", 0.7, [], flat_quote(3.0, 2.5), cfg())
+        self.assertEqual(sig["direction"], "bullish"); self.assertTrue(sig["alert"])
+
+    def test_divergence_damped(self):
+        sig = s.evaluate("ACME", 0.7, [], flat_quote(-4.0, 2.5), cfg())
+        self.assertFalse(sig["alert"]); self.assertTrue(any("AGAINST" in f for f in sig["flags"]))
+
+    def test_weak_news_never_alerts(self):
+        self.assertIsNone(s.evaluate("ACME", 0.1, [], flat_quote(8.0, 5.0), cfg()))
+
+    def test_bearish(self):
+        sig = s.evaluate("ACME", -0.8, [], flat_quote(-3.0, 2.0), cfg())
+        self.assertEqual(sig["direction"], "bearish"); self.assertTrue(sig["alert"])
+        self.assertIn("puts", s.strategy_text(sig))
+
+    def test_quote_stats(self):
+        closes = [100 + (i % 3) for i in range(30)] ; vols = [1000] * 29 + [3000]
+        q = s.quote_stats(closes, vols, closes[-1])
+        self.assertAlmostEqual(q["rel_volume"], 3.0); self.assertGreater(q["realized_vol"], 0)
+
+class Options(unittest.TestCase):
+    def chain(self, exp, iv=0.5):
+        def c(k, kind, bid, ask, oi=500):
+            return {"contractSymbol": f"ACME{kind}{k}", "strike": k, "bid": bid, "ask": ask, "openInterest": oi,
+                    "impliedVolatility": iv, "expiration": exp}
+        return {"options": [{"calls": [c(95, "C", 6.0, 6.2), c(100, "C", 3.0, 3.1), c(103, "C", 1.9, 2.0),
+                                       c(110, "C", 0.1, 0.4)],
+                             "puts": [c(97, "P", 1.8, 1.9), c(100, "P", 2.9, 3.0, oi=10)]}]}
+
+    def test_pick_expiry(self):
+        now = time.time(); d = 86400
+        self.assertEqual(s.pick_expiry([now + 5 * d, now + 28 * d, now + 90 * d], now, cfg()["options"]), now + 28 * d)
+        self.assertIsNone(s.pick_expiry([now + 5 * d], now, cfg()["options"]))
+
+    def test_call_idea(self):
+        exp = int(time.time()) + 30 * 86400
+        idea = s.build_idea(self.chain(exp), "bullish", flat_quote(), cfg(), {})
+        self.assertEqual(idea["strike"], 103)  # ~3% OTM, liquid
+        self.assertAlmostEqual(idea["breakeven"], 104.95)
+        self.assertTrue(any("expensive" in n for n in idea["notes"]))  # IV 0.5 vs realized 0.24
+
+    def test_put_idea_skips_illiquid(self):
+        exp = int(time.time()) + 30 * 86400
+        idea = s.build_idea(self.chain(exp, iv=0.25), "bearish", flat_quote(), cfg(),
+                            {"earningsTimestamp": int(time.time()) + 10 * 86400})
+        self.assertEqual(idea["strike"], 97)
+        self.assertTrue(any("Earnings" in n for n in idea["notes"]))
+        text = s.format_alert(s.evaluate("ACME", -0.8, [], flat_quote(-3, 2), cfg()), idea)
+        self.assertIn("PUT 97", text)
+
+if __name__ == "__main__":
+    unittest.main()

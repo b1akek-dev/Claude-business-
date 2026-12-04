@@ -1,0 +1,23 @@
+{
+  "watchlist": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD", "NFLX", "PLTR", "SPY", "QQQ"],
+  "names": {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Alphabet",
+            "META": "Meta", "TSLA": "Tesla", "NFLX": "Netflix", "PLTR": "Palantir"},
+  "lookback_hours": 24,
+  "alert_threshold": 0.45,
+  "min_news_score": 0.35,
+  "min_relative_volume": 1.0,
+  "realert_hours": 12,
+  "interval_minutes": 15,
+  "market_hours_only": true,
+  "options": {"target_dte": 30, "min_dte": 14, "max_dte": 60, "otm_pct": 0.03,
+              "min_open_interest": 100, "max_spread_pct": 0.15, "expensive_iv_ratio": 1.4},
+  "use_claude": false,
+  "claude_model": "claude-opus-5-5",
+  "alerts": {
+    "console": true,
+    "ntfy_topic": "",
+    "discord_webhook": "",
+    "slack_webhook": "",
+    "email": {"to": "", "from": "", "smtp_host": "", "smtp_port": 587, "user": ""}
+  }
+}

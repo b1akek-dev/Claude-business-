@@ -1,0 +1,4 @@
+config.json
+state.json
+alerts_log.csv
+__pycache__/
