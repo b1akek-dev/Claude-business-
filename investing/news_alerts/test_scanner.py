@@ -95,6 +95,13 @@ class Options(unittest.TestCase):
         text = s.format_alert(s.evaluate("ACME", -0.8, [], flat_quote(-3, 2), cfg()), idea)
         self.assertIn("PUT 97", text)
 
+class Clock(unittest.TestCase):
+    def test_market_open(self):
+        self.assertTrue(s.market_open(datetime(2026, 12, 4, 15, 0, tzinfo=timezone.utc)))    # Fri 10:00 EST
+        self.assertFalse(s.market_open(datetime(2026, 12, 4, 22, 0, tzinfo=timezone.utc)))   # Fri 17:00 EST
+        self.assertTrue(s.market_open(datetime(2026, 7, 6, 19, 30, tzinfo=timezone.utc)))    # Mon 15:30 EDT
+        self.assertFalse(s.market_open(datetime(2026, 12, 5, 15, 0, tzinfo=timezone.utc)))   # Saturday
+
 class Market(unittest.TestCase):
     def test_press_release_tickers(self):
         xml = rss(("Acme Corp (NASDAQ: ACME) Announces Record Quarter", 1), ("Beta Inc. (NYSE:BETA) prices offering", 2),

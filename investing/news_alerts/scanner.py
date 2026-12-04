@@ -17,11 +17,29 @@ from email.message import EmailMessage
 from email.utils import parsedate_to_datetime
 from http.cookiejar import CookieJar
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 HERE = Path(__file__).resolve().parent
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-NY = ZoneInfo("America/New_York")
+try:
+    from zoneinfo import ZoneInfo
+    NY = ZoneInfo("America/New_York")
+except Exception:  # Windows without the tzdata package: apply the US daylight-saving rule by hand
+    from datetime import tzinfo
+    class _NewYork(tzinfo):
+        def _dst(self, dt):
+            y = dt.replace(tzinfo=None)
+            mar = datetime(y.year, 3, 8 + (6 - datetime(y.year, 3, 8).weekday()) % 7, 2)   # 2nd Sunday of March
+            nov = datetime(y.year, 11, 1 + (6 - datetime(y.year, 11, 1).weekday()) % 7, 2)  # 1st Sunday of November
+            return mar <= y < nov
+        def utcoffset(self, dt): return timedelta(hours=-4 if self._dst(dt) else -5)
+        def dst(self, dt): return timedelta(hours=1 if self._dst(dt) else 0)
+        def tzname(self, dt): return "EDT" if self._dst(dt) else "EST"
+        def fromutc(self, dt):
+            std = (dt + timedelta(hours=-5)).replace(tzinfo=None)  # local standard time
+            mar = datetime(std.year, 3, 8 + (6 - datetime(std.year, 3, 8).weekday()) % 7, 2)
+            nov = datetime(std.year, 11, 1 + (6 - datetime(std.year, 11, 1).weekday()) % 7, 1)  # 2:00 EDT = 1:00 EST
+            return (std + timedelta(hours=1) if mar <= std < nov else std).replace(tzinfo=self)
+    NY = _NewYork()
 
 DEFAULTS = {
     "watchlist": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD", "NFLX", "PLTR"],
@@ -618,7 +636,12 @@ def main():
     ap.add_argument("--symbols", help="comma-separated tickers to scan instead of the watchlist (turns off market discovery)")
     ap.add_argument("--data-dir", default=str(HERE), help="where state.json and alerts_log.csv live")
     ap.add_argument("--only-when-open", action="store_true", help="scan: exit quietly if the US market is closed")
+    ap.add_argument("--log-file", help="append all output to this file (used by scheduled runs, which have no console)")
     a = ap.parse_args()
+    if a.log_file:
+        lf = open(a.log_file, "a", buffering=1, encoding="utf-8")
+        sys.stdout = sys.stderr = lf
+        print(f"\n=== {datetime.now(timezone.utc):%Y-%m-%d %H:%M:%S} UTC: {a.command} ===")
     cfg = load_config(Path(a.config))
     if a.symbols:
         cfg["watchlist"] = [s.strip().upper() for s in a.symbols.split(",") if s.strip()]

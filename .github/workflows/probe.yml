@@ -1,0 +1,16 @@
+name: Data source probe (temporary)
+on:
+  push:
+    branches: [claude/happy-davinci-99geta]
+    paths: [".github/probe/probe.py"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch --depth=1 origin scanner-data:scanner-data && git worktree add data scanner-data
+          python3 .github/probe/probe.py > data/probe.log 2>&1 || true
+          cd data && git add probe.log && git -c user.name=stock-scanner-bot -c user.email=github-actions[bot]@users.noreply.github.com commit -qm "probe ${{ github.run_id }}" && git push origin scanner-data
