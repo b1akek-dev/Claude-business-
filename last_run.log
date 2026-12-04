@@ -1,20 +1,175 @@
-  market screeners unavailable: HTTP Error 429: Too Many Requests
   press feed www.globenewswire.com: HTTP Error 403: Forbidden
-  skip AAPL: HTTP Error 429: Too Many Requests
-  skip MSFT: HTTP Error 429: Too Many Requests
-  skip NVDA: HTTP Error 429: Too Many Requests
-  skip AMZN: HTTP Error 429: Too Many Requests
-  skip GOOGL: HTTP Error 429: Too Many Requests
-  skip META: HTTP Error 429: Too Many Requests
-  skip TSLA: HTTP Error 429: Too Many Requests
-  skip AMD: HTTP Error 429: Too Many Requests
-  skip NFLX: HTTP Error 429: Too Many Requests
-  skip PLTR: HTTP Error 429: Too Many Requests
-  skip OI: HTTP Error 429: Too Many Requests
-  skip TENX: HTTP Error 429: Too Many Requests
-  skip LEN: HTTP Error 429: Too Many Requests
-  skip KGC: HTTP Error 429: Too Many Requests
-  skip INTC: HTTP Error 429: Too Many Requests
+  AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  MSFT news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  NVDA news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  AMZN news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  GOOGL news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  META news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  TSLA news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  AMD news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  NFLX news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  PLTR news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  AI news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  NTSK news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  VSXY news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  QNT news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  BLBD news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  IONQ news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  ASST news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  BIIB news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  FFIV news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  LSCC news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  RSI news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  SAIL news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  RBRK news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  RGTI news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  DXCM news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  MSTR news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  QLYS news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  ZS news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  PANW news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  QBTS news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  CRWD news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  NET news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  SAIC news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  BLSH news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  SNDK news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  NBIS news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  TENB news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  QUBT news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  URGN news: Yahoo Finance: HTTP Error 429: Too Many Requests
+  HRL news: Yahoo Finance: HTTP Error 429: Too Many Requests
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
-Scanning 15 symbols (5 from market discovery)
-Done: 0 candidates, 0 alerts sent.
+Scanning 50 symbols (40 from market discovery)
+AAPL   news +0.00   -1.17%  vol 0.7x  no signal
+MSFT   news +0.27   -1.98%  vol 0.7x  no signal
+NVDA   news -0.18   -0.76%  vol 0.7x  no signal
+AMZN   news +0.00   -1.41%  vol 0.7x  no signal
+GOOGL  news +0.17   +0.03%  vol 0.7x  no signal
+META   news -0.09   -2.91%  vol 0.6x  no signal
+TSLA   news +0.06   +0.04%  vol 0.7x  no signal
+AMD    news +0.18   +7.14%  vol 0.6x  no signal
+NFLX   news +0.00   -0.70%  vol 0.9x  no signal
+PLTR   news +0.00   -1.13%  vol 0.7x  no signal
+AI     news -0.46  -34.46%  vol 7.9x  bearish  conv 0.65  <- candidate
+NTSK   news +0.82  +30.76%  vol 4.2x  bullish  conv 0.88  <- candidate
+VSXY   news -0.30  -28.32%  vol 8.4x  no signal
+QNT    news +0.20  +27.64%  vol 4.1x  no signal
+BLBD   news -0.28  -24.22%  vol 12.8x  no signal
+IONQ   news +0.74  +20.32%  vol 3.4x  bullish  conv 0.76  <- candidate
+ASST   news -0.17  -19.88%  vol 3.9x  no signal
+BIIB   news +0.45  +18.71%  vol 5.3x  bullish  conv 0.66  <- candidate
+FFIV   news +0.98  +18.14%  vol 3.5x  bullish  conv 0.98  <- candidate
+LSCC   news +0.29  +18.09%  vol 4.2x  no signal
+RSI    news +0.46  +17.90%  vol 2.1x  bullish  conv 0.66  <- candidate
+SAIL   news +0.33  +17.65%  vol 2.1x  no signal
+RBRK   news +0.20  +16.40%  vol 1.9x  no signal
+RGTI   news +0.08  +16.12%  vol 3.1x  no signal
+DXCM   news -0.35  -15.92%  vol 4.6x  no signal
+MSTR   news -0.80  -15.49%  vol 4.2x  bearish  conv 0.82  <- candidate
+QLYS   news +0.22  +15.37%  vol 1.3x  no signal
+ZS     news +0.08  +14.27%  vol 1.8x  no signal
+PANW   news +0.21  +14.17%  vol 2.4x  no signal
+QBTS   news +0.08  +13.43%  vol 3.1x  no signal
+CRWD   news +0.66  +13.53%  vol 1.9x  bullish  conv 0.73  <- candidate
+NET    news +0.48  +13.23%  vol 2.3x  bullish  conv 0.61  <- candidate
+SAIC   news +0.96  +12.78%  vol 4.2x  bullish  conv 0.96  <- candidate
+BLSH   news +0.00  -12.66%  vol 1.8x  no signal
+SNDK   news +0.65  +12.27%  vol 1.2x  bullish  conv 0.52  <- candidate
+NBIS   news +0.19  +12.25%  vol 0.9x  no signal
+TENB   news +0.48  +12.19%  vol 2.7x  bullish  conv 0.60  <- candidate
+QUBT   news +0.09  +11.89%  vol 3.3x  no signal
+URGN   news +0.00  -11.64%  vol 2.0x  no signal
+HRL    news -0.62  -11.60%  vol 4.2x  bearish  conv 0.75  <- candidate
+
+======================================================================
+FFIV ▲ BULLISH  conviction 0.98  (news +0.98)
+Found via: market mover
+Price $391.90 (+18.1% today, +4.0σ; 5d +23.6%), volume 3.5x normal
+News:
+  [+0.80 guidance raise] F5 (FFIV) to Acquire AI Agent Security Firm Zenity for About $700M, Raises FY2027 Outlook - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMiwgFBVV95cUxONWtDaUppMnpic3k3SngxWndVNFV0MmlEMWtWYlVyTlRBNi0yTkU3cmhJRERsZHdHNDluNWVkZVByUG1fNWpLd1FhSzhYVTlsNXNET1RrZEt5M2prVDJTdGUxdFZGU1lweEdxNnZDZGVsc29wVExwTjhuZVhOVVlFSFlZREFBVE9lWmdIdnN2TVJEUG83c01sUXhOWWVVZGdIOVNNQlB5Z0tTaENGcEwybm5MaGE4eGlyYzlCZ1ZHVGU2QQ?oc=5
+  [+0.80 guidance raise] F5 to buy AI security firm Zenity for $700M, lifts FY2027 revenue growth outlook (FFIV:NASDAQ) - Seeking Alpha (Seeking Alpha)
+    https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXp6STdyZ2RTdzdBQ0t5YUNIQlVNOXpSa3lmenBuXzBtY2htMUEwZ0xpRkp4X243cGNHREVpSHg3R2lYQU40Nk5uRFBMQmpVX1FlT0NVSUVnWWJQclM5aHR5R1JLeWMwYnpqR3IwYzVuVmlwZlFpTExyZldyRGRNZlowMk92U19SWk5oeWVIcFBiOU1MZElhNTRiaHJuVVQyREVmRGlpQTIyLVA3MHNJeVNMeTVvZUk?oc=5
+  [+0.80 guidance raise] F5 (FFIV) Lifts Revenue Outlook but Trims FY2027 EPS on AI Security Spending - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2pyaGRxYjJlOWk5aFNrekt2WnZucDBIaElTVWhRS083OUI0MFBKSlJkRkluZ00zSEdRMHZLdDcyUTZoNVJCQUw1ejVWZjAtb0p6UFBHTm1Xd3kxbjc4ODJNNkhSZWlFT0oyaTR2M1g3eUU2TG5tSE5RWlBrM0FhN01nMmtJSEg5UG9ESnVaWENobDZETS1OSVc4eEYzNWRZV05kQ19xeXJPczRKbXRPeVQyYw?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid call within 10% of the price under $600)
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+
+======================================================================
+SAIC ▲ BULLISH  conviction 0.96  (news +0.96)
+Found via: market mover
+Price $169.18 (+12.8% today, +4.0σ; 5d +14.0%), volume 4.2x normal
+News:
+  [+0.80 guidance raise] SAIC stock lifts fiscal 2027 outlook after strong third quarter - AD HOC NEWS (AD HOC NEWS)
+    https://news.google.com/rss/articles/CBMivwFBVV95cUxNNjZaM21aQ3RudlljS1RGVXFoeDN3ZHctbUlHZnczTDhKWTNmX3dLMzF0MExQV2J5RDFyNy1qOUlJbGo3ZEVodk5hSmVlbjg4dzVuaXBMWkEzOVYzbDZrWGFPeng4NWpjUUlXd2pTcmUtN0VhM0h1VkdGSUVTUDlteC1nMUxlb28wWjBFMUduUFdlalZ1aE5Oby14YUxOdWRlT1daWUJ6cUg3RUhEWXNmTE1ST3FkTGl2SFoyem5xZw?oc=5
+  [+0.80 guidance raise] SAIC Lifts FY2027 Outlook as Q3 Margins and Cash Flow Hold Up - Briefs Finance (Briefs Finance)
+    https://news.google.com/rss/articles/CBMikgFBVV95cUxNUll2cmlFMS1HNk9ZaDgxQXNibUlLU2V1d05EMnAwWEVzY3AwU1FXUFJTN2F3dW9QWXNueDNQdmZKVFJ2dkNaWkc5SVZpXzhQeUpZSkFUY2ZUT3E3OFJiQ2M1T1N3dkx0SW5KYjhXUjM5S0hLOXN0cHZXQTFmZHhqektsdUFHMUVteC10TDRuc2hnZw?oc=5
+  [+0.80 guidance raise] SAIC Q3 FY2027 slides: earnings beat drives raised guidance, shares surge By Investing.com - Investing.com UK (Investing.com UK)
+    https://news.google.com/rss/articles/CBMizAFBVV95cUxOaTJoQW56M29kQzF5RHd6SlBGbkxBSmRMY3RUZmlOa3RUVEJZVnBsWmZ1bWRHTV93MlU3bG9hSG9EdDQ4clRwMkg4LXYtazkwZUhORXNEbldwM1JfTExvNlZvWXVVVHhkU3RZdXo4MW0tdkhTVGJEWTRkWDdsSUhtcm5VVHZBaE9VVXZKZ0IwblVCV184Z2RxWVd3WVZ4dzQyRGNZQzBVOWt4d3lUajNlVG9lNFh2ZUFqc0RaYjVjT3BKSDVHMlMyVWZETE4?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+
+======================================================================
+NTSK ▲ BULLISH  conviction 0.88  (news +0.82)
+Found via: market mover
+Price $37.03 (+30.8% today, +4.1σ; 5d +40.1%), volume 4.2x normal
+News:
+  [+0.80 guidance raise] Why Is Netskope (NTSK) Stock Up in Premarket Trading Today? Q3 Beat and Raised Outlook - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMivwFBVV95cUxPT21Pczl4ZXNWY0xiWm1rZ2dJZ0ZQdGhsT0RSckl0VUtuc0JVZ1pVSGJtTEt1dzJ1b001eGthYjZsdktpdnM2UEV6Mkh5UDBiRDA0OXlBSTJkSC1wXzhtRWwzNTY1bVlWUU5XYndSZXB1c0FWSldoaWJWYXV0YTkzanBzR1ZpaG9VRllRaWdVSll2NGJqekNFUnFONGNZR2tIVzFtN3RrOU5yVUd2N2VMX0k5RzY4cmNRbndDUjV3Zw?oc=5
+  [+0.35 target raised] NTSK Oppenheimer Raises Price Target to $35, Keeps Outperform - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMinwFBVV95cUxNVi1qTlMxd0JFeVloMC1ZdHZHaGptUWc5SlZGclFnSDl1eGE4SnhwbTBOMldlbUpOMUJSci1UNTJjT201ZjFacFBGbTl3TS1YdGRhXzN5QV9rY05IcHZ1RWdqdEZqZ1VKaHlaS2lYS2czN245ckNLa0JpenlydnN5OFFBeGJSRTd5REx2NHB2YS1FU1FpUzZMaERwMTVDOFk?oc=5
+  [+0.35 target raised] Netskope (NASDAQ:NTSK) Stock Gets Price Target Boost from Morgan Stanley - MarketBeat (MarketBeat)
+    https://news.google.com/rss/articles/CBMizAFBVV95cUxQQVBBVTBZRVdlU1g4ZGRDNThudkVic3VxamlDMzBlZDhLTU1INDBkNDBKTkNFN0g0VHI0cERHTW1LWjREWEhDdDRxMWRscEJZdzNIcGsxeThZRE9JS3p6VXBSS3hhTVdfeTJlN2w1dDBuYkpWQk5vaUdjQzYxblZZM0dMbWc5VG8zOGpjeFBWU05hV3J1WkhNTEU3TDJxbDJXZ2hRQmRDLUJOWEgzQ2RHT05hLVh1dVAtMUhWbjhEdXRaLWMxRHlaWFFWQ08?oc=5
+Idea: Buy calls (or shares).
+  CALL 37 exp 2027-01-15 (42d) ~$4.30 ($430/contract), bid/ask spread 14.0%, OI 116, IV 83.8%
+  Breakeven at expiry $41.30 = +11.5% from here. Max loss: the full premium.
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+
+======================================================================
+MSTR ▼ BEARISH  conviction 0.82  (news -0.80)
+Found via: market mover
+Price $70.96 (-15.5% today, -2.6σ; 5d -11.3%), volume 4.2x normal
+News:
+  [-0.25 price down (news follows price)] Strategy stock tumbles 15% as death cross flashes (MSTR:NASDAQ) - Seeking Alpha (Seeking Alpha)
+    https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGFFbXRlVWhVWFJwaEFIUzR4N1RpaDliS1Y1cGNYZjdpb3ZvQzJFYzdpQnlYTGp6S2FtUWZKRnBrbHI5azRsa3FUdTNQM0ptVU5iMDNaNm5weENPZkM4dl92VmdJZFJHdkJtMXhhQmdLMmFpUUgtdG5qcW1UWGFneU5EcklGeFZYNzZnZzNzSQ?oc=5
+  [-0.25 price down (news follows price)] MSTR, COIN: Bitcoin Tumbles 14% as NSA Quantum Warning Shakes Crypto Markets - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMisgFBVV95cUxQUTd6QkhXTmVMaWp6U2ZDcWJISEhRaUpmd3Vna2J4SzljSDZobU9nMnZtZVR5czBWbHFkWXdfTkJRUW5qbDk2UV9DdXkyOEN4ei1mOXludXFMZVpEcEtqeVB2SnVJYVFnOUdybFBrYTJkRXFqQVBhcWQyUUNaUW4wOHhEaE1CMFhTVEMxSmJ6bEx5OE9sdnh6SjBPUzM0OXFFa3pDRWswYzE0U2RHNzFlU1d3?oc=5
+  [-0.25 price down (news follows price)] Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’ - Yahoo Finance (Yahoo Finance)
+    https://news.google.com/rss/articles/CBMiowFBVV95cUxNRS0zTkhHQlhnYW5KYWZ4OFhOZkxMZl9ITzNGdnpRVzZRWDB2TUFEV2w5Y2ZVeW5ObTM4ZlI1bDdCSnNiR2E2OXdRdlh0c0k1TzB3UW8tc2wyQ3MxWlNXbUFQbzNqcVZuU2o2Z0k4cjNQOUFOd3JHTm1SVDgyMUpfR01LS21wel9DdEhtNVZQMXRjbVlpRFdDeElUY09FSEktem8w?oc=5
+Idea: Buy puts (the only way to bet against a stock without a margin account).
+  PUT 65 exp 2026-12-31 (27d) ~$6.00 ($600/contract), bid/ask spread 6.7%, OI 1586, IV 113.1%
+  Breakeven at expiry $59.00 = -16.9% from here. Max loss: the full premium.
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+
+======================================================================
+IONQ ▲ BULLISH  conviction 0.76  (news +0.74)
+Found via: market mover
+Price $34.64 (+20.3% today, +2.2σ; 5d +47.2%), volume 3.4x normal
+News:
+  [+0.25 price up (news follows price)] Own IonQ? Past Jumps Hint At Some Give-Back - Trefis (Trefis)
+    https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjY5Z21jcHExZDdfek10d3hOZGNrc1ZUdVRSZkxrd1NHYldNemVKd0dBd2JGS29NU0dmWkxMVklSUVR1R3JJdVBIcWdJVEFlTkVTRzZxTzhHWTgtR3U4TzYwLWVLYnV3X0N0X3FscVZUbmtJN1BZNFB5Uk13R3RNZGZLQjRWbXhBSHI0dGZ5U2s1NHFYTHo0YTR0cG1LdmxGMnBGNktR?oc=5
+  [+0.50 upgrade] Stock Market Today, Dec. 3: IonQ Jumps on U.S. Agency Push for Faster Post-Quantum Encryption Upgrades - The Globe and Mail (The Globe and Mail)
+    https://news.google.com/rss/articles/CBMikwJBVV95cUxOWGhQcWpETlFJYXdObkpmWkRmLTc3WEhhZHM5aWpMZTg3eDVoUGYtbngyWC1ldlZNM0FDbW9NYnViNklZMTZEVFlYcG5lY3BIMjk5R21CVklZWjdINFZ1Qks3V3RNdHVfOEZQZ3dhUWhvX0xfNkZjc0EtblZFc1lrWDRMektLaEtsb2VMcTVpYmdxTFpTMUcxdGE1Ykx1bHd0Y3BTRktSYkV4czdKa3F3TkZhZ1luZ19VOWRyeFpFYUdtNF9UVVQyTHh0QVk2ZlpoV1cwSktuNzNSLUQtU1ltei1wQWxvMzQwaHdCZ0tRVnNyLXVfYndEVDZRdkZvbGRDRFRYZnhuNDZTTF9IbXZ1Y3pMVQ?oc=5
+  [+0.25 price up (news follows price)] IonQ jumps as much as 20% after US push for post-quantum encryption - Crypto Briefing (Crypto Briefing)
+    https://news.google.com/rss/articles/CBMie0FVX3lxTE9hMVFiRG5FcDBfRnZfWFpqQmMzVGpXbzdQcHVXUC13aFVWR28tcmdQUmZOZEhNZ0pFOGRFRFJNTUdUY0RqZW1XZGRaY1ZKWG1hbE9Gc0RGVjQzSmNtWXRSVVJFeC04cjg3a3NKSXhlVEpBS2ExNXVJdlh2TQ?oc=5
+Idea: Buy calls (or shares).
+  CALL 35 exp 2026-12-31 (27d) ~$3.60 ($360/contract), bid/ask spread 11.1%, OI 252, IV 98.2%
+  Breakeven at expiry $38.60 = +11.4% from here. Max loss: the full premium.
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+  (alert cap 5 reached; HRL not sent)
+  (alert cap 5 reached; CRWD not sent)
+  (alert cap 5 reached; BIIB not sent)
+  (alert cap 5 reached; RSI not sent)
+  (alert cap 5 reached; AI not sent)
+  (alert cap 5 reached; NET not sent)
+  (alert cap 5 reached; TENB not sent)
+  (alert cap 5 reached; SNDK not sent)
+Done: 13 candidates, 5 alerts sent.
