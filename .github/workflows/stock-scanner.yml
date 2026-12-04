@@ -47,7 +47,7 @@ jobs:
           python3 investing/news_alerts/scanner.py scan --data-dir data \
             ${{ github.event_name == 'schedule' && '--only-when-open' || '' }} 2>&1 | tee data/last_run.log
 
-      - name: Score past alerts for the dashboard
+      - name: Score past alerts for the dashboard (dashboard.json + dashboard.csv)
         if: always()
         run: |
           python3 investing/news_alerts/scanner.py outcomes --data-dir data 2>&1 | tail -3 || true

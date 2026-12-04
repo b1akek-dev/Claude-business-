@@ -709,6 +709,13 @@ def write_outcomes_json(log_path, out_path, http=None):
             {"label": "Prices", "value": "Nasdaq last trade at the time of the run"},
             {"label": "Generated", "value": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}]
     Path(out_path).write_text(json.dumps({"rows": rows, "meta": meta}, indent=1))
+    cols = ["alerted_at", "date", "days_since", "symbol", "direction", "conviction", "price_then", "price_now",
+            "move_pct", "move_in_favor_pct", "right", "contract", "option_price_then", "headline"]
+    with open(Path(out_path).with_suffix(".csv"), "w", newline="") as f:  # for Google Sheets' IMPORTDATA
+        w = csv.DictWriter(f, cols)
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: ("" if r.get(k) is None else r[k]) for k in cols})
     return rows
 
 def cmd_review(log_path):
