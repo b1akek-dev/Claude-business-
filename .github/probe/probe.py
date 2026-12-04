@@ -1,25 +1,27 @@
-"""Temporary: probe Nasdaq quote/history/options endpoints from GitHub's servers."""
+"""Temporary: sample row formats of Nasdaq endpoints."""
 import json, time, urllib.request
 from datetime import date, timedelta
 UA = "Mozilla/5.0 (compatible; stock-news-scanner/1.0)"
 t = date.today()
-URLS = {
- "info": "https://api.nasdaq.com/api/quote/AAPL/info?assetclass=stocks",
- "summary": "https://api.nasdaq.com/api/quote/AAPL/summary?assetclass=stocks",
- "historical": f"https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate={t - timedelta(days=60)}&todate={t}&limit=60",
- "chain": f"https://api.nasdaq.com/api/quote/AAPL/option-chain?assetclass=stocks&limit=200&fromdate={t + timedelta(days=20)}&todate={t + timedelta(days=45)}&excode=oprac&callput=callput&money=all&type=all",
- "chain_plain": "https://api.nasdaq.com/api/quote/AAPL/option-chain?assetclass=stocks&limit=10",
- "greeks": "https://api.nasdaq.com/api/quote/AAPL/option-chain/greeks?assetclass=stocks",
- "movers_full": "https://api.nasdaq.com/api/marketmovers",
-}
-def short(o, depth=0):
-    if isinstance(o, dict): return {k: short(v, depth + 1) for k, v in list(o.items())[:30]} if depth < 4 else "{..}"
-    if isinstance(o, list): return [short(x, depth + 1) for x in o[:2]] + ([f"...{len(o)} items"] if len(o) > 2 else [])
-    return o
-for k, u in URLS.items():
-    try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=20) as r:
-            d = json.loads(r.read()); print(f"== {k}: {r.status}\n{json.dumps(short(d))[:2500]}\n")
-    except Exception as e:
-        print(f"== {k}: FAIL {e}\n")
-    time.sleep(0.5)
+def get(u):
+    with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=20) as r:
+        return json.loads(r.read())
+def show(k, rows):
+    print(f"== {k}: {len(rows)} rows"); [print("  ", json.dumps(r)) for r in rows[:4]]
+try:
+    show("historical", get(f"https://api.nasdaq.com/api/quote/AAPL/historical?assetclass=stocks&fromdate={t - timedelta(days=60)}&todate={t}&limit=60")["data"]["tradesTable"]["rows"])
+    c = get(f"https://api.nasdaq.com/api/quote/AAPL/option-chain?assetclass=stocks&limit=400&fromdate={t + timedelta(days=20)}&todate={t + timedelta(days=45)}&excode=oprac&callput=callput&money=at&type=all")["data"]
+    show("chain(money=at)", c["table"]["rows"]); print("  total", c["totalRecord"], "rows", len(c["table"]["rows"]))
+    rows = c["table"]["rows"]; print("  sample mid rows:"); [print("  ", json.dumps(r)) for r in rows[10:13]]
+    print("  fromdate filters:", json.dumps(c["filterlist"]["fromdate"]["filter"][:6]))
+    print("  money filters:", json.dumps(c["filterlist"]["money"]["filter"]))
+    g = get("https://api.nasdaq.com/api/quote/AAPL/option-chain/greeks?assetclass=stocks")["data"]
+    d = g["filters"][8]["value"]; print("greeks filter sample:", g["filters"][:3])
+    g2 = get(f"https://api.nasdaq.com/api/quote/AAPL/option-chain/greeks?assetclass=stocks&date={d}")["data"]
+    rows = g2["table"]["rows"]; show(f"greeks date={d}", rows[len(rows)//2 - 2:])
+    m = get("https://api.nasdaq.com/api/marketmovers")["data"]["STOCKS"]
+    for k in ("MostAdvanced", "MostDeclined", "MostActiveByDollarVolume"):
+        show(k, m[k]["table"]["rows"]); print("   headers", m[k]["table"]["headers"])
+    print("== earnings:", json.dumps(get("https://api.nasdaq.com/api/analyst/AAPL/earnings-date")["data"])[:600])
+except Exception as e:
+    import traceback; traceback.print_exc()
