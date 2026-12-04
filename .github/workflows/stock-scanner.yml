@@ -1,0 +1,56 @@
+name: Stock news scanner
+
+on:
+  schedule:
+    # Every 30 min on weekdays, 13:07-21:37 UTC. The scanner itself skips runs outside
+    # 9:15-16:15 New York time, so this covers market hours in both EST and EDT.
+    - cron: "7,37 13-21 * * 1-5"
+  workflow_dispatch: {}
+  push:
+    # Temporary: one test run when this file changes on the development branch.
+    branches: [claude/happy-davinci-99geta]
+    paths: [".github/workflows/stock-scanner.yml"]
+
+permissions:
+  contents: write   # to save state and the alert log on the scanner-data branch
+
+concurrency:
+  group: stock-scanner
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Load saved state (scanner-data branch)
+        run: |
+          git config user.name "stock-scanner-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth=1 origin scanner-data:scanner-data; then
+            git worktree add data scanner-data
+          else
+            git worktree add --orphan -b scanner-data data
+          fi
+
+      - name: Scan
+        env:
+          SCANNER_NTFY_TOPIC: ${{ secrets.SCANNER_NTFY_TOPIC }}
+          SCANNER_DISCORD_WEBHOOK: ${{ secrets.SCANNER_DISCORD_WEBHOOK }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          set -o pipefail
+          python3 investing/news_alerts/scanner.py scan --data-dir data \
+            ${{ github.event_name == 'schedule' && '--only-when-open' || '' }} 2>&1 | tee data/last_run.log
+
+      - name: Save state
+        if: always()
+        run: |
+          cd data
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name=stock-scanner-bot -c user.email=github-actions[bot]@users.noreply.github.com \
+            commit -qm "scanner run ${{ github.run_id }}"
+          git push origin scanner-data

@@ -95,5 +95,25 @@ class Options(unittest.TestCase):
         text = s.format_alert(s.evaluate("ACME", -0.8, [], flat_quote(-3, 2), cfg()), idea)
         self.assertIn("PUT 97", text)
 
+class Market(unittest.TestCase):
+    def test_press_release_tickers(self):
+        xml = rss(("Acme Corp (NASDAQ: ACME) Announces Record Quarter", 1), ("Beta Inc. (NYSE:BETA) prices offering", 2),
+                  ("Old news (NASDAQ: OLDX)", 30), ("Foreign Co (TSX: FOO) update", 1))
+        class H:
+            def get(self, url): return xml
+        found = s.press_candidates(H(), ["u"], NOW)
+        self.assertEqual(set(found), {"ACME", "BETA"})
+
+    def test_cost_cap(self):
+        exp = int(time.time()) + 30 * 86400
+        c = cfg(); c["options"]["max_cost_per_contract"] = 150
+        idea = s.build_idea(Options.chain(None, exp), "bullish", flat_quote(), c, {})
+        self.assertIn("error", idea)  # cheapest near-the-money call is ~$195
+        self.assertIn("195", idea["error"])
+
+    def test_no_margin_text(self):
+        sig = s.evaluate("ACME", -0.8, [], flat_quote(-3, 2), cfg())
+        self.assertNotIn("short", s.strategy_text(sig, margin=False).lower())
+
 if __name__ == "__main__":
     unittest.main()

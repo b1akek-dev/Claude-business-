@@ -1,7 +1,7 @@
 """Stock news scanner: watches news for a watchlist, scores it, checks whether price and
 volume agree, and alerts on candidate calls / puts / shorts with a concrete option contract.
 
-  python3 scanner.py scan            # one pass over the watchlist, alert on anything strong
+  python3 scanner.py scan            # one pass: whole-market movers + press releases + watchlist
   python3 scanner.py watch           # scan every `interval_minutes` during US market hours
   python3 scanner.py review          # how did past alerts actually do? (read this before trusting it)
   python3 scanner.py test-alert      # send a test message to every configured channel
@@ -24,7 +24,14 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 NY = ZoneInfo("America/New_York")
 
 DEFAULTS = {
-    "watchlist": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD", "NFLX", "PLTR", "SPY", "QQQ"],
+    "watchlist": ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AMD", "NFLX", "PLTR"],
+    "market": {                   # whole-market discovery: today's unusual movers and fresh press releases
+        "enabled": True, "max_candidates": 40, "min_price": 5.0,
+        "min_dollar_volume": 20_000_000, "min_market_cap": 300_000_000,
+        "screeners": ["day_gainers", "day_losers", "most_actives"],
+        "press_feeds": ["https://www.prnewswire.com/rss/news-releases-list.rss",
+                        "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"]},
+    "max_alerts_per_run": 5,
     "names": {},                  # optional {"AAPL": "Apple"}: helps filter irrelevant Google News hits
     "lookback_hours": 24,
     "alert_threshold": 0.45,      # 0..1 conviction needed to alert
@@ -34,7 +41,9 @@ DEFAULTS = {
     "interval_minutes": 15,
     "market_hours_only": True,
     "options": {"target_dte": 30, "min_dte": 14, "max_dte": 60, "otm_pct": 0.03,
-                "min_open_interest": 100, "max_spread_pct": 0.15, "expensive_iv_ratio": 1.4},
+                "min_open_interest": 100, "max_spread_pct": 0.15, "expensive_iv_ratio": 1.4,
+                "max_cost_per_contract": 600, "max_otm_pct": 0.10},
+    "margin_account": False,      # False: no shorting shares, no spreads; ideas are calls, puts or shares
     "use_claude": False,          # score headlines with Claude instead of keywords (needs API access)
     "claude_model": "claude-opus-5-5",
     "alerts": {"console": True, "ntfy_topic": "", "discord_webhook": "", "slack_webhook": "",
@@ -232,6 +241,68 @@ def news_signal(items, now, lookback_h, llm=None):
     scored.sort(key=lambda x: -abs(x["score"] * x["weight"]))
     return math.tanh(total), scored
 
+# ---------------------------------------------------------------- whole-market discovery
+
+US_EXCH = {"NMS", "NGM", "NCM", "NYQ", "ASE", "PCX", "BTS", "NASDAQ", "NYSE"}
+PR_TICKER = re.compile(r"\((?:NASDAQ|Nasdaq|NYSE|NYSE American|NYSE Arca|NYSE MKT|AMEX|Cboe(?: BZX)?)(?:\s*(?:GS|GM|CM))?\s*:\s*([A-Z]{1,5}(?:\.[A-Z])?)\)")
+
+def screener_candidates(http, m):
+    """Yahoo's predefined screeners: today's biggest gainers, losers and most active US stocks."""
+    out = {}
+    crumb = urllib.parse.quote(http.yahoo_crumb())
+    for scr in m["screeners"]:
+        try:
+            data = http.json("https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved"
+                             f"?formatted=false&count=100&scrIds={scr}&crumb={crumb}")
+            quotes = data["finance"]["result"][0]["quotes"]
+        except Exception as e:
+            print(f"  screener {scr}: {e}", file=sys.stderr); continue
+        for q in quotes:
+            sym, px = q.get("symbol", ""), q.get("regularMarketPrice") or 0
+            avg_vol = q.get("averageDailyVolume3Month") or 0
+            if (q.get("quoteType") != "EQUITY" or q.get("exchange") not in US_EXCH or "." in sym or "-" in sym
+                    or px < m["min_price"] or px * avg_vol < m["min_dollar_volume"]
+                    or (q.get("marketCap") or 0) < m["min_market_cap"]):
+                continue
+            rel = (q.get("regularMarketVolume") or 0) / avg_vol if avg_vol else 0
+            out[sym] = {"why": scr, "rank": abs(q.get("regularMarketChangePercent") or 0) + 2 * rel,
+                        "name": q.get("shortName") or q.get("longName")}
+    return out
+
+def press_candidates(http, feeds, now, hours=6):
+    """Tickers named in fresh press releases, e.g. '(NASDAQ: ABCD)' in the release title or summary."""
+    out = {}
+    for url in feeds:
+        try:
+            root = ET.fromstring(http.get(url))
+        except Exception as e:
+            print(f"  press feed {urllib.parse.urlparse(url).netloc}: {e}", file=sys.stderr); continue
+        for it in root.iter("item"):
+            pub = _parse_date(it.findtext("pubDate"))
+            if pub and (now - pub).total_seconds() > hours * 3600:
+                continue
+            text = (it.findtext("title") or "") + " " + (it.findtext("description") or "")
+            for sym in set(PR_TICKER.findall(html.unescape(text))):
+                if "." not in sym:
+                    out.setdefault(sym, {"why": "press release", "rank": 1.0, "name": None})
+    return out
+
+def discover(http, cfg, now):
+    """Candidate symbols for this scan: watchlist first, then the most unusual market movers and press releases."""
+    cands = {s.upper(): {"why": "watchlist", "rank": 1e9, "name": cfg["names"].get(s.upper())} for s in cfg["watchlist"]}
+    m = cfg["market"]
+    if m.get("enabled"):
+        found = {}
+        try:
+            found.update(screener_candidates(http, m))
+        except Exception as e:
+            print(f"  market screeners unavailable: {e}", file=sys.stderr)
+        for sym, c in press_candidates(http, m.get("press_feeds", []), now).items():
+            found.setdefault(sym, c)
+        ranked = sorted((kv for kv in found.items() if kv[0] not in cands), key=lambda kv: -kv[1]["rank"])
+        cands.update(dict(ranked[:m["max_candidates"]]))
+    return cands
+
 # ---------------------------------------------------------------- prices
 
 def fetch_quote(http, sym):
@@ -255,6 +326,7 @@ def quote_stats(closes, vols, price):
             "move_z": chg / daily_vol if daily_vol else 0.0,
             "rel_volume": vols[-1] / avg_vol if avg_vol else 0.0,
             "change_5d_pct": (price / closes[-6] - 1) * 100,
+            "avg_dollar_volume": sum(c * v for c, v in zip(closes[-21:-1], vols[-21:-1])) / 20,
             "realized_vol": daily_vol * math.sqrt(252)}
 
 # ---------------------------------------------------------------- options
@@ -285,7 +357,14 @@ def build_idea(chain, direction, quote, cfg, meta):
               and (c["ask"] - c["bid"]) / ((c["ask"] + c["bid"]) / 2) <= o["max_spread_pct"]]
     if not usable:
         return {"error": "no liquid contracts (open interest / bid-ask spread filters)"}
-    c = min(usable, key=lambda c: abs(c["strike"] - target))
+    near = [c for c in usable if abs(c["strike"] / price - 1) <= o["max_otm_pct"]
+            and (c["strike"] >= price * 0.98 if side == "calls" else c["strike"] <= price * 1.02)]
+    affordable = [c for c in near if (c["bid"] + c["ask"]) / 2 * 100 <= o["max_cost_per_contract"]]
+    if not affordable:
+        cheapest = min(((c["bid"] + c["ask"]) * 50 for c in near), default=None)
+        return {"error": f"no liquid {side[:-1]} within {o['max_otm_pct']:.0%} of the price under "
+                         f"${o['max_cost_per_contract']:.0f}" + (f" (cheapest ${cheapest:.0f})" if cheapest else "")}
+    c = min(affordable, key=lambda c: abs(c["strike"] - target))
     mid = (c["bid"] + c["ask"]) / 2
     atm = min((x for x in contracts if x.get("impliedVolatility")), key=lambda x: abs(x["strike"] - price), default=c)
     iv = atm.get("impliedVolatility") or c.get("impliedVolatility") or 0
@@ -300,10 +379,8 @@ def build_idea(chain, direction, quote, cfg, meta):
             "breakeven": round(breakeven, 2), "move_needed_pct": round((breakeven / price - 1) * 100, 1),
             "notes": []}
     if iv_ratio and iv_ratio >= o["expensive_iv_ratio"]:
-        far = c["strike"] * (1.05 if side == "calls" else 0.95)
-        idea["notes"].append(f"Options are expensive (IV {iv_ratio:.1f}x realized vol). Consider a "
-                             f"{'bull call' if side == 'calls' else 'bear put'} spread: buy {c['strike']:g}, "
-                             f"sell ~{far:.0f} same expiry, to cut the premium you lose when IV falls.")
+        idea["notes"].append(f"Options are expensive (IV {iv_ratio:.1f}x the stock's realized volatility): the move "
+                             "may already be priced in. Size down" + (", or buy shares instead." if side == "calls" else "."))
     earn = meta.get("earningsTimestamp") or meta.get("earningsTimestampStart")
     if earn and time.time() < earn < exp_ts:
         idea["notes"].append(f"Earnings {datetime.fromtimestamp(earn, timezone.utc):%Y-%m-%d} fall before expiry: "
@@ -333,13 +410,14 @@ def evaluate(sym, news_score, scored, quote, cfg):
             "news_score": round(news_score, 2), "quote": quote, "headlines": scored[:4], "flags": flags,
             "alert": conviction >= cfg["alert_threshold"]}
 
-def strategy_text(sig):
+def strategy_text(sig, margin=False):
     if sig["direction"] == "bullish":
         return "Buy calls (or shares)."
-    return ("Buy puts. Shorting shares instead: needs a margin account and a borrow, "
-            "and losses are unlimited if it squeezes; puts cap your loss at the premium.")
+    if margin:
+        return "Buy puts (shorting shares risks unlimited losses; puts cap the loss at the premium)."
+    return "Buy puts (the only way to bet against a stock without a margin account)."
 
-def format_alert(sig, idea):
+def format_alert(sig, idea, margin=False):
     q = sig["quote"]
     arrow = "▲ BULLISH" if sig["direction"] == "bullish" else "▼ BEARISH"
     lines = [f"{sig['symbol']} {arrow}  conviction {sig['conviction']:.2f}  (news {sig['news_score']:+.2f})",
@@ -350,7 +428,9 @@ def format_alert(sig, idea):
         lines.append(f"  [{h['score']:+.2f} {h['tag']}] {h['title']} ({h['source']})")
         if h.get("link"):
             lines.append(f"    {h['link']}")
-    lines.append("Idea: " + strategy_text(sig))
+    if sig.get("why") and sig["why"] != "watchlist":
+        lines.insert(1, f"Found via: {sig['why'].replace('_', ' ')}")
+    lines.append("Idea: " + strategy_text(sig, margin))
     if idea and "error" not in idea:
         lines.append(f"  {idea['type'].upper()} {idea['strike']:g} exp {idea['expiry']} ({idea['dte']}d) "
                      f"~${idea['mid']:.2f} (${idea['cost_per_contract']:.0f}/contract), bid/ask spread {idea['spread_pct']}%, "
@@ -432,52 +512,74 @@ def load_config(path):
     user = load_json(path, None)
     if user is None:
         print(f"(no {path.name}; using defaults. Copy config.example.json to config.json to customize.)")
-        return cfg
+        return apply_env(cfg)
     for k, v in user.items():
         if isinstance(v, dict) and isinstance(cfg.get(k), dict):
             cfg[k].update(v)
         else:
             cfg[k] = v
+    return apply_env(cfg)
+
+def apply_env(cfg):
+    """Secrets from the environment (e.g. GitHub Actions secrets) override the config file."""
+    a = cfg["alerts"]
+    for env, key in (("SCANNER_NTFY_TOPIC", "ntfy_topic"), ("SCANNER_DISCORD_WEBHOOK", "discord_webhook"),
+                     ("SCANNER_SLACK_WEBHOOK", "slack_webhook")):
+        if os.environ.get(env):
+            a[key] = os.environ[env]
+    if os.environ.get("SCANNER_EMAIL_TO"):
+        a["email"]["to"] = os.environ["SCANNER_EMAIL_TO"]
     return cfg
 
 def scan(cfg, state_path, log_path, verbose=True):
     http, now = Http(), datetime.now(timezone.utc)
     state = load_json(state_path, {"last_alert": {}})
-    results = []
-    for sym in cfg["watchlist"]:
-        sym = sym.upper()
+    cands = discover(http, cfg, now)
+    m = cfg["market"]
+    print(f"Scanning {len(cands)} symbols ({sum(c['why'] != 'watchlist' for c in cands.values())} from market discovery)")
+    signals = []
+    for sym, cand in cands.items():
         try:
-            items, errs = fetch_news(http, sym, cfg["names"].get(sym))
+            quote = fetch_quote(http, sym)
+            if cand["why"] != "watchlist" and (quote["price"] < m["min_price"] or quote["avg_dollar_volume"] < m["min_dollar_volume"]):
+                continue  # too small/illiquid to trade options on
+            items, errs = fetch_news(http, sym, cand.get("name") or cfg["names"].get(sym))
             for e in errs:
                 print(f"  {sym} news: {e}", file=sys.stderr)
             llm = claude_scores(items[:40], sym, cfg["claude_model"]) if cfg["use_claude"] and items else None
             nscore, scored = news_signal(items, now, cfg["lookback_hours"], llm)
-            quote = fetch_quote(http, sym)
         except Exception as e:
             print(f"  skip {sym}: {e}", file=sys.stderr); continue
         sig = evaluate(sym, nscore, scored, quote, cfg)
         if verbose:
             tag = f"{sig['direction']:8s} conv {sig['conviction']:.2f}" if sig else "no signal"
             print(f"{sym:6s} news {nscore:+.2f}  {quote['change_pct']:+6.2f}%  vol {quote['rel_volume']:.1f}x  {tag}"
-                  + ("  <- ALERT" if sig and sig["alert"] else ""))
-        if not sig or not sig["alert"]:
-            continue
-        key = f"{sym}:{sig['direction']}"
+                  + ("  <- candidate" if sig and sig["alert"] else ""))
+        if sig and sig["alert"]:
+            sig["why"] = cand["why"]; signals.append(sig)
+        time.sleep(0.2)
+    sent = []
+    for sig in sorted(signals, key=lambda s: -s["conviction"]):
+        if len(sent) >= cfg["max_alerts_per_run"]:
+            print(f"  (alert cap {cfg['max_alerts_per_run']} reached; {sig['symbol']} not sent)"); continue
+        sym, key = sig["symbol"], f"{sig['symbol']}:{sig['direction']}"
         last = state["last_alert"].get(key)
         if last and (now.timestamp() - last) < cfg["realert_hours"] * 3600:
             print(f"  ({sym} already alerted {sig['direction']} within {cfg['realert_hours']}h; skipping)"); continue
         try:
-            idea = fetch_option_idea(http, sym, sig["direction"], quote, cfg)
+            idea = fetch_option_idea(http, sym, sig["direction"], sig["quote"], cfg)
         except Exception as e:
             idea = {"error": f"options data unavailable ({e})"}
-        body = format_alert(sig, idea)
+        if "error" in idea and sig["direction"] == "bearish" and not cfg["margin_account"]:
+            print(f"  ({sym} bearish but {idea['error']}; nothing tradable in a cash account, skipping)"); continue
+        body = format_alert(sig, idea, cfg["margin_account"])
         send_alert(cfg, f"{sym} {sig['direction']} ({sig['conviction']:.2f})", body)
         log_alert(log_path, sig, idea if "error" not in idea else None)
         state["last_alert"][key] = now.timestamp()
-        results.append(sig)
-        time.sleep(0.3)
+        sent.append(sig)
     Path(state_path).write_text(json.dumps(state))
-    return results
+    print(f"Done: {len(signals)} candidates, {len(sent)} alerts sent.")
+    return sent
 
 def market_open(now=None):
     n = (now or datetime.now(NY)).astimezone(NY)
@@ -513,13 +615,19 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["scan", "watch", "review", "test-alert"])
     ap.add_argument("--config", default=str(HERE / "config.json"))
-    ap.add_argument("--symbols", help="comma-separated tickers to scan instead of the watchlist")
+    ap.add_argument("--symbols", help="comma-separated tickers to scan instead of the watchlist (turns off market discovery)")
+    ap.add_argument("--data-dir", default=str(HERE), help="where state.json and alerts_log.csv live")
+    ap.add_argument("--only-when-open", action="store_true", help="scan: exit quietly if the US market is closed")
     a = ap.parse_args()
     cfg = load_config(Path(a.config))
     if a.symbols:
         cfg["watchlist"] = [s.strip().upper() for s in a.symbols.split(",") if s.strip()]
-    state, log = HERE / "state.json", HERE / "alerts_log.csv"
+        cfg["market"]["enabled"] = False
+    data = Path(a.data_dir); data.mkdir(parents=True, exist_ok=True)
+    state, log = data / "state.json", data / "alerts_log.csv"
     if a.command == "scan":
+        if a.only_when_open and not market_open():
+            print(f"Market closed ({datetime.now(NY):%a %H:%M} ET); nothing to do."); return
         scan(cfg, state, log)
     elif a.command == "review":
         cmd_review(log)
