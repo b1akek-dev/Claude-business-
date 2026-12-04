@@ -1,48 +1,46 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   -0.25%  vol 0.4x  no signal
-MSFT   news -0.04   -4.06%  vol 0.5x  no signal
-NVDA   news -0.53   -7.63%  vol 0.6x  bearish  conv 0.37
-AMZN   news +0.00   -1.90%  vol 0.4x  no signal
-GOOGL  news +0.26   -2.25%  vol 0.4x  no signal
-META   news -0.04   -0.09%  vol 0.6x  no signal
-TSLA   news +0.03   -2.91%  vol 0.5x  no signal
-AMD    news -0.87   -8.16%  vol 0.5x  bearish  conv 0.58  <- candidate
-NFLX   news +0.35   -1.71%  vol 0.5x  no signal
-PLTR   news +0.00   -1.56%  vol 0.4x  no signal
-AI     news -0.70   -5.22%  vol 2.1x  bearish  conv 0.52  <- candidate
-NTSK   news +0.21   -3.19%  vol 0.9x  no signal
-VSXY   news -0.64  +10.03%  vol 1.3x  bearish  conv 0.19
-QNT    news +0.23   +5.06%  vol 1.6x  no signal
-BLBD   news -0.00   -0.19%  vol 1.0x  no signal
-IONQ   news +0.68   -0.17%  vol 1.4x  bullish  conv 0.41
-ASST   news -0.04  -12.13%  vol 1.6x  no signal
-BIIB   news +0.11   -2.53%  vol 0.8x  no signal
-FFIV   news +0.71   -2.16%  vol 1.2x  bullish  conv 0.43
-LSCC   news +0.07   +0.90%  vol 1.5x  no signal
-RSI    news +0.08   +0.08%  vol 0.6x  no signal
-SAIL   news +0.69   -3.81%  vol 0.8x  bullish  conv 0.21
-RBRK   news +0.07   +0.92%  vol 0.7x  no signal
-RGTI   news +0.17   -1.75%  vol 1.1x  no signal
-DXCM   news -0.77   +1.61%  vol 0.8x  bearish  conv 0.46  <- candidate
-MSTR   news +0.58   -9.67%  vol 1.5x  bullish  conv 0.18
-QLYS   news +0.08   -0.87%  vol 0.4x  no signal
-ZS     news -0.06   -2.49%  vol 0.4x  no signal
-PANW   news +0.21   +0.52%  vol 0.6x  no signal
-QBTS   news +0.27   -1.17%  vol 0.9x  no signal
-CRWD   news +0.33   -2.27%  vol 0.5x  no signal
-NET    news +0.21   +0.22%  vol 0.7x  no signal
-SAIC   news +0.79   +1.04%  vol 1.4x  bullish  conv 0.52  <- candidate
-BLSH   news +0.00   +1.61%  vol 1.0x  no signal
-SNDK   news +0.24   +2.89%  vol 0.9x  no signal
-NBIS   news +0.45  -10.88%  vol 0.6x  bullish  conv 0.13
-TENB   news +0.21   -0.64%  vol 0.4x  no signal
-QUBT   news +0.04   -2.90%  vol 0.9x  no signal
-URGN   news +0.00   -2.07%  vol 0.3x  no signal
-HRL    news -0.70   +3.33%  vol 0.7x  bearish  conv 0.21
-  (AMD bearish but no liquid put within 10% of the price under $600 (cheapest $1710); nothing tradable in a cash account, skipping)
-  (AI bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
+AAPL   news +0.00   -0.51%  vol 0.4x  no signal
+MSFT   news -0.04   -3.92%  vol 0.6x  no signal
+NVDA   news +0.33   -8.47%  vol 0.7x  no signal
+AMZN   news -0.23   -1.94%  vol 0.5x  no signal
+GOOGL  news +0.24   -2.66%  vol 0.5x  no signal
+META   news -0.04   -0.40%  vol 0.6x  no signal
+TSLA   news +0.03   -3.59%  vol 0.7x  no signal
+AMD    news -0.84   -8.09%  vol 0.6x  bearish  conv 0.56  <- candidate
+NFLX   news +0.32   -2.15%  vol 0.6x  no signal
+PLTR   news +0.00   -2.42%  vol 0.4x  no signal
+AI     news -0.59   -4.71%  vol 2.4x  bearish  conv 0.44
+NTSK   news +0.16   -1.89%  vol 1.1x  no signal
+VSXY   news -0.78  +10.01%  vol 1.5x  bearish  conv 0.23
+QNT    news +0.18   -3.70%  vol 2.1x  no signal
+BLBD   news -0.04   -1.40%  vol 1.1x  no signal
+IONQ   news +0.66   -9.33%  vol 1.9x  bullish  conv 0.20
+ASST   news -0.03  -13.30%  vol 1.9x  no signal
+BIIB   news +0.03   -2.20%  vol 1.0x  no signal
+FFIV   news +0.67   +0.35%  vol 1.5x  bullish  conv 0.42
+LSCC   news +0.00   +0.74%  vol 1.8x  no signal
+RSI    news +0.07   +0.00%  vol 0.7x  no signal
+SAIL   news +0.63   -2.91%  vol 0.9x  bullish  conv 0.38
+RBRK   news +0.00   +1.50%  vol 0.8x  no signal
+RGTI   news +0.12   -8.35%  vol 1.5x  no signal
+DXCM   news -0.73   +0.55%  vol 0.9x  bearish  conv 0.44
+MSTR   news +0.21   -9.37%  vol 1.8x  no signal
+QLYS   news +0.05   +0.53%  vol 0.5x  no signal
+ZS     news -0.48   -1.30%  vol 0.4x  bearish  conv 0.30
+PANW   news +0.16   +0.95%  vol 0.7x  no signal
+QBTS   news +0.22   -6.81%  vol 1.2x  no signal
+CRWD   news +0.35   -1.27%  vol 0.6x  no signal
+NET    news +0.16   +0.22%  vol 0.9x  no signal
+SAIC   news +0.74   +0.61%  vol 1.6x  bullish  conv 0.48  <- candidate
+BLSH   news +0.00   +1.44%  vol 1.2x  no signal
+SNDK   news +0.19   +2.70%  vol 1.0x  no signal
+NBIS   news +0.41  -10.76%  vol 0.7x  bullish  conv 0.12
+TENB   news +0.09   -0.29%  vol 0.5x  no signal
+QUBT   news +0.04   -8.05%  vol 1.1x  no signal
+URGN   news +0.00   -2.16%  vol 0.3x  no signal
+HRL    news -0.64   +3.10%  vol 0.9x  bearish  conv 0.19
+  (AMD bearish but no liquid put within 10% of the price under $600 (cheapest $1612); nothing tradable in a cash account, skipping)
   (SAIC already alerted bullish within 12h; skipping)
-  (DXCM bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
-Done: 4 candidates, 0 alerts sent.
+Done: 2 candidates, 0 alerts sent.
