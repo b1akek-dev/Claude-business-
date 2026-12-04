@@ -2,71 +2,55 @@
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
 AAPL   news +0.00   -1.17%  vol 0.7x  no signal
-MSFT   news +0.13   -1.98%  vol 0.7x  no signal
-NVDA   news -0.49   -0.76%  vol 0.7x  bearish  conv 0.30
+MSFT   news +0.19   -1.98%  vol 0.7x  no signal
+NVDA   news -0.46   -0.76%  vol 0.7x  bearish  conv 0.28
 AMZN   news +0.00   -1.41%  vol 0.7x  no signal
-GOOGL  news +0.51   +0.03%  vol 0.7x  bullish  conv 0.31
-META   news -0.09   -2.91%  vol 0.6x  no signal
-TSLA   news +0.06   +0.04%  vol 0.7x  no signal
-AMD    news +0.09   +7.14%  vol 0.6x  no signal
+GOOGL  news +0.38   +0.03%  vol 0.7x  bullish  conv 0.23
+META   news -0.06   -2.91%  vol 0.6x  no signal
+TSLA   news +0.04   +0.04%  vol 0.7x  no signal
+AMD    news -0.11   +7.14%  vol 0.6x  no signal
 NFLX   news +0.00   -0.70%  vol 0.9x  no signal
 PLTR   news +0.00   -1.13%  vol 0.7x  no signal
-AI     news -0.55  -34.46%  vol 7.9x  bearish  conv 0.70  <- candidate
-NTSK   news +0.80  +30.76%  vol 4.2x  bullish  conv 0.87  <- candidate
-VSXY   news -0.35  -28.32%  vol 8.4x  no signal
-QNT    news +0.07  +27.64%  vol 4.1x  no signal
-BLBD   news -0.45  -24.22%  vol 12.8x  bearish  conv 0.65  <- candidate
-IONQ   news +0.73  +20.32%  vol 3.4x  bullish  conv 0.75  <- candidate
-ASST   news -0.24  -19.88%  vol 3.9x  no signal
-BIIB   news +0.49  +18.71%  vol 5.3x  bullish  conv 0.68  <- candidate
-FFIV   news +0.99  +18.14%  vol 3.5x  bullish  conv 0.98  <- candidate
-LSCC   news +0.28  +18.09%  vol 4.2x  no signal
-RSI    news +0.31  +17.90%  vol 2.1x  no signal
-SAIL   news +0.32  +17.65%  vol 2.1x  no signal
-RBRK   news +0.20  +16.40%  vol 1.9x  no signal
-RGTI   news +0.17  +16.12%  vol 3.1x  no signal
-DXCM   news -0.34  -15.92%  vol 4.6x  no signal
-MSTR   news -0.86  -15.49%  vol 4.2x  bearish  conv 0.86  <- candidate
-QLYS   news +0.28  +15.37%  vol 1.3x  no signal
-ZS     news +0.08  +14.27%  vol 1.8x  no signal
-PANW   news +0.63  +14.17%  vol 2.4x  bullish  conv 0.72  <- candidate
-QBTS   news +0.19  +13.43%  vol 3.1x  no signal
-CRWD   news +0.64  +13.53%  vol 1.9x  bullish  conv 0.72  <- candidate
-NET    news +0.47  +13.23%  vol 2.3x  bullish  conv 0.60  <- candidate
-SAIC   news +0.95  +12.78%  vol 4.2x  bullish  conv 0.96  <- candidate
+AI     news +0.39  -34.46%  vol 7.9x  bullish  conv 0.12
+NTSK   news +0.73  +30.76%  vol 4.2x  bullish  conv 0.83  <- candidate
+VSXY   news +0.16  -28.32%  vol 8.4x  no signal
+QNT    news +0.25  +27.64%  vol 4.1x  no signal
+BLBD   news +0.01  -24.22%  vol 12.8x  no signal
+IONQ   news +0.77  +20.32%  vol 3.4x  bullish  conv 0.78  <- candidate
+ASST   news -0.14  -19.88%  vol 3.9x  no signal
+BIIB   news +0.38  +18.71%  vol 5.3x  bullish  conv 0.62  <- candidate
+FFIV   news +0.94  +18.14%  vol 3.5x  bullish  conv 0.95  <- candidate
+LSCC   news +0.18  +18.09%  vol 4.2x  no signal
+RSI    news +0.30  +17.90%  vol 2.1x  no signal
+SAIL   news +0.92  +17.65%  vol 2.1x  bullish  conv 0.93  <- candidate
+RBRK   news +0.14  +16.40%  vol 1.9x  no signal
+RGTI   news +0.25  +16.12%  vol 3.1x  no signal
+DXCM   news -0.65  -15.92%  vol 4.6x  bearish  conv 0.77  <- candidate
+MSTR   news -0.50  -15.49%  vol 4.2x  bearish  conv 0.64  <- candidate
+QLYS   news +0.20  +15.37%  vol 1.3x  no signal
+ZS     news +0.03  +14.27%  vol 1.8x  no signal
+PANW   news +0.41  +14.17%  vol 2.4x  bullish  conv 0.59  <- candidate
+QBTS   news +0.25  +13.43%  vol 3.1x  no signal
+CRWD   news +0.38  +13.53%  vol 1.9x  bullish  conv 0.56  <- candidate
+NET    news +0.59  +13.23%  vol 2.3x  bullish  conv 0.67  <- candidate
+SAIC   news +0.61  +12.78%  vol 4.2x  bullish  conv 0.75  <- candidate
 BLSH   news +0.00  -12.66%  vol 1.8x  no signal
-SNDK   news +0.41  +12.27%  vol 1.2x  bullish  conv 0.38
-NBIS   news +0.09  +12.25%  vol 0.9x  no signal
-TENB   news +0.51  +12.19%  vol 2.7x  bullish  conv 0.62  <- candidate
-QUBT   news +0.09  +11.89%  vol 3.3x  no signal
+SNDK   news +0.49  +12.27%  vol 1.2x  bullish  conv 0.42
+NBIS   news +0.49  +12.25%  vol 0.9x  bullish  conv 0.35
+TENB   news +0.34  +12.19%  vol 2.7x  no signal
+QUBT   news +0.06  +11.89%  vol 3.3x  no signal
 URGN   news +0.00  -11.64%  vol 2.0x  no signal
-HRL    news -0.60  -11.60%  vol 4.2x  bearish  conv 0.74  <- candidate
+HRL    news -0.57  -11.60%  vol 4.2x  bearish  conv 0.72  <- candidate
   (FFIV already alerted bullish within 12h; skipping)
-  (SAIC already alerted bullish within 12h; skipping)
+  (SAIL already alerted bullish within 12h; skipping)
   (NTSK already alerted bullish within 12h; skipping)
-  (MSTR already alerted bearish within 12h; skipping)
   (IONQ already alerted bullish within 12h; skipping)
+  (DXCM bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
+  (SAIC already alerted bullish within 12h; skipping)
   (HRL bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
-
-======================================================================
-PANW ▲ BULLISH  conviction 0.72  (news +0.63)
-Found via: market mover
-Price $461.91 (+14.2% today, +2.6σ; 5d +29.7%), volume 2.4x normal
-News:
-  [+0.25 price up (news follows price)] Palo Alto PANW and IBM Stock Surge After the NSA Post-Quantum Cybersecurity Warning - FXLeaders (FXLeaders)
-    https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWJlU2ttNEdnNFpMNUJHNGtSbTRKQUFfLUIwRWNaWHpHUzZiV056WHJ3MnNLWThPRlRnZjNlT2dOOUN2alJzeVFuRVFTUzVlZ2hxbmNVdW5BeWEzM0FJR0M5UktnRVd6RGRKaTZmWlQxQnVfb0FlR1l0U0w0ZHhuTmdjOWFEd21qQTFEVTNia0RWdUtJTHpBU1l5V1FDVHI1WENtQnZSTk5GWGR4YWQ3NHRhQXM3SjZPNXRDVk0tWW9oSE9L?oc=5
-  [+0.50 upgrade] Cybersecurity Stocks Rally, PANW Jumps Over 14% as Eight Tech Giants Including Anthropic Urge Accelerated Post-Quantum Cryptography Upgrade - TradingKey (TradingKey)
-    https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWXdmc1E5Y2dlSEV5aDdVWVF4NnpjMlRrTFMwcU5VSG81eW96QURROG9MVTd0Vi1HTGpscUplSTRieWdGZUtZbEtFWHQtQ2o1V29tNFFPSXRQOFJHNGd3dGZhSkJGWF9VZlBNMHlud1lyUHdablk4Y1NqdkJmNHpfc2VpdXdxUFNzSndrTlIwWUluU2hpeENGYjhxdXJvVlBtYVVDT0dRQ0ZnN1NiSDI3NGtnN3p6QUlybnZydy1VSHVGaTNnMGtDM0ptaVZuVmpTN0d0MVRfYlRzRTNKSFhOeA?oc=5
-  [+0.50 upgrade] Palo Alto Networks (PANW) Surges 14% to New High on Encryption Upgrade Calls - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMisgFBVV95cUxOTndoaDlLWHRyLVhJYmgyNVo0YnpqLUhTX3VXS19nQUFuQXQxaWlrcmVpd21TZGtfZlphVDl3VlVNeEZTZU9mbzBQZHNIVUNMX2Z6LS1QUFNpdzhGYy1rbXQzUGtUV3RNNHY1YXhabzBIUUNGb1lvM2pYY2VCblY4cWFzMTJIRDRDcmhXTHNKRVJsakltdWNtWFFlTTI1TW5md0FNLVdZOHJfbmY0MHFwMmJB?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: no liquid call within 10% of the price under $600 (cheapest $3583))
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-  (CRWD already alerted bullish within 12h; skipping)
-  (AI bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
-  (BIIB already alerted bullish within 12h; skipping)
-  (BLBD bearish but no liquid put within 10% of the price under $600; nothing tradable in a cash account, skipping)
-  (TENB already alerted bullish within 12h; skipping)
   (NET already alerted bullish within 12h; skipping)
-Done: 13 candidates, 1 alerts sent.
+  (MSTR already alerted bearish within 12h; skipping)
+  (BIIB already alerted bullish within 12h; skipping)
+  (PANW already alerted bullish within 12h; skipping)
+  (CRWD already alerted bullish within 12h; skipping)
+Done: 12 candidates, 0 alerts sent.
