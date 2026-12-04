@@ -122,5 +122,38 @@ class Market(unittest.TestCase):
         sig = s.evaluate("ACME", -0.8, [], flat_quote(-3, 2), cfg())
         self.assertNotIn("short", s.strategy_text(sig, margin=False).lower())
 
+class Nasdaq(unittest.TestCase):
+    # Rows as Nasdaq returned them from GitHub's servers on 2026-12-04.
+    CHAIN = {"table": {"rows": [
+        {"expirygroup": "December 24, 2026", "expiryDate": None, "strike": None},
+        {"expirygroup": "", "expiryDate": "Dec 24", "c_Bid": "2.56", "c_Ask": "2.70", "c_Volume": "774", "c_Openinterest": "1184",
+         "strike": "360.00", "p_Bid": "14.75", "p_Ask": "15.80", "p_Volume": "21", "p_Openinterest": "866"},
+        {"expirygroup": "", "expiryDate": "Dec 24", "c_Bid": "0.79", "c_Ask": "0.90", "c_Volume": "577", "c_Openinterest": "6446",
+         "strike": "370.00", "p_Bid": "21.95", "p_Ask": "25.25", "p_Volume": "--", "p_Openinterest": "187"}]}}
+
+    def test_num(self):
+        self.assertEqual(s.num("$1,234.50"), 1234.5); self.assertEqual(s.num("-94.17%"), -94.17)
+        self.assertEqual(s.num("--"), 0.0); self.assertEqual(s.num(None), 0.0)
+
+    def test_chain(self):
+        chains = s.parse_nasdaq_chain("AAPL", self.CHAIN, 346.77)
+        (exp, ch), = chains.items()
+        c = ch["calls"][0]
+        self.assertEqual(c["contractSymbol"], "AAPL261224C00360000")
+        self.assertEqual(ch["puts"][1]["contractSymbol"], "AAPL261224P00370000")
+        self.assertEqual(c["openInterest"], 1184); self.assertEqual(ch["puts"][1]["volume"], 0)
+
+    def test_implied_vol_roundtrip(self):
+        price = s._bs(100, 105, 30 / 365, 0.04, 0.35, True)
+        self.assertAlmostEqual(s.implied_vol(price, 100, 105, 30 / 365, 0.04, True), 0.35, places=4)
+        self.assertIsNone(s.implied_vol(0.5, 100, 90, 30 / 365, 0.04, True))  # below intrinsic
+
+    def test_screener_filters(self):
+        rows = [{"symbol": "MU", "name": "Micron", "lastsale": "$760.8", "pctchange": "5.7%", "marketCap": "850,000,000,000", "volume": "30,000,000"},
+                {"symbol": "PRENW", "lastsale": "$0.0061", "pctchange": "454%", "marketCap": "0"},
+                {"symbol": "ABC^A", "lastsale": "$25", "pctchange": "1%", "marketCap": "1,000,000,000"},
+                {"symbol": "TINY", "lastsale": "$12", "pctchange": "30%", "marketCap": "50,000,000"}]
+        self.assertEqual(set(s.rank_screener(rows, s.DEFAULTS["market"])), {"MU"})
+
 if __name__ == "__main__":
     unittest.main()

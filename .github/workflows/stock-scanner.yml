@@ -7,7 +7,7 @@ on:
     - cron: "7,37 13-21 * * 1-5"
   workflow_dispatch: {}
   push:
-    # Temporary: one test run when this file changes on the development branch.
+    # Test run when this file changes on the development branch (remove once merged).
     branches: [claude/happy-davinci-99geta]
     paths: [".github/workflows/stock-scanner.yml"]
 

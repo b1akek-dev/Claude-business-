@@ -46,7 +46,6 @@ DEFAULTS = {
     "market": {                   # whole-market discovery: today's unusual movers and fresh press releases
         "enabled": True, "max_candidates": 40, "min_price": 5.0,
         "min_dollar_volume": 20_000_000, "min_market_cap": 300_000_000,
-        "screeners": ["day_gainers", "day_losers", "most_actives"],
         "press_feeds": ["https://www.prnewswire.com/rss/news-releases-list.rss",
                         "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"]},
     "max_alerts_per_run": 5,
@@ -72,33 +71,44 @@ DEFAULTS = {
 
 class Http:
     def __init__(self):
-        self.jar = CookieJar()
-        self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar))
-        self.crumb = None
+        self.opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CookieJar()))
+        self.asset_class = {}
 
-    def get(self, url, timeout=20):
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    def get(self, url, timeout=20, accept="*/*"):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
         for attempt in range(3):
             try:
                 with self.opener.open(req, timeout=timeout) as r:
                     return r.read()
             except urllib.error.HTTPError as e:
-                if e.code == 429 and attempt < 2:
-                    time.sleep(2 * (attempt + 1)); continue
+                if e.code in (429, 502, 503) and attempt < 2:
+                    time.sleep(3 * (attempt + 1)); continue
                 raise
 
     def json(self, url):
-        return json.loads(self.get(url))
+        return json.loads(self.get(url, accept="application/json"))
 
-    def yahoo_crumb(self):
-        """Yahoo's options endpoint needs a session cookie plus a 'crumb' token."""
-        if self.crumb is None:
-            try:
-                self.get("https://fc.yahoo.com")
-            except urllib.error.HTTPError:
-                pass  # returns 404 but still sets the cookie
-            self.crumb = self.get("https://query1.finance.yahoo.com/v1/test/getcrumb").decode().strip()
-        return self.crumb
+    def nasdaq(self, sym, path, query=""):
+        """GET api.nasdaq.com/api/quote/{SYM}/{path}; tries stocks then etf. Returns the 'data' object."""
+        classes = [self.asset_class[sym]] if sym in self.asset_class else ["stocks", "etf"]
+        for ac in classes:
+            d = self.json(f"https://api.nasdaq.com/api/quote/{urllib.parse.quote(sym)}/{path}?assetclass={ac}{query}")
+            if d.get("data"):
+                self.asset_class[sym] = ac
+                return d["data"]
+        raise ValueError(f"no Nasdaq data for {sym} ({path})")
+
+def num(s):
+    """'$1,234.50' / '+1.2%' / '--' -> float (0.0 when missing)."""
+    if s is None:
+        return 0.0
+    if isinstance(s, (int, float)):
+        return float(s)
+    s = re.sub(r"[$,%+\s]", "", str(s))
+    try:
+        return float(s)
+    except ValueError:
+        return 0.0
 
 # ---------------------------------------------------------------- news
 
@@ -261,30 +271,23 @@ def news_signal(items, now, lookback_h, llm=None):
 
 # ---------------------------------------------------------------- whole-market discovery
 
-US_EXCH = {"NMS", "NGM", "NCM", "NYQ", "ASE", "PCX", "BTS", "NASDAQ", "NYSE"}
 PR_TICKER = re.compile(r"\((?:NASDAQ|Nasdaq|NYSE|NYSE American|NYSE Arca|NYSE MKT|AMEX|Cboe(?: BZX)?)(?:\s*(?:GS|GM|CM))?\s*:\s*([A-Z]{1,5}(?:\.[A-Z])?)\)")
 
 def screener_candidates(http, m):
-    """Yahoo's predefined screeners: today's biggest gainers, losers and most active US stocks."""
+    """Every US-listed stock from Nasdaq's screener (Nasdaq, NYSE, NYSE American), ranked by today's move."""
+    rows = http.json("https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true")["data"]["rows"]
+    return rank_screener(rows, m)
+
+def rank_screener(rows, m):
     out = {}
-    crumb = urllib.parse.quote(http.yahoo_crumb())
-    for scr in m["screeners"]:
-        try:
-            data = http.json("https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved"
-                             f"?formatted=false&count=100&scrIds={scr}&crumb={crumb}")
-            quotes = data["finance"]["result"][0]["quotes"]
-        except Exception as e:
-            print(f"  screener {scr}: {e}", file=sys.stderr); continue
-        for q in quotes:
-            sym, px = q.get("symbol", ""), q.get("regularMarketPrice") or 0
-            avg_vol = q.get("averageDailyVolume3Month") or 0
-            if (q.get("quoteType") != "EQUITY" or q.get("exchange") not in US_EXCH or "." in sym or "-" in sym
-                    or px < m["min_price"] or px * avg_vol < m["min_dollar_volume"]
-                    or (q.get("marketCap") or 0) < m["min_market_cap"]):
-                continue
-            rel = (q.get("regularMarketVolume") or 0) / avg_vol if avg_vol else 0
-            out[sym] = {"why": scr, "rank": abs(q.get("regularMarketChangePercent") or 0) + 2 * rel,
-                        "name": q.get("shortName") or q.get("longName")}
+    for r in rows:
+        sym = (r.get("symbol") or "").strip().upper()
+        if not re.fullmatch(r"[A-Z]{1,5}", sym):
+            continue  # skips warrants, units, preferreds (e.g. ABC^A, ABC/WS)
+        px, cap, vol = num(r.get("lastsale")), num(r.get("marketCap")), num(r.get("volume"))
+        if px < m["min_price"] or cap < m["min_market_cap"] or (vol and px * vol < m["min_dollar_volume"] / 4):
+            continue
+        out[sym] = {"why": "market mover", "rank": abs(num(r.get("pctchange"))), "name": r.get("name")}
     return out
 
 def press_candidates(http, feeds, now, hours=6):
@@ -314,7 +317,7 @@ def discover(http, cfg, now):
         try:
             found.update(screener_candidates(http, m))
         except Exception as e:
-            print(f"  market screeners unavailable: {e}", file=sys.stderr)
+            print(f"  market screener unavailable: {e}", file=sys.stderr)
         for sym, c in press_candidates(http, m.get("press_feeds", []), now).items():
             found.setdefault(sym, c)
         ranked = sorted((kv for kv in found.items() if kv[0] not in cands), key=lambda kv: -kv[1]["rank"])
@@ -324,12 +327,26 @@ def discover(http, cfg, now):
 # ---------------------------------------------------------------- prices
 
 def fetch_quote(http, sym):
-    res = http.json(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=3mo&interval=1d")
-    res = res["chart"]["result"][0]
-    q = res["indicators"]["quote"][0]
-    rows = [(c, v) for c, v in zip(q["close"], q["volume"]) if c is not None]
-    closes = [c for c, _ in rows]; vols = [v or 0 for _, v in rows]
-    return quote_stats(closes, vols, res["meta"].get("regularMarketPrice") or closes[-1])
+    """Today's price/volume plus ~3 months of daily history, from Nasdaq."""
+    today = datetime.now(NY).date()
+    hist = http.nasdaq(sym, "historical", f"&fromdate={today - timedelta(days=100)}&todate={today}&limit=100")
+    rows = []
+    for r in (hist.get("tradesTable") or {}).get("rows") or []:
+        d = datetime.strptime(r["date"], "%m/%d/%Y").date()
+        if d < today and num(r["close"]) > 0:
+            rows.append((d, num(r["close"]), num(r["volume"])))
+    rows.sort()
+    closes, vols = [c for _, c, _ in rows], [v for _, _, v in rows]
+    info = http.nasdaq(sym, "info")
+    pd = info.get("primaryData") or {}
+    price = num(pd.get("lastSalePrice")) or closes[-1]
+    today_vol = num(pd.get("volume"))
+    status = (info.get("marketStatus") or "").lower()
+    open_now = market_open() and not any(w in status for w in ("pre", "after", "close"))
+    if not open_now:          # pre/after-market: judge the last full session
+        price, today_vol = closes[-1], vols[-1]
+        closes, vols = closes[:-1], vols[:-1]
+    return quote_stats(closes + [price], vols + [today_vol], price)
 
 def quote_stats(closes, vols, price):
     if len(closes) < 22:
@@ -351,14 +368,58 @@ def quote_stats(closes, vols, price):
 
 def fetch_option_idea(http, sym, direction, quote, cfg):
     o = cfg["options"]
-    crumb = urllib.parse.quote(http.yahoo_crumb())
-    base = f"https://query1.finance.yahoo.com/v7/finance/options/{urllib.parse.quote(sym)}?crumb={crumb}"
-    first = http.json(base)["optionChain"]["result"][0]
-    exp = pick_expiry(first.get("expirationDates", []), time.time(), o)
+    today = datetime.now(NY).date()
+    data = http.nasdaq(sym, "option-chain", f"&limit=2000&fromdate={today + timedelta(days=o['min_dte'])}"
+                       f"&todate={today + timedelta(days=o['max_dte'])}&excode=oprac&callput=callput&money=all&type=all")
+    chains = parse_nasdaq_chain(sym, data, quote["price"])
+    exp = pick_expiry(list(chains), time.time(), o)
     if exp is None:
         return {"error": f"no expiry between {o['min_dte']} and {o['max_dte']} days"}
-    chain = http.json(f"{base}&date={exp}")["optionChain"]["result"][0]
-    return build_idea(chain, direction, quote, cfg, first.get("quote", {}))
+    return build_idea({"options": [chains[exp]]}, direction, quote, cfg, {"earningsTimestamp": fetch_earnings_ts(http, sym)})
+
+def parse_nasdaq_chain(sym, data, spot, rate=0.04):
+    """Nasdaq option-chain rows -> {expiry_ts: {"calls": [...], "puts": [...]}} with implied volatility filled in."""
+    chains, exp_ts, exp_date = {}, None, None
+    for r in ((data.get("table") or {}).get("rows")) or []:
+        if r.get("expirygroup"):
+            exp_date = datetime.strptime(r["expirygroup"], "%B %d, %Y")
+            exp_ts = exp_date.replace(hour=21, tzinfo=timezone.utc).timestamp()  # ~4pm New York
+            chains.setdefault(exp_ts, {"calls": [], "puts": []})
+            continue
+        if exp_ts is None or not r.get("strike"):
+            continue
+        k = num(r["strike"]); years = max(1 / 365, (exp_ts - time.time()) / (365 * 86400))
+        for side, pre, cp in (("calls", "c_", "C"), ("puts", "p_", "P")):
+            bid, ask = num(r.get(pre + "Bid")), num(r.get(pre + "Ask"))
+            chains[exp_ts][side].append({
+                "contractSymbol": f"{sym}{exp_date:%y%m%d}{cp}{round(k * 1000):08d}", "strike": k,
+                "bid": bid, "ask": ask, "openInterest": int(num(r.get(pre + "Openinterest"))),
+                "volume": int(num(r.get(pre + "Volume"))), "expiration": exp_ts,
+                "impliedVolatility": implied_vol((bid + ask) / 2, spot, k, years, rate, cp == "C") if bid > 0 and ask > 0 else None})
+    return chains
+
+def _bs(spot, k, t, r, vol, call):
+    d1 = (math.log(spot / k) + (r + vol * vol / 2) * t) / (vol * math.sqrt(t)); d2 = d1 - vol * math.sqrt(t)
+    n = lambda x: 0.5 * (1 + math.erf(x / math.sqrt(2)))
+    return spot * n(d1) - k * math.exp(-r * t) * n(d2) if call else k * math.exp(-r * t) * n(-d2) - spot * n(-d1)
+
+def implied_vol(price, spot, k, t, r, call):
+    """Black-Scholes implied volatility by bisection; None if the price is below intrinsic value."""
+    lo, hi = 0.01, 5.0
+    if not (_bs(spot, k, t, r, lo, call) <= price <= _bs(spot, k, t, r, hi, call)):
+        return None
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if _bs(spot, k, t, r, mid, call) < price else (lo, mid)
+    return (lo + hi) / 2
+
+def fetch_earnings_ts(http, sym):
+    try:
+        d = http.json(f"https://api.nasdaq.com/api/analyst/{urllib.parse.quote(sym)}/earnings-date")["data"]
+        m = re.search(r"(\d{2}/\d{2}/\d{4})", d.get("reportText") or "")
+        return datetime.strptime(m.group(1), "%m/%d/%Y").replace(hour=12, tzinfo=timezone.utc).timestamp() if m else None
+    except Exception:
+        return None
 
 def pick_expiry(dates, now_ts, o):
     ok = [d for d in dates if o["min_dte"] <= (d - now_ts) / 86400 <= o["max_dte"]]
@@ -385,6 +446,7 @@ def build_idea(chain, direction, quote, cfg, meta):
     c = min(affordable, key=lambda c: abs(c["strike"] - target))
     mid = (c["bid"] + c["ask"]) / 2
     atm = min((x for x in contracts if x.get("impliedVolatility")), key=lambda x: abs(x["strike"] - price), default=c)
+    # (Nasdaq's own IV column is empty, so implied volatility is computed from the bid/ask midpoint.)
     iv = atm.get("impliedVolatility") or c.get("impliedVolatility") or 0
     iv_ratio = iv / quote["realized_vol"] if quote["realized_vol"] else None
     exp_ts = c["expiration"]; dte = max(1, round((exp_ts - time.time()) / 86400))
