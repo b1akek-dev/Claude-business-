@@ -1,0 +1,20 @@
+  market screeners unavailable: HTTP Error 429: Too Many Requests
+  press feed www.globenewswire.com: HTTP Error 403: Forbidden
+  skip AAPL: HTTP Error 429: Too Many Requests
+  skip MSFT: HTTP Error 429: Too Many Requests
+  skip NVDA: HTTP Error 429: Too Many Requests
+  skip AMZN: HTTP Error 429: Too Many Requests
+  skip GOOGL: HTTP Error 429: Too Many Requests
+  skip META: HTTP Error 429: Too Many Requests
+  skip TSLA: HTTP Error 429: Too Many Requests
+  skip AMD: HTTP Error 429: Too Many Requests
+  skip NFLX: HTTP Error 429: Too Many Requests
+  skip PLTR: HTTP Error 429: Too Many Requests
+  skip OI: HTTP Error 429: Too Many Requests
+  skip TENX: HTTP Error 429: Too Many Requests
+  skip LEN: HTTP Error 429: Too Many Requests
+  skip KGC: HTTP Error 429: Too Many Requests
+  skip INTC: HTTP Error 429: Too Many Requests
+(no config.json; using defaults. Copy config.example.json to config.json to customize.)
+Scanning 15 symbols (5 from market discovery)
+Done: 0 candidates, 0 alerts sent.
