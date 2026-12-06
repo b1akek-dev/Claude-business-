@@ -1,0 +1,15 @@
+universe: 800 stocks with market cap >= $2B
+  100/800 done, 358 events, 433s
+  200/800 done, 712 events, 871s
+  300/800 done, 1064 events, 1310s
+  400/800 done, 1391 events, 1735s
+  500/800 done, 1703 events, 2163s
+  600/800 done, 2054 events, 2591s
+  700/800 done, 2391 events, 3060s
+  800/800 done, 2729 events, 3517s
+/home/runner/work/Claude-business-/Claude-business-/investing/news_alerts/backtest.py:146: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  summary = {"generated": datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "universe": len(uni), "failures": failures,
+{"universe": 800, "failures": 0, "date_range": ["2025-11-12", "2026-11-04"]}
+bull {"n": 360, "5d": {"hit_rate": 0.506, "mean_ret_pct": 0.09, "median_ret_pct": 0.08, "mean_excess_pct": -0.3, "excess_95ci": [-0.95, 0.34]}, "10d": {"hit_rate": 0.475, "mean_ret_pct": 0.01, "median_ret_pct": -0.59, "mean_excess_pct": -0.28, "excess_95ci": [-1.09, 0.54]}, "20d": {"hit_rate": 0.489, "mean_ret_pct": 0.74, "median_ret_pct": -0.5, "mean_excess_pct": 0.88, "excess_95ci": [-0.35, 2.12]}, "stop_target_exit": {"win_rate": 0.417, "mean_ret_pct": -0.52, "by_exit": {"target": 85, "stop": 177, "time": 98}, "mean_days_held": 12.1}}
+bear {"n": 78, "5d": {"hit_rate": 0.423, "mean_ret_pct": -1.23, "median_ret_pct": -0.75, "mean_excess_pct": -0.91, "excess_95ci": [-2.32, 0.49]}, "10d": {"hit_rate": 0.436, "mean_ret_pct": -0.81, "median_ret_pct": -1.66, "mean_excess_pct": -0.37, "excess_95ci": [-2.28, 1.55]}, "20d": {"hit_rate": 0.577, "mean_ret_pct": 0.31, "median_ret_pct": 1.56, "mean_excess_pct": -0.15, "excess_95ci": [-2.5, 2.2]}, "stop_target_exit": {"win_rate": 0.487, "mean_ret_pct": -0.28, "by_exit": {"target": 16, "stop": 33, "time": 29}, "mean_days_held": 13.4}}
+baseline_all_events_long {"n": 2729, "5d": {"hit_rate": 0.554, "mean_ret_pct": 0.57, "median_ret_pct": 0.55, "mean_excess_pct": 0.15, "excess_95ci": [-0.08, 0.37]}, "10d": {"hit_rate": 0.523, "mean_ret_pct": 0.62, "median_ret_pct": 0.3, "mean_excess_pct": 0.17, "excess_95ci": [-0.11, 0.45]}, "20d": {"hit_rate": 0.495, "mean_ret_pct": 0.54, "median_ret_pct": -0.09, "mean_excess_pct": 0.58, "excess_95ci": [0.17, 0.99]}, "stop_target_exit": {"win_rate": 0.462, "mean_ret_pct": 0.35, "by_exit": {"target": 757, "stop": 1132, "time": 840}, "mean_days_held": 12.5}}
