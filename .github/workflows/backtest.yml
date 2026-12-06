@@ -1,0 +1,37 @@
+name: Earnings-drift backtest
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [claude/happy-davinci-99geta]
+    paths: ["investing/news_alerts/backtest.py", ".github/workflows/backtest.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-scanner   # shares the scanner-data branch with the scanner; never run both at once
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run backtest
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: mkdir -p bt && python3 investing/news_alerts/backtest.py --out bt 2>&1 | tee backtest_run.log
+      - name: Save results on scanner-data
+        if: always()
+        run: |
+          git fetch --depth=1 origin scanner-data:scanner-data
+          git worktree add data scanner-data
+          mkdir -p data/backtest
+          cp -f bt/summary.json bt/events.csv data/backtest/ 2>/dev/null || true
+          cp -f backtest_run.log data/backtest/run.log
+          cd data && git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name=stock-scanner-bot -c user.email=github-actions[bot]@users.noreply.github.com commit -qm "backtest ${{ github.run_id }}"
+          git push origin scanner-data
