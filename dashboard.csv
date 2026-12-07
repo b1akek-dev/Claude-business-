@@ -1,18 +1,18 @@
 alerted_at,date,days_since,symbol,direction,conviction,price_then,price_now,move_pct,move_in_favor_pct,right,contract,option_price_then,headline
-2026-12-04T09:55:02Z,2026-12-04,3.4,FFIV,bullish,0.98,391.9,396.36,1.14,1.14,yes,,,"F5 (FFIV) to Acquire AI Agent Security Firm Zenity for About $700M, Raises FY2027 Outlook - GuruFocus"
-2026-12-04T09:55:05Z,2026-12-04,3.4,SAIC,bullish,0.96,169.18,166.37,-1.66,-1.66,no,,,SAIC stock lifts fiscal 2027 outlook after strong third quarter - AD HOC NEWS
-2026-12-04T09:55:09Z,2026-12-04,3.4,NTSK,bullish,0.88,37.03,34.26,-7.48,-7.48,no,NTSK270115C00037000,4.3,Why Is Netskope (NTSK) Stock Up in Premarket Trading Today? Q3 Beat and Raised Outlook - GuruFocus
-2026-12-04T09:55:12Z,2026-12-04,3.4,MSTR,bearish,0.82,70.96,64.89,-8.55,8.55,yes,MSTR261231P00065000,6.0,Strategy stock tumbles 15% as death cross flashes (MSTR:NASDAQ) - Seeking Alpha
-2026-12-04T09:55:14Z,2026-12-04,3.4,IONQ,bullish,0.76,34.64,31.09,-10.26,-10.26,no,IONQ261231C00035000,3.6,Own IonQ? Past Jumps Hint At Some Give-Back - Trefis
-2026-12-04T10:00:24Z,2026-12-04,3.4,BIIB,bullish,0.69,308.25,295.77,-4.05,-4.05,no,,,Biogen Inc (BIIB) Shares Surge 18.7% -- What GF Score of 70 Tells Investors - GuruFocus
-2026-12-04T10:00:28Z,2026-12-04,3.4,RSI,bullish,0.65,12.91,13.12,1.59,1.59,yes,,,"RSI Upgraded by JP Morgan to Overweight, Price Target Held at $18 - GuruFocus"
-2026-12-04T10:00:40Z,2026-12-04,3.4,TENB,bullish,0.6,55.97,54.06,-3.4,-3.4,no,TENB270115C00055000,5.7,Tenable (NASDAQ:TENB) Stock: 13% Surge as Post-Quantum Cryptography Advisory Lifts Cybersecurity and Guidance Rises - Kalkine
-2026-12-04T10:00:46Z,2026-12-04,3.4,CRWD,bullish,0.58,271.62,245.06,-9.78,-9.78,no,,,CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. - Barchart.com
-2026-12-04T10:00:52Z,2026-12-04,3.4,NET,bullish,0.53,373.65,361.98,-3.12,-3.12,no,,,"Cloudflare (NET) Stock Pops 9% as CEO Prince Pushes ""Post-AI"" Encryption Upgrade - Blockonomi"
-2026-12-04T10:08:12Z,2026-12-04,3.4,SAIL,bullish,0.64,27.46,23.52,-14.35,-14.35,no,,,"SailPoint, Inc. (SAIL) Soars 17.7%: Is Further Upside Left in the Stock? - Yahoo Finance"
-2026-12-04T10:08:19Z,2026-12-04,3.4,SNDK,bullish,0.51,101.12,90.45,-10.55,-10.55,no,,,SNDK Stock Surges 12.27% to $101.12 - JournalArta
-2026-12-04T10:16:13Z,2026-12-04,3.4,PANW,bullish,0.72,461.91,453.83,-1.75,-1.75,no,,,Palo Alto PANW and IBM Stock Surge After the NSA Post-Quantum Cybersecurity Warning - FXLeaders
+2026-12-04T09:55:02Z,2026-12-04,3.5,FFIV,bullish,0.98,391.9,395.88,1.02,1.02,yes,,,"F5 (FFIV) to Acquire AI Agent Security Firm Zenity for About $700M, Raises FY2027 Outlook - GuruFocus"
+2026-12-04T09:55:05Z,2026-12-04,3.5,SAIC,bullish,0.96,169.18,170.34,0.69,0.69,yes,,,SAIC stock lifts fiscal 2027 outlook after strong third quarter - AD HOC NEWS
+2026-12-04T09:55:09Z,2026-12-04,3.5,NTSK,bullish,0.88,37.03,34.84,-5.9,-5.9,no,NTSK270115C00037000,4.3,Why Is Netskope (NTSK) Stock Up in Premarket Trading Today? Q3 Beat and Raised Outlook - GuruFocus
+2026-12-04T09:55:12Z,2026-12-04,3.5,MSTR,bearish,0.82,70.96,65.14,-8.2,8.2,yes,MSTR261231P00065000,6.0,Strategy stock tumbles 15% as death cross flashes (MSTR:NASDAQ) - Seeking Alpha
+2026-12-04T09:55:14Z,2026-12-04,3.5,IONQ,bullish,0.76,34.64,31.46,-9.18,-9.18,no,IONQ261231C00035000,3.6,Own IonQ? Past Jumps Hint At Some Give-Back - Trefis
+2026-12-04T10:00:24Z,2026-12-04,3.5,BIIB,bullish,0.69,308.25,294.99,-4.3,-4.3,no,,,Biogen Inc (BIIB) Shares Surge 18.7% -- What GF Score of 70 Tells Investors - GuruFocus
+2026-12-04T10:00:28Z,2026-12-04,3.5,RSI,bullish,0.65,12.91,13.14,1.78,1.78,yes,,,"RSI Upgraded by JP Morgan to Overweight, Price Target Held at $18 - GuruFocus"
+2026-12-04T10:00:40Z,2026-12-04,3.5,TENB,bullish,0.6,55.97,53.21,-4.94,-4.94,no,TENB270115C00055000,5.7,Tenable (NASDAQ:TENB) Stock: 13% Surge as Post-Quantum Cryptography Advisory Lifts Cybersecurity and Guidance Rises - Kalkine
+2026-12-04T10:00:46Z,2026-12-04,3.5,CRWD,bullish,0.58,271.62,245.47,-9.63,-9.63,no,,,CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. - Barchart.com
+2026-12-04T10:00:52Z,2026-12-04,3.5,NET,bullish,0.53,373.65,361.7,-3.2,-3.2,no,,,"Cloudflare (NET) Stock Pops 9% as CEO Prince Pushes ""Post-AI"" Encryption Upgrade - Blockonomi"
+2026-12-04T10:08:12Z,2026-12-04,3.5,SAIL,bullish,0.64,27.46,23.68,-13.78,-13.78,no,,,"SailPoint, Inc. (SAIL) Soars 17.7%: Is Further Upside Left in the Stock? - Yahoo Finance"
+2026-12-04T10:08:19Z,2026-12-04,3.5,SNDK,bullish,0.51,101.12,90.25,-10.75,-10.75,no,,,SNDK Stock Surges 12.27% to $101.12 - JournalArta
+2026-12-04T10:16:13Z,2026-12-04,3.5,PANW,bullish,0.72,461.91,455.0,-1.5,-1.5,no,,,Palo Alto PANW and IBM Stock Surge After the NSA Post-Quantum Cybersecurity Warning - FXLeaders
 2026-12-04T15:43:00Z,2026-12-04,3.2,NVDA,bearish,0.5,137.18,129.96,-5.26,5.26,yes,NVDA261231P00125000,4.47,Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report - GuruFocus
-2026-12-07T14:33:42Z,2026-12-07,0.3,S,bullish,0.52,32.83,32.23,-1.84,-1.84,no,,,Novo Nordisk A/S - share repurchase programme - www.marketscreener.com
-2026-12-07T14:33:44Z,2026-12-07,0.3,IONQ,bullish,0.5,31.01,31.09,0.24,0.24,yes,,,IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer - Yahoo Finance
+2026-12-07T14:33:42Z,2026-12-07,0.3,S,bullish,0.52,32.83,32.1,-2.22,-2.22,no,,,Novo Nordisk A/S - share repurchase programme - www.marketscreener.com
+2026-12-07T14:33:44Z,2026-12-07,0.3,IONQ,bullish,0.5,31.01,31.46,1.45,1.45,yes,,,IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer - Yahoo Finance
 2026-12-07T14:33:50Z,2026-12-07,0.3,NVDA,bearish,0.47,129.75,129.96,0.16,-0.16,no,NVDA270108P00120000,5.4,NVIDIA (NASDAQ:NVDA) Stock Price Target Lowered at Robert W. Baird - MarketBeat
