@@ -1,40 +1,40 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   +0.21%  vol 0.3x  no signal
-MSFT   news +0.00   +0.54%  vol 0.3x  no signal
-NVDA   news -0.47   -5.78%  vol 0.5x  bearish  conv 0.32
-AMZN   news +0.65   +0.58%  vol 0.3x  bullish  conv 0.41
-GOOGL  news +0.23   +1.26%  vol 0.3x  no signal
-META   news -0.05   +4.49%  vol 0.5x  no signal
-TSLA   news +0.29  -10.83%  vol 1.4x  no signal
-AMD    news -0.38   -5.59%  vol 0.3x  bearish  conv 0.27
-NFLX   news +0.00   +1.26%  vol 0.3x  no signal
-PLTR   news +0.00   -0.64%  vol 0.3x  no signal
-FRHC   news -0.50   +0.58%  vol 1.0x  bearish  conv 0.30
-ATRC   news +0.00   -7.72%  vol 0.6x  no signal
-S      news +0.74   +2.46%  vol 1.1x  bullish  conv 0.49  <- candidate
-CBRS   news +0.00   -7.54%  vol 0.3x  no signal
-UMAC   news +0.00   -6.40%  vol 0.4x  no signal
-DOCU   news +0.62   +3.22%  vol 0.6x  bullish  conv 0.42
-WULF   news +0.00   -5.80%  vol 0.4x  no signal
-NNE    news +0.00   -6.88%  vol 0.7x  no signal
-SHAZ   news +0.00   -6.76%  vol 0.3x  no signal
-OKLO   news +0.00   -6.38%  vol 0.4x  no signal
-CRWV   news +0.60   -4.51%  vol 0.5x  bullish  conv 0.36
-GLXY   news +0.00   -4.01%  vol 0.3x  no signal
-ASST   news +0.00   +1.30%  vol 0.9x  no signal
-NBIS   news +0.44   -7.72%  vol 0.4x  bullish  conv 0.13
-AXTI   news +0.00   -9.22%  vol 0.4x  no signal
-RGTI   news +0.00   +1.36%  vol 0.7x  no signal
-IREN   news -0.33   -7.08%  vol 0.4x  no signal
-TTMI   news +0.00   -7.76%  vol 0.2x  no signal
-CLS    news +0.00   -9.93%  vol 0.7x  no signal
-IONQ   news +0.73   +0.76%  vol 1.1x  bullish  conv 0.45
-QBTS   news +0.00   +3.00%  vol 0.8x  no signal
-VICR   news -0.18   -6.07%  vol 0.3x  no signal
-APLD   news +0.00   -5.45%  vol 0.5x  no signal
-FN     news +0.12   -5.08%  vol 0.3x  no signal
-CRDO   news +0.00   -7.26%  vol 0.4x  no signal
+AAPL   news +0.00   +0.06%  vol 0.3x  no signal
+MSFT   news +0.00   +0.18%  vol 0.3x  no signal
+NVDA   news -0.32   -6.66%  vol 0.6x  no signal
+AMZN   news +0.62   +0.11%  vol 0.3x  bullish  conv 0.37
+GOOGL  news +0.21   +1.11%  vol 0.4x  no signal
+META   news -0.04   +4.05%  vol 0.6x  no signal
+TSLA   news +0.26  -10.97%  vol 1.5x  no signal
+AMD    news -0.41   -5.44%  vol 0.3x  bearish  conv 0.29
+NFLX   news +0.00   +1.41%  vol 0.4x  no signal
+PLTR   news +0.00   -0.71%  vol 0.3x  no signal
+FRHC   news -0.46   +1.52%  vol 1.3x  bearish  conv 0.28
+ATRC   news +0.00   -7.36%  vol 0.8x  no signal
+S      news +0.70   +1.93%  vol 1.3x  bullish  conv 0.46  <- candidate
+CBRS   news +0.00   -7.99%  vol 0.4x  no signal
+UMAC   news +0.00   -7.78%  vol 0.5x  no signal
+DOCU   news +0.58   +2.49%  vol 0.8x  bullish  conv 0.38
+WULF   news +0.00   -6.75%  vol 0.5x  no signal
+NNE    news +0.00   -8.87%  vol 0.8x  no signal
+SHAZ   news +0.00   -7.24%  vol 0.3x  no signal
+OKLO   news +0.00   -7.82%  vol 0.5x  no signal
+CRWV   news +0.29   -3.87%  vol 0.6x  no signal
+GLXY   news +0.00   -4.63%  vol 0.5x  no signal
+ASST   news +0.00   +1.21%  vol 1.0x  no signal
+NBIS   news +0.41   -7.05%  vol 0.4x  bullish  conv 0.12
+AXTI   news +0.00   -9.11%  vol 0.4x  no signal
+RGTI   news +0.07   +0.00%  vol 0.8x  no signal
+IREN   news -0.31   -8.01%  vol 0.4x  no signal
+TTMI   news +0.00   -7.12%  vol 0.3x  no signal
+CLS    news +0.00   -8.46%  vol 0.8x  no signal
+IONQ   news +0.65   -0.19%  vol 1.2x  bullish  conv 0.39
+QBTS   news +0.00   +1.31%  vol 0.8x  no signal
+VICR   news -0.17   -5.61%  vol 0.4x  no signal
+APLD   news +0.00   -6.90%  vol 0.6x  no signal
+FN     news +0.11   -5.61%  vol 0.6x  no signal
+CRDO   news +0.00   -7.50%  vol 0.4x  no signal
   (S already alerted bullish within 12h; skipping)
 Done: 1 candidates, 0 alerts sent.
