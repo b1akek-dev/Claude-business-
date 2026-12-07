@@ -1,40 +1,40 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   +0.53%  vol 0.4x  no signal
-MSFT   news +0.00   +0.57%  vol 0.4x  no signal
-NVDA   news -0.29   -6.43%  vol 0.6x  no signal
-AMZN   news +0.58   +0.21%  vol 0.4x  bullish  conv 0.35
-GOOGL  news +0.20   +1.25%  vol 0.4x  no signal
-META   news +0.00   +4.33%  vol 0.7x  no signal
-TSLA   news -0.25  -10.69%  vol 1.7x  no signal
-AMD    news -0.38   -5.06%  vol 0.3x  bearish  conv 0.27
-NFLX   news +0.00   +2.36%  vol 0.5x  no signal
-PLTR   news +0.00   -0.53%  vol 0.4x  no signal
-FRHC   news -0.84   +2.83%  vol 1.6x  bearish  conv 0.51  <- candidate
-ATRC   news +0.00   -7.79%  vol 1.1x  no signal
-S      news +0.50   +2.63%  vol 1.5x  bullish  conv 0.40
-CBRS   news +0.00   -6.58%  vol 0.4x  no signal
-UMAC   news +0.00   -5.79%  vol 0.6x  no signal
-DOCU   news +0.54   +1.95%  vol 0.9x  bullish  conv 0.35
-WULF   news +0.00   -5.58%  vol 0.6x  no signal
-NNE    news +0.00   -7.70%  vol 0.9x  no signal
-SHAZ   news +0.00   -4.25%  vol 0.3x  no signal
-OKLO   news +0.00   -6.28%  vol 0.6x  no signal
-CRWV   news +0.53   -4.05%  vol 0.6x  bullish  conv 0.32
-GLXY   news +0.00   -3.28%  vol 0.6x  no signal
-ASST   news +0.00   +1.30%  vol 1.1x  no signal
-NBIS   news +0.38   -6.36%  vol 0.4x  bullish  conv 0.23
-AXTI   news +0.00   -7.85%  vol 0.4x  no signal
-RGTI   news +0.07   +1.41%  vol 0.9x  no signal
-IREN   news -0.28   -7.72%  vol 0.5x  no signal
-TTMI   news +0.00   -6.53%  vol 0.4x  no signal
-CLS    news +0.00   -7.87%  vol 0.9x  no signal
-IONQ   news +0.51   +1.18%  vol 1.3x  bullish  conv 0.32
-QBTS   news +0.00   +2.54%  vol 0.9x  no signal
-VICR   news -0.15   -5.12%  vol 0.4x  no signal
-APLD   news +0.00   -5.90%  vol 0.7x  no signal
-FN     news +0.10   -4.36%  vol 0.7x  no signal
-CRDO   news +0.00   -6.87%  vol 0.5x  no signal
-  (FRHC bearish but no liquid put within 10% of the price under $600; nothing tradable in a cash account, skipping)
+AAPL   news +0.00   +0.63%  vol 0.4x  no signal
+MSFT   news +0.00   +1.22%  vol 0.5x  no signal
+NVDA   news -0.34   -6.48%  vol 0.7x  no signal
+AMZN   news +0.52   -0.07%  vol 0.4x  bullish  conv 0.31
+GOOGL  news +0.16   +0.89%  vol 0.5x  no signal
+META   news +0.00   +3.93%  vol 0.8x  no signal
+TSLA   news -0.42   -9.98%  vol 1.9x  bearish  conv 0.57  <- candidate
+AMD    news -0.34   -5.43%  vol 0.4x  no signal
+NFLX   news +0.00   +2.64%  vol 0.7x  no signal
+PLTR   news +0.00   -0.83%  vol 0.4x  no signal
+FRHC   news -0.94   +6.64%  vol 1.9x  bearish  conv 0.28
+ATRC   news +0.00   -7.26%  vol 1.5x  no signal
+S      news +0.46   +1.10%  vol 1.9x  bullish  conv 0.31
+CBRS   news +0.00   -6.84%  vol 0.5x  no signal
+UMAC   news +0.00   -8.51%  vol 0.7x  no signal
+DOCU   news +0.49   +0.16%  vol 1.0x  bullish  conv 0.30
+WULF   news +0.00   -7.22%  vol 0.7x  no signal
+NNE    news +0.00   -9.39%  vol 1.1x  no signal
+SHAZ   news +0.00   -6.07%  vol 0.4x  no signal
+OKLO   news -0.18   -7.34%  vol 0.7x  no signal
+CRWV   news +0.23   -4.95%  vol 0.7x  no signal
+GLXY   news +0.00   -4.39%  vol 0.7x  no signal
+ASST   news +0.00   -0.63%  vol 1.2x  no signal
+NBIS   news +0.34   -8.19%  vol 0.5x  no signal
+AXTI   news +0.00   -8.60%  vol 0.5x  no signal
+RGTI   news +0.06   +0.09%  vol 0.9x  no signal
+IREN   news -0.25   -8.57%  vol 0.5x  no signal
+TTMI   news +0.00   -7.60%  vol 0.5x  no signal
+CLS    news +0.00   -8.55%  vol 1.0x  no signal
+IONQ   news +0.46   +0.31%  vol 1.4x  bullish  conv 0.28
+QBTS   news +0.00   +2.31%  vol 1.1x  no signal
+VICR   news -0.14   -5.76%  vol 0.5x  no signal
+APLD   news +0.00   -8.42%  vol 0.8x  no signal
+FN     news +0.09   -4.91%  vol 0.8x  no signal
+CRDO   news +0.00   -7.10%  vol 0.7x  no signal
+  (TSLA bearish but no liquid put within 10% of the price under $600 (cheapest $843); nothing tradable in a cash account, skipping)
 Done: 1 candidates, 0 alerts sent.
