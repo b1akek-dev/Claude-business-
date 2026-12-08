@@ -2,42 +2,42 @@
   skip VVVV: not enough price history
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.05   +0.78%  vol 0.3x  no signal
-MSFT   news +0.00   +3.10%  vol 0.4x  no signal
-NVDA   news +0.40   +0.08%  vol 0.3x  bullish  conv 0.24
-AMZN   news +0.07   +1.86%  vol 0.3x  no signal
-GOOGL  news +0.00   -0.30%  vol 0.3x  no signal
-META   news +0.00   +2.12%  vol 0.7x  no signal
-TSLA   news -0.87   -2.49%  vol 0.7x  bearish  conv 0.56  <- candidate
-AMD    news -0.30   -1.12%  vol 0.3x  no signal
-NFLX   news +0.00   +0.36%  vol 0.4x  no signal
-PLTR   news +0.00   +4.04%  vol 0.4x  no signal
-BKV    news -1.00   +1.31%  vol 3.0x  bearish  conv 0.60  <- candidate
-MOD    news +0.48   +9.42%  vol 1.1x  bullish  conv 0.40
-BHF    news +0.00   -0.78%  vol 1.0x  no signal
-ETON   news +0.00   +2.28%  vol 0.4x  no signal
-BLSH   news -0.04   +2.05%  vol 0.4x  no signal
-ARQQ   news +0.00   -4.19%  vol 0.7x  no signal
-XE     news +0.00   -3.64%  vol 0.7x  no signal
-PBLS   news +0.00   -3.43%  vol 0.6x  no signal
-CRTO   news +0.05   +9.39%  vol 1.6x  no signal
-MWH    news +0.00   -2.80%  vol 0.3x  no signal
-SNDK   news -0.10   -2.80%  vol 0.5x  no signal
-FCEL   news +0.00   -2.52%  vol 0.5x  no signal
-USAR   news -0.05   -5.12%  vol 0.4x  no signal
-VSTM   news +0.00   -4.07%  vol 0.5x  no signal
-AEHR   news +0.00   -6.57%  vol 0.7x  no signal
-LEU    news +0.00   -0.16%  vol 0.9x  no signal
-AMBA   news +0.00   +1.58%  vol 0.2x  no signal
-SAIL   news +0.70  +12.60%  vol 2.7x  bullish  conv 0.73  <- candidate
-MMSI   news +0.27   -1.26%  vol 0.7x  no signal
-SEI    news +0.00   -1.24%  vol 0.2x  no signal
-RBRK   news +0.00   +9.66%  vol 0.5x  no signal
-FRHC   news -0.51  +13.68%  vol 1.3x  bearish  conv 0.15
-CTRI   news +0.00   +0.13%  vol 0.3x  no signal
-AAOI   news -0.38   -1.44%  vol 0.3x  bearish  conv 0.24
-QDEL   news +0.00   -7.28%  vol 0.4x  no signal
+AAPL   news +0.04   +0.86%  vol 0.3x  no signal
+MSFT   news +0.33   +3.17%  vol 0.5x  no signal
+NVDA   news +0.37   +0.05%  vol 0.4x  bullish  conv 0.22
+AMZN   news +0.06   +1.79%  vol 0.4x  no signal
+GOOGL  news +0.00   -0.39%  vol 0.4x  no signal
+META   news +0.00   +2.17%  vol 0.8x  no signal
+TSLA   news -0.82   -2.39%  vol 0.7x  bearish  conv 0.53  <- candidate
+AMD    news -0.27   -2.01%  vol 0.3x  no signal
+NFLX   news +0.00   +0.61%  vol 0.5x  no signal
+PLTR   news +0.00   +3.28%  vol 0.5x  no signal
+BKV    news -1.00   +2.71%  vol 3.2x  bearish  conv 0.60  <- candidate
+MOD    news +0.45   +9.06%  vol 1.4x  bullish  conv 0.38
+BHF    news +0.00   -0.39%  vol 1.1x  no signal
+ETON   news +0.00   +1.72%  vol 0.6x  no signal
+BLSH   news +0.00   +2.43%  vol 0.4x  no signal
+ARQQ   news +0.00   -8.38%  vol 0.9x  no signal
+XE     news +0.00   -1.35%  vol 0.8x  no signal
+PBLS   news +0.00   -4.54%  vol 0.8x  no signal
+CRTO   news +0.05   +9.17%  vol 1.9x  no signal
+MWH    news -0.42   -1.70%  vol 0.3x  bearish  conv 0.27
+SNDK   news -0.31   -1.51%  vol 0.6x  no signal
+FCEL   news +0.00   -3.12%  vol 0.6x  no signal
+USAR   news -0.05   -4.63%  vol 0.5x  no signal
+VSTM   news +0.00   -2.22%  vol 0.5x  no signal
+AEHR   news +0.00   -6.84%  vol 0.8x  no signal
+LEU    news +0.00   +1.41%  vol 1.0x  no signal
+AMBA   news +0.00   +1.29%  vol 0.3x  no signal
+SAIL   news +0.87  +10.92%  vol 3.0x  bullish  conv 0.81  <- candidate
+MMSI   news +0.25   -1.37%  vol 0.8x  no signal
+SEI    news +0.00   -1.33%  vol 0.3x  no signal
+RBRK   news +0.00   +7.32%  vol 0.6x  no signal
+FRHC   news -0.38  +18.01%  vol 1.7x  bearish  conv 0.11
+CTRI   news +0.00   +0.05%  vol 0.4x  no signal
+AAOI   news -0.35   -1.16%  vol 0.3x  bearish  conv 0.22
+QDEL   news +0.00   -7.74%  vol 0.5x  no signal
   (SAIL already alerted bullish within 12h; skipping)
   (BKV bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
-  (TSLA bearish but no liquid put within 10% of the price under $600 (cheapest $862); nothing tradable in a cash account, skipping)
+  (TSLA bearish but no liquid put within 10% of the price under $600 (cheapest $835); nothing tradable in a cash account, skipping)
 Done: 3 candidates, 0 alerts sent.
