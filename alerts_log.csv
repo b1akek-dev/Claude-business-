@@ -16,3 +16,4 @@ time_utc,symbol,direction,conviction,news_score,price,change_pct,rel_volume,cont
 2026-12-07T14:33:42Z,S,bullish,0.52,0.82,32.83,2.93,0.12,,,Novo Nordisk A/S - share repurchase programme - www.marketscreener.com
 2026-12-07T14:33:44Z,IONQ,bullish,0.5,0.83,31.01,0.06,0.26,,,IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer - Yahoo Finance
 2026-12-07T14:33:50Z,NVDA,bearish,0.47,-0.71,129.75,-6.53,0.08,NVDA270108P00120000,5.4,NVIDIA (NASDAQ:NVDA) Stock Price Target Lowered at Robert W. Baird - MarketBeat
+2026-12-08T14:25:10Z,SAIL,bullish,0.52,0.77,25.0,6.07,0.11,,,"SailPoint Inc (SAIL) Q3 FY2027 Earnings: Revenue of $328.6M Beats Estimate, EPS of $(0.09) Misses Estimate - GuruFocus"

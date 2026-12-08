@@ -1,2 +1,58 @@
+  AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
+  skip VVVV: not enough price history
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
-Market closed (Mon 17:36 ET); nothing to do.
+Scanning 50 symbols (40 from market discovery)
+AAPL   news +0.00   -0.11%  vol 0.0x  no signal
+MSFT   news +0.00   +0.05%  vol 0.0x  no signal
+NVDA   news +0.05   +1.02%  vol 0.0x  no signal
+AMZN   news +0.20   +0.55%  vol 0.0x  no signal
+GOOGL  news +0.04   +0.76%  vol 0.0x  no signal
+META   news +0.00   +2.24%  vol 0.0x  no signal
+TSLA   news -0.95   -1.48%  vol 0.1x  bearish  conv 0.59  <- candidate
+AMD    news -0.23   +1.47%  vol 0.0x  no signal
+NFLX   news +0.00   -0.22%  vol 0.0x  no signal
+PLTR   news +0.00   +0.46%  vol 0.0x  no signal
+BKV    news -1.00  +13.11%  vol 0.2x  bearish  conv 0.30
+MOD    news +0.32   +3.23%  vol 0.0x  no signal
+BHF    news -0.11   +0.11%  vol 0.0x  no signal
+ETON   news +0.00   -0.19%  vol 0.0x  no signal
+BLSH   news -0.05   +0.70%  vol 0.0x  no signal
+ARQQ   news -0.04   -3.66%  vol 0.1x  no signal
+XE     news +0.00   +1.21%  vol 0.0x  no signal
+PBLS   news +0.00   +0.38%  vol 0.0x  no signal
+CRTO   news +0.07   +0.27%  vol 0.0x  no signal
+MWH    news -0.16   +0.39%  vol 0.0x  no signal
+SNDK   news -0.16   +0.64%  vol 0.0x  no signal
+FCEL   news +0.00   +1.91%  vol 0.0x  no signal
+USAR   news -0.07   +0.15%  vol 0.0x  no signal
+VSTM   news +0.00   +0.62%  vol 0.0x  no signal
+AEHR   news +0.00   +1.32%  vol 0.0x  no signal
+LEU    news +0.36   +0.76%  vol 0.0x  bullish  conv 0.23
+AMBA   news +0.00   +0.66%  vol 0.0x  no signal
+SAIL   news +0.77   +6.07%  vol 0.1x  bullish  conv 0.52  <- candidate
+MMSI   news +0.36   -0.11%  vol 0.0x  bullish  conv 0.21
+SEI    news +0.00   +1.57%  vol 0.0x  no signal
+RBRK   news +0.00   +1.38%  vol 0.0x  no signal
+FRHC   news -0.63   -0.71%  vol 0.0x  bearish  conv 0.39
+CTRI   news +0.00   -1.32%  vol 0.0x  no signal
+AAOI   news +0.00   +2.03%  vol 0.0x  no signal
+QDEL   news -0.12   +0.92%  vol 0.0x  no signal
+  (TSLA bearish but no liquid put within 10% of the price under $600 (cheapest $1475); nothing tradable in a cash account, skipping)
+
+======================================================================
+SAIL ▲ BULLISH  conviction 0.52  (news +0.77)
+Found via: market mover
+Price $25.00 (+6.1% today, +1.1σ; 5d +6.7%), volume 0.1x normal
+News:
+  [+0.70 earnings beat] SailPoint Inc (SAIL) Q3 FY2027 Earnings: Revenue of $328.6M Beats Estimate, EPS of $(0.09) Misses Estimate - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMi0AFBVV95cUxObi13QkR4bHEtbnkyeHU5d1BrRG1Vc0tpa2h0b1ExUFJtTF90Z3FudDJVWENhUmlidzRObzRwNU5Qb1R4LURidTI5bWdBTEtfaVZRX0JuWXp0U3pENDBSRkg1LWNXYU03aVd6WkZWaDQwMi1CcXZtUWdQNF9XdVRZX21nMzVNZF9QU2FLeEkzTlZKMkhrRnhrbFM5ZGFWd0p6VEpVVVZyZWFET2I2NkVSdXotNThJZy1GMnkwSVkwZ1g5NTJFcHBjcWZjWTBzVmVU?oc=5
+  [+0.25 price up (news follows price)] SailPoint Earnings In Line, But Stock Jumps On Key AI Metric - Investor's Business Daily (Investor's Business Daily)
+    https://news.google.com/rss/articles/CBMimAFBVV95cUxQSHR0SjFUc3VHRDBjOXJ3bVpNdU8wNlJaemx4WE1UMnZiMzFleERSU1p5dG5lMlh6dnNmY29SbmZjT1dETEp0OXZyc2gxZ3h5TkItaWlrOTh4dUYxZ205ckVTNGhJYmNYZkh1VEFvZ1FPWkF0WHFZRE4wMUF1RW11Z0JSSjdMNHNNVktya0Z2V19MSVJET2p6RA?oc=5
+  [+0.35 target raised] SAIL Maintained Neutral by Mizuho, Price Target Raised to $24 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDFCdUFwSmQxdFlWSWI3QU5jeWdrSnVDdmxsLXUzU3FrcmJKRDNJVXc5d2JFcU1CeHM5dWVfTFBpQ0N3bjdvRk9XUTQ3MHVDMlR0QnRPQjRyalkwY3hjM1FCSi0tS2JUaFZvd1RmWkthZWhRZUNyWHZna1ZFOU9fdTVnbUVFRDk0cDBiNlZURVltSzY5T29JYjJ2OEcxYW8?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
+! Volume is below normal: weak confirmation.
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+Done: 2 candidates, 1 alerts sent.
