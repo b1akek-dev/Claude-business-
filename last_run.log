@@ -2,40 +2,73 @@
   skip VVVV: not enough price history
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.16   -0.87%  vol 0.2x  no signal
-MSFT   news +0.14   -3.76%  vol 0.4x  no signal
-NVDA   news +0.45   +1.92%  vol 0.4x  bullish  conv 0.29
-AMZN   news +0.03   -0.34%  vol 0.2x  no signal
-GOOGL  news +0.19   -1.08%  vol 0.4x  no signal
-META   news +0.00   -1.89%  vol 0.3x  no signal
-TSLA   news -0.25   -2.52%  vol 0.5x  no signal
-AMD    news +0.00   +3.93%  vol 0.3x  no signal
-NFLX   news +0.00   +0.88%  vol 0.3x  no signal
-PLTR   news +0.00   +1.25%  vol 0.4x  no signal
-COGT   news -0.13   -0.11%  vol 0.7x  no signal
-FRHC   news -0.12   -4.31%  vol 0.7x  no signal
-MBX    news +0.94  +55.60%  vol 9.8x  bullish  conv 0.96  <- candidate
-UNFI   news +0.58   -2.28%  vol 0.7x  bullish  conv 0.35
-CYTK   news +0.00   +2.01%  vol 0.6x  no signal
-WLY    news +0.13   -7.80%  vol 0.5x  no signal
-CHTR   news +0.14   +0.93%  vol 0.8x  no signal
-ARQQ   news +0.00   -6.68%  vol 0.5x  no signal
-APP    news -0.48   +0.73%  vol 0.6x  bearish  conv 0.29
-SAIL   news +0.00   -6.76%  vol 2.2x  no signal
-RPD    news +0.09  -11.27%  vol 0.5x  no signal
-SMMT   news +0.00   +1.10%  vol 0.2x  no signal
-ANRO   news +0.00   +1.93%  vol 0.2x  no signal
-ATEN   news -0.82   -7.74%  vol 1.0x  bearish  conv 0.58  <- candidate
-FTNT   news +0.33   -4.28%  vol 0.4x  no signal
-OC     news +0.45   +2.16%  vol 1.1x  bullish  conv 0.35
-EXTR   news +0.00   -4.12%  vol 0.4x  no signal
-FSLY   news +0.00   -7.64%  vol 0.4x  no signal
-QDEL   news +0.00   -4.35%  vol 0.4x  no signal
-CRTO   news +0.00   +1.93%  vol 0.8x  no signal
-BB     news +0.11   -2.97%  vol 0.6x  no signal
-CMCSA  news +0.54   -1.01%  vol 0.4x  bullish  conv 0.32
-AVEX   news +0.12   +0.36%  vol 0.6x  no signal
-RBRK   news +0.00   -6.14%  vol 0.4x  no signal
+AAPL   news -0.15   -1.46%  vol 0.3x  no signal
+MSFT   news -0.09   -4.42%  vol 0.6x  no signal
+NVDA   news +0.41   +1.08%  vol 0.4x  bullish  conv 0.25
+AMZN   news +0.02   -1.36%  vol 0.4x  no signal
+GOOGL  news +0.17   -1.27%  vol 0.5x  no signal
+META   news +0.00   -1.83%  vol 0.5x  no signal
+TSLA   news -0.13   -3.10%  vol 0.7x  no signal
+AMD    news -0.22   +2.29%  vol 0.4x  no signal
+NFLX   news +0.00   -0.15%  vol 0.5x  no signal
+PLTR   news +0.00   +2.00%  vol 0.5x  no signal
+COGT   news -0.12   -0.42%  vol 0.9x  no signal
+FRHC   news +0.05   -3.19%  vol 0.8x  no signal
+MBX    news +0.88  +59.92%  vol 11.1x  bullish  conv 0.92  <- candidate
+UNFI   news +0.84   -1.89%  vol 0.9x  bullish  conv 0.51  <- candidate
+CYTK   news +0.00   +1.55%  vol 0.7x  no signal
+WLY    news +0.11   -8.46%  vol 0.6x  no signal
+CHTR   news +0.12   +2.11%  vol 1.0x  no signal
+ARQQ   news +0.00   -3.98%  vol 0.6x  no signal
+APP    news -0.35   +0.52%  vol 0.7x  no signal
+SAIL   news +0.30   -7.12%  vol 2.5x  no signal
+RPD    news +0.00  -12.25%  vol 0.6x  no signal
+SMMT   news +0.00   +0.70%  vol 0.3x  no signal
+ANRO   news +0.00   +2.86%  vol 0.3x  no signal
+ATEN   news -0.78   -6.95%  vol 1.2x  bearish  conv 0.63  <- candidate
+FTNT   news +0.29   -3.89%  vol 0.5x  no signal
+OC     news +0.82   +2.73%  vol 1.6x  bullish  conv 0.66  <- candidate
+EXTR   news +0.00   -3.82%  vol 0.5x  no signal
+FSLY   news +0.00   -8.22%  vol 0.5x  no signal
+QDEL   news +0.00   -8.01%  vol 0.5x  no signal
+CRTO   news +0.00   +2.55%  vol 1.1x  no signal
+BB     news +0.21   -3.28%  vol 0.7x  no signal
+CMCSA  news +0.49   -0.66%  vol 0.5x  bullish  conv 0.29
+AVEX   news +0.11   +1.39%  vol 0.8x  no signal
+RBRK   news +0.00   -6.08%  vol 0.5x  no signal
   (MBX already alerted bullish within 12h; skipping)
+
+======================================================================
+OC ▲ BULLISH  conviction 0.66  (news +0.82)
+Found via: market mover
+Price $134.81 (+2.7% today, +0.9σ; 5d +11.7%), volume 1.6x normal
+News:
+  [+0.50 upgrade] Owens Corning (NYSE:OC) Upgraded at Vertical Research Partners - MarketBeat (MarketBeat)
+    https://news.google.com/rss/articles/CBMivwFBVV95cUxQalZGNEwzRGdDYndHUUp2T2YzejBDMzMxakItVE95RzJwV29fcGxHZms5dG9wZ2JyeXc1Sk80eFpHOWlVYXpFSWU4Qlg3OGNOOUxaMXliTjByczV6eDlla2x3VjJzUTQ1MWozR1FmZGFybS04R0dKOTJGeW9wamg0aXkyRWs5aV9ZM1pMSWtXQk5Bd1RWTzFKUG5keDE0X2pQWjFrNElVMC1sdmpQS2JLanFfWEVaWm52a0tSelZzZw?oc=5
+  [+0.35 target raised] Owens Corning (OC) Stock Is Up 4.2% Today: Wells Fargo Raises Price Target to $144 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMitgFBVV95cUxPSk5lTzVqZjNSZ05qcklPY3VHUnY5VkpPdFRfb2FzSGdrem1aZWltdWhUbFdFdmpWY0tZMzhLMUhGWk03X3loWDBDbDVsYmVBUnp3a0I5YUgyS2tvdTBLTzVyS0RxWjZ3WktUSWFkRkZOM19pdFBWdUd1dU1CT3JQek1rTWlGNjBYOEh0cEFMRmExTEM2Z2R5amVzVlVsZ0daUkpzOTNfamw5d0VQX1lEODRScU9sUQ?oc=5
+  [+0.50 upgrade] Owens Corning (NYSE:OC) Stock Rating Upgraded by Vertical Research - MarketBeat (MarketBeat)
+    https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHdRcjRPMVRWNEpLMzZtT1hCMkk2UGpBUWVsZWtBQnd4bjdHUk9EQ1JzeGstYUIwN1ZRTXl1M1Z6dDdOV21qdWNYaE9fWGMxLUk0YUZpS1AwRlZOTG05M0FjV3g2V3Y5eXMzdzg4amtXdEpHbzQ3Z3pGcFVBUWlSM0pibEdIOFBsRVEwcFRwRHNYSHZFQ3V1NldhYkdWVGRkaURLTG1RRDRPekZUaDFmMXlDLXRmOWkxQnpvTkpadWZ2QTVD?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
+Screen, not advice. Check the news yourself before trading.
+======================================================================
   (ATEN bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
-Done: 2 candidates, 0 alerts sent.
+
+======================================================================
+UNFI ▲ BULLISH  conviction 0.51  (news +0.84)
+Found via: market mover
+Price $54.34 (-1.9% today, -0.5σ; 5d +12.7%), volume 0.9x normal
+News:
+  [+0.35 target raised] UNFI Maintained by UBS at Neutral, Price Target Raised to $56 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWxiX1lvQ1lHR3dONUxxM0hpZUtQR1NiZnNVQU9kWHgtMVJCM0FaSlhVY2VtWFpXYmNRcktCM3BNX0RKbjVTRXZpOExqWTUyWVJTTEFUZS1VRDhQTkkwaFN1R1ZLeWRFeWNudmx6Z3doN2lIMmF6OWpZaU5LdGRRc0stUFlGVHZvZmFQeHlRQ295ZkRmdUs4REdyRXVOR00?oc=5
+  [+0.35 target raised] UNFI Rated Outperform by BMO Capital -- Price Target Raised to $67 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMiowFBVV95cUxPNW5RV0tPb2dNWHlsZWdhYTI1WHRRYThSUlBqWjNuQTJhdlFaOUhzYkIxdC03V2tQdU5mRTRwd0pzVWs5SVRGWU5xY3lMRk91bmlqUlJyQVRsdE1HTTBiLW42SEU5VUM5NUs3aWE4QUpRbjM0NjBqVzh4NTJtckwwWlZNa1FRS3A1RHZPOUpXOEJpcEU1SlItWFR4b1lRaFBUaVdz?oc=5
+  [+0.35 target raised] UNFI Maintained at Overweight by Wells Fargo -- PT Raised to $60 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUFlQklnYTR1V09CM3NMQjhWUW4wU25ROXA0TnlvUXpXeVJnWFVNRW1XUlFZNlVaVXhvUTVoVDhVcGVUUDNTLWJnWVlZdmJwdWduNFc2RFRWVm9pRzc5WjNPTVFmUG13VHdvMkxrSGNpeGFUby1DTUxnNzVFNVRGV2kwbTFvWGR0MnFHQUJxdjRBdnNhZ2lsTlJOMzc4MTFx?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid call within 10% of the price under $600)
+! Volume is below normal: weak confirmation.
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+Done: 4 candidates, 2 alerts sent.
