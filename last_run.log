@@ -2,40 +2,40 @@
   skip VVVV: not enough price history
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.19   -0.54%  vol 0.2x  no signal
-MSFT   news +0.16   -3.70%  vol 0.3x  no signal
-NVDA   news +0.30   +2.47%  vol 0.3x  no signal
-AMZN   news +0.03   -0.20%  vol 0.2x  no signal
-GOOGL  news +0.22   -0.91%  vol 0.3x  no signal
-META   news +0.00   -1.93%  vol 0.2x  no signal
-TSLA   news -0.29   -2.60%  vol 0.4x  no signal
-AMD    news +0.00   +4.01%  vol 0.3x  no signal
-NFLX   news +0.00   +0.54%  vol 0.2x  no signal
-PLTR   news +0.00   +1.91%  vol 0.3x  no signal
-COGT   news -0.18   +3.03%  vol 0.4x  no signal
-FRHC   news -0.34   -2.50%  vol 0.6x  no signal
-MBX    news +0.55  +56.15%  vol 7.8x  bullish  conv 0.73  <- candidate
-UNFI   news +0.36   -3.38%  vol 0.6x  bullish  conv 0.11
-CYTK   news +0.00   +1.34%  vol 0.4x  no signal
-WLY    news +0.14   -6.22%  vol 0.3x  no signal
-CHTR   news +0.15   +2.97%  vol 0.5x  no signal
-ARQQ   news +0.00   -6.84%  vol 0.4x  no signal
-APP    news -0.54   +0.43%  vol 0.4x  bearish  conv 0.32
-SAIL   news +0.00   -7.10%  vol 1.8x  no signal
-RPD    news +0.04   -8.32%  vol 0.3x  no signal
-SMMT   news -0.11   +2.11%  vol 0.2x  no signal
-ANRO   news +0.00   +4.88%  vol 0.2x  no signal
-ATEN   news -0.86   -5.45%  vol 0.8x  bearish  conv 0.59  <- candidate
-FTNT   news +0.44   -2.38%  vol 0.3x  bullish  conv 0.26
-OC     news +0.51   +2.17%  vol 0.8x  bullish  conv 0.34
-EXTR   news +0.00   -3.89%  vol 0.3x  no signal
-FSLY   news +0.00   -6.56%  vol 0.3x  no signal
-QDEL   news +0.00   -3.50%  vol 0.2x  no signal
-CRTO   news +0.00   +0.62%  vol 0.5x  no signal
-BB     news +0.27   -2.25%  vol 0.4x  no signal
-CMCSA  news +0.59   +0.05%  vol 0.3x  bullish  conv 0.36
-AVEX   news +0.13   +1.52%  vol 0.5x  no signal
-RBRK   news +0.00   -4.68%  vol 0.3x  no signal
+AAPL   news -0.16   -0.87%  vol 0.2x  no signal
+MSFT   news +0.14   -3.76%  vol 0.4x  no signal
+NVDA   news +0.45   +1.92%  vol 0.4x  bullish  conv 0.29
+AMZN   news +0.03   -0.34%  vol 0.2x  no signal
+GOOGL  news +0.19   -1.08%  vol 0.4x  no signal
+META   news +0.00   -1.89%  vol 0.3x  no signal
+TSLA   news -0.25   -2.52%  vol 0.5x  no signal
+AMD    news +0.00   +3.93%  vol 0.3x  no signal
+NFLX   news +0.00   +0.88%  vol 0.3x  no signal
+PLTR   news +0.00   +1.25%  vol 0.4x  no signal
+COGT   news -0.13   -0.11%  vol 0.7x  no signal
+FRHC   news -0.12   -4.31%  vol 0.7x  no signal
+MBX    news +0.94  +55.60%  vol 9.8x  bullish  conv 0.96  <- candidate
+UNFI   news +0.58   -2.28%  vol 0.7x  bullish  conv 0.35
+CYTK   news +0.00   +2.01%  vol 0.6x  no signal
+WLY    news +0.13   -7.80%  vol 0.5x  no signal
+CHTR   news +0.14   +0.93%  vol 0.8x  no signal
+ARQQ   news +0.00   -6.68%  vol 0.5x  no signal
+APP    news -0.48   +0.73%  vol 0.6x  bearish  conv 0.29
+SAIL   news +0.00   -6.76%  vol 2.2x  no signal
+RPD    news +0.09  -11.27%  vol 0.5x  no signal
+SMMT   news +0.00   +1.10%  vol 0.2x  no signal
+ANRO   news +0.00   +1.93%  vol 0.2x  no signal
+ATEN   news -0.82   -7.74%  vol 1.0x  bearish  conv 0.58  <- candidate
+FTNT   news +0.33   -4.28%  vol 0.4x  no signal
+OC     news +0.45   +2.16%  vol 1.1x  bullish  conv 0.35
+EXTR   news +0.00   -4.12%  vol 0.4x  no signal
+FSLY   news +0.00   -7.64%  vol 0.4x  no signal
+QDEL   news +0.00   -4.35%  vol 0.4x  no signal
+CRTO   news +0.00   +1.93%  vol 0.8x  no signal
+BB     news +0.11   -2.97%  vol 0.6x  no signal
+CMCSA  news +0.54   -1.01%  vol 0.4x  bullish  conv 0.32
+AVEX   news +0.12   +0.36%  vol 0.6x  no signal
+RBRK   news +0.00   -6.14%  vol 0.4x  no signal
   (MBX already alerted bullish within 12h; skipping)
   (ATEN bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
 Done: 2 candidates, 0 alerts sent.
