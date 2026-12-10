@@ -1,76 +1,44 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   -0.31%  vol 0.1x  no signal
-MSFT   news -0.04   +0.17%  vol 0.1x  no signal
-NVDA   news -0.15   -0.86%  vol 0.1x  no signal
-AMZN   news +0.29   -0.01%  vol 0.1x  no signal
-GOOGL  news +0.00   -0.49%  vol 0.2x  no signal
-META   news -0.06   +2.76%  vol 0.2x  no signal
-TSLA   news +0.00   +3.32%  vol 0.2x  no signal
-AMD    news +0.58   +1.20%  vol 0.1x  bullish  conv 0.36
-NFLX   news +0.00   +1.16%  vol 0.1x  no signal
-PLTR   news +0.00   +1.30%  vol 0.2x  no signal
-MBX    news -0.41   -4.03%  vol 0.4x  bearish  conv 0.26
-AVAV   news +0.83   +0.91%  vol 0.3x  bullish  conv 0.50  <- candidate
-CHWY   news +0.69   -0.87%  vol 0.2x  bullish  conv 0.41
-PLAB   news -0.01   +3.51%  vol 0.3x  no signal
-MOD    news -0.50   +0.46%  vol 0.4x  bearish  conv 0.30
-DNTH   news +0.77   -4.02%  vol 0.1x  bullish  conv 0.23
-NAVN   news +0.53   -3.43%  vol 0.5x  bullish  conv 0.16
-MARA   news +0.17   +1.36%  vol 0.1x  no signal
-CIFR   news +0.00   +6.75%  vol 0.2x  no signal
-NRIX   news +0.00   -0.37%  vol 0.1x  no signal
-VKTX   news +0.16   -0.21%  vol 0.2x  no signal
-RPD    news +0.00   +0.47%  vol 0.1x  no signal
-CLSK   news +0.00   +1.22%  vol 0.1x  no signal
-FRVO   news -0.02   -1.48%  vol 0.1x  no signal
-VOR    news +0.00   -1.24%  vol 0.1x  no signal
-KRMN   news +0.34   +3.03%  vol 0.1x  no signal
-USAR   news -0.19   -0.78%  vol 0.1x  no signal
-MU     news -0.38   +4.43%  vol 0.3x  bearish  conv 0.23
-EROC   news +0.00   -4.44%  vol 0.5x  no signal
-VAC    news +0.98   +4.84%  vol 0.5x  bullish  conv 0.66  <- candidate
-PURR   news +0.00   -1.08%  vol 0.1x  no signal
-OMER   news +0.00   -3.41%  vol 0.0x  no signal
-CBRS   news +0.16   +1.19%  vol 0.1x  no signal
-RIOT   news +0.06   -0.64%  vol 0.1x  no signal
-GPCR   news +0.00   -2.65%  vol 0.1x  no signal
-CNR    news +0.01   -1.62%  vol 0.0x  no signal
-AGLT   news +0.00   -2.88%  vol 0.3x  no signal
-PL     news +0.08   +6.73%  vol 0.5x  no signal
-
-======================================================================
-VAC ▲ BULLISH  conviction 0.66  (news +0.98)
-Found via: market mover
-Price $126.50 (+4.8% today, +1.4σ; 5d +13.3%), volume 0.5x normal
-News:
-  [+0.50 upgrade] VAC Upgraded by Citizens to Market Outperform, $150 Target - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMimwFBVV95cUxQODJ2WmVHZHVUX25iaGlJUTJUWFJYV1JyVlhUdFRhM0lfcHlfUjZrUG1MVEozb21mc21Ub3o3R2JkRDhTLUFfbmpXSjdEZHZjNnZxM1Fpb0xOeTVUSnpIR2NpbHhfaGpVTDQzY1oxU195QU96TGhFSW9oVHEtSjlibzIxcjN4Z2JtUXZOMmlKNTlJWEVzRWRQY1V0OA?oc=5
-  [+0.50 upgrade] Marriott Vacations Worldwide (NYSE:VAC) Stock Rating Upgraded by Citizens Jmp - MarketBeat (MarketBeat)
-    https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQVNyamQ1MW9iaFFuYkFoR1ZKU0VrWUtEMHQ0YW54VW5lZFhJUTQtSkhJQ1NjbGtHcFBvallRNy1GN2R4UEQzRWJ3dWNGZGxGMTQ3ODh1SWVnSnNjYnJya2FGdWtZVm43Vko2S0VCYVNmM01BbGxqNzBvN29NNjc1U0paZzVpd0RYZmFjYTJmU0hmQmlBYWxTVGVzaHBpMnRwZDAyOUhfa0RnR1JLSjROQVo0S05aZ05SVDdnQU5hN2dfQUxISlRuWmVjUFlFWkVvMlVF?oc=5
-  [+0.80 guidance raise] Marriott Vacations Worldwide (VAC) Stock Could Be 43% Overvalued After Raised 2026 Guidance - Yahoo Finance (Yahoo Finance)
-    https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0FRekpEQ1NuMjRRTWdjY3FQMDJjanlpNWhDZ1QwRFhKZUdMTS00V2ZUWnN0bTJOMEtnQ01iNXZSLUlSdEh6eTg3RHItZkhjYVpPV0dCZ19UTHlqZVg4Xzh6N21fMkdqNFUxQ21Yd3h4cWZFcTNzU00wYkFBVDRKU3BPUFF0RmRhaV9EUzYxT09HVFJ4YWVUdFJIc0VXTlNGcXM2dW9R?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
-! Volume is below normal: weak confirmation.
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-
-======================================================================
-AVAV ▲ BULLISH  conviction 0.50  (news +0.83)
-Found via: market mover
-Price $141.33 (+0.9% today, +0.1σ; 5d +30.1%), volume 0.3x normal
-News:
-  [+0.80 guidance raise] AeroVironment surges 33.8% after earnings beat and raised outlook - JournalArta (JournalArta)
-    https://news.google.com/rss/articles/CBMipgFBVV95cUxORUhKa1N4Z2VUVHBOMExrVVI4OWFoT3JDMmoyNlZDUTlGWFp6bHMyTkVEaG5oM2pqNlNnYXFHRzh5NjcycTZLbXp3RUo2V0Q4NS12WnFBbEktMFRUdldHUjhtYjBwcFBXVndNNVJhTC15cW93Qk4xUEVCa2N5M0syeU4yTS1DdFU3cnBUTG83bDJROUVCMUg0RWFqa2gzTEs5bEg0NkpR?oc=5
-  [+0.80 guidance raise] AeroVironment (AVAV) Stock Soars 27% on Record Q2 Revenue and Raised FY2027 Outlook - GuruFocus (GuruFocus)
-    https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa09qbzA1QnFNamtvWkpSTk0yam5uLTF5bUFpeW15YU82a0lyRjVXZXBHMTZPMWtVcW1tMHQxdHJqMHB4YU9ycUU4UUgxRm93bFRfOXhWR0tnQkRkRUlWSUlOb2NwUVZEMm1lSG1oNm4xdXkxR05SNHhCSlBPUEc5aE1ZUTVtM1pRWDRQcVBEXzB5RlBKTzlXWW1rSTdCM1BHdUJnNlVoNkhERTluT2h0SlA2Snd6YmFsSUpF?oc=5
-  [+0.80 guidance raise] AeroVironment (AVAV) Stock Jumps 13% as Record $2 Billion Backlog Lifts Outlook - Blockonomi (Blockonomi)
-    https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNmQ2pUS2NET3lhWk5MaFd2LXN3bUx4NUg2emN0ZEJjTzh3OF9ld1hmX0hiX1NaM25fbl9vYThFZWRUaW9WWkRPOExLelpJWml2NmlqYUR3NUVNNGUwT3Rqd1BNLWNhSjdTeWozd3JjMU5CUE5zN0VBWFdWekU0bVJud0RuTkZfS2lRVzFJZ2ZsNVVGamhRd0pHbFhyTWJP?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: no liquid call within 10% of the price under $600)
-! Volume is below normal: weak confirmation.
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-Done: 2 candidates, 2 alerts sent.
+AAPL   news +0.00   -1.93%  vol 0.2x  no signal
+MSFT   news -0.04   -1.61%  vol 0.2x  no signal
+NVDA   news -0.13   -4.26%  vol 0.3x  no signal
+AMZN   news +0.25   -2.15%  vol 0.3x  no signal
+GOOGL  news +0.00   -2.81%  vol 0.3x  no signal
+META   news -0.05   +0.15%  vol 0.4x  no signal
+TSLA   news +0.00   +0.87%  vol 0.4x  no signal
+AMD    news +0.66   -4.12%  vol 0.3x  bullish  conv 0.20
+NFLX   news +0.00   -0.23%  vol 0.3x  no signal
+PLTR   news +0.00   -1.67%  vol 0.4x  no signal
+MBX    news -0.13   +2.09%  vol 0.9x  no signal
+AVAV   news +0.79   +1.12%  vol 0.8x  bullish  conv 0.48  <- candidate
+CHWY   news +0.50   -1.80%  vol 0.6x  bullish  conv 0.30
+PLAB   news -0.09   +1.95%  vol 0.8x  no signal
+MOD    news -0.54   +0.63%  vol 1.1x  bearish  conv 0.32
+DNTH   news +0.71   -5.34%  vol 0.3x  bullish  conv 0.21
+NAVN   news +0.40   -4.30%  vol 0.9x  bullish  conv 0.12
+MARA   news +0.12   -4.98%  vol 0.3x  no signal
+CIFR   news +0.00   -0.86%  vol 0.6x  no signal
+NRIX   news +0.00   +0.43%  vol 0.3x  no signal
+VKTX   news +0.31   +2.15%  vol 0.6x  no signal
+RPD    news +0.00   +2.13%  vol 0.3x  no signal
+CLSK   news +0.00   -4.60%  vol 0.4x  no signal
+FRVO   news +0.06   -6.04%  vol 0.3x  no signal
+VOR    news +0.00   -1.63%  vol 0.3x  no signal
+KRMN   news +0.00   +5.05%  vol 0.5x  no signal
+USAR   news -0.16   -4.95%  vol 0.3x  no signal
+MU     news -0.36   +0.35%  vol 0.7x  bearish  conv 0.22
+EROC   news -0.45   -6.47%  vol 1.1x  bearish  conv 0.36
+VAC    news +0.95   +3.67%  vol 1.0x  bullish  conv 0.69  <- candidate
+PURR   news +0.00   -5.08%  vol 0.3x  no signal
+OMER   news +0.00   -3.55%  vol 0.1x  no signal
+CBRS   news +0.14   -1.24%  vol 0.2x  no signal
+RIOT   news +0.13   -5.11%  vol 0.3x  no signal
+GPCR   news +0.00   -1.13%  vol 0.2x  no signal
+CNR    news -0.05   -1.59%  vol 0.2x  no signal
+AGLT   news +0.00   -1.75%  vol 0.5x  no signal
+PL     news +0.07   +6.26%  vol 1.8x  no signal
+  (VAC already alerted bullish within 12h; skipping)
+  (AVAV already alerted bullish within 12h; skipping)
+Done: 2 candidates, 0 alerts sent.
