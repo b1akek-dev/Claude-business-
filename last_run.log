@@ -1,45 +1,60 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   -2.69%  vol 0.5x  no signal
-MSFT   news -0.21   -3.48%  vol 0.5x  no signal
-NVDA   news +0.22   -4.93%  vol 0.5x  no signal
-AMZN   news +0.19   -3.09%  vol 0.5x  no signal
-GOOGL  news +0.00   -4.06%  vol 0.6x  no signal
-META   news -0.04   -0.87%  vol 0.6x  no signal
-TSLA   news +0.38   -0.76%  vol 0.7x  bullish  conv 0.23
-AMD    news +0.54   -5.67%  vol 0.4x  bullish  conv 0.16
-NFLX   news +0.00   +0.26%  vol 0.6x  no signal
-PLTR   news +0.00   -3.17%  vol 0.6x  no signal
-MBX    news -0.25   +0.75%  vol 1.9x  no signal
-AVAV   news +0.62   -0.39%  vol 1.3x  bullish  conv 0.37
-CHWY   news +0.96   -2.84%  vol 1.2x  bullish  conv 0.58  <- candidate
-PLAB   news -0.03   +0.82%  vol 1.5x  no signal
-MOD    news -0.37   +0.69%  vol 1.5x  bearish  conv 0.22
-DNTH   news +0.39   -4.43%  vol 0.6x  bullish  conv 0.12
-NAVN   news +0.10   -5.88%  vol 1.5x  no signal
-MARA   news +0.04   -6.97%  vol 0.5x  no signal
-CIFR   news +0.00   -0.42%  vol 0.9x  no signal
-NRIX   news +0.00   -2.58%  vol 0.6x  no signal
-VKTX   news +0.23  +14.18%  vol 3.4x  no signal
-RPD    news +0.00   +1.54%  vol 0.7x  no signal
-CLSK   news +0.00   -4.69%  vol 0.6x  no signal
-FRVO   news -0.58   -7.76%  vol 0.5x  bearish  conv 0.40
-VOR    news +0.00   -3.18%  vol 0.5x  no signal
-KRMN   news +0.00   +3.20%  vol 1.1x  no signal
-USAR   news -0.15   -7.77%  vol 0.5x  no signal
-MU     news -0.38   -1.98%  vol 1.0x  bearish  conv 0.26
-EROC   news -0.82  -12.04%  vol 1.6x  bearish  conv 0.74  <- candidate
-VAC    news +0.87   +5.68%  vol 1.8x  bullish  conv 0.79  <- candidate
-PURR   news +0.00   -7.24%  vol 0.4x  no signal
-OMER   news +0.00   -4.99%  vol 0.3x  no signal
-CBRS   news +0.04   -3.44%  vol 0.3x  no signal
-RIOT   news +0.09   -5.64%  vol 0.5x  no signal
-GPCR   news +0.00   +7.61%  vol 0.8x  no signal
-CNR    news +0.28   -2.97%  vol 0.4x  no signal
-AGLT   news +0.33   -3.03%  vol 0.8x  no signal
-PL     news +0.27   +5.41%  vol 2.9x  no signal
+AAPL   news +0.00   -2.76%  vol 0.9x  no signal
+MSFT   news -0.19   -3.39%  vol 0.9x  no signal
+NVDA   news +0.25   -5.47%  vol 0.7x  no signal
+AMZN   news +0.18   -2.79%  vol 0.8x  no signal
+GOOGL  news +0.00   -3.68%  vol 0.9x  no signal
+META   news -0.04   -0.72%  vol 0.9x  no signal
+TSLA   news +0.35   -0.51%  vol 0.9x  no signal
+AMD    news +0.50   -6.59%  vol 0.7x  bullish  conv 0.15
+NFLX   news +0.00   -0.18%  vol 1.0x  no signal
+PLTR   news +0.00   -3.92%  vol 0.9x  no signal
+MBX    news -0.14   +3.65%  vol 2.8x  no signal
+AVAV   news +0.57   -0.04%  vol 1.6x  bullish  conv 0.34
+CHWY   news +0.99   -2.27%  vol 1.7x  bullish  conv 0.59  <- candidate
+PLAB   news -0.33   +0.00%  vol 2.3x  no signal
+MOD    news -0.29   +0.80%  vol 2.0x  no signal
+DNTH   news +0.63  +20.96%  vol 4.1x  bullish  conv 0.75  <- candidate
+NAVN   news +0.04  +17.70%  vol 4.4x  no signal
+MARA   news +0.00  +16.58%  vol 1.5x  no signal
+CIFR   news +0.00  +14.74%  vol 1.3x  no signal
+NRIX   news +0.00  +14.03%  vol 1.3x  no signal
+VKTX   news +0.25  +13.07%  vol 2.2x  no signal
+RPD    news +0.00  -12.92%  vol 1.0x  no signal
+CLSK   news +0.00  +12.80%  vol 1.1x  no signal
+FRVO   news -0.54  +12.35%  vol 0.8x  bearish  conv 0.16
+VOR    news +0.00  +11.93%  vol 1.3x  no signal
+KRMN   news +0.00  +11.55%  vol 1.1x  no signal
+USAR   news -0.14  +10.90%  vol 0.9x  no signal
+MU     news -0.39  +11.11%  vol 1.4x  bearish  conv 0.12
+EROC   news -0.78  +11.03%  vol 1.3x  bearish  conv 0.23
+VAC    news +0.91  +10.50%  vol 3.4x  bullish  conv 0.92  <- candidate
+PURR   news +0.00  +10.53%  vol 1.2x  no signal
+OMER   news +0.00  +10.36%  vol 0.7x  no signal
+CBRS   news +0.04  +10.22%  vol 0.6x  no signal
+RIOT   news +0.09  +10.09%  vol 0.8x  no signal
+GPCR   news +0.00   +9.99%  vol 1.3x  no signal
+CNR    news +0.28  +10.01%  vol 1.3x  no signal
+AGLT   news +0.30   +9.83%  vol 0.9x  no signal
+PL     news +0.25   +9.44%  vol 3.6x  no signal
   (VAC already alerted bullish within 12h; skipping)
-  (EROC bearish but no liquid contracts (open interest / bid-ask spread filters); nothing tradable in a cash account, skipping)
+
+======================================================================
+DNTH ▲ BULLISH  conviction 0.75  (news +0.63)
+Found via: market mover
+Price $98.09 (+21.0% today, +3.4σ; 5d +10.2%), volume 4.1x normal
+News:
+  [+0.25 price up (news follows price)] Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares - 24/7 Wall St. (24/7 Wall St.)
+    https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3NpVzZMNWtxS2VtQ0pCY04zdDF5SnVHeGRkQVN1NExRQzFzNkM1OS1LX05zX1ExQ25LOTNPc2l1VnNWYkhieklSR0ZVZEp5TEZMbVVCX0IxZm1fWG1YWUxnak9kaTUxNDFMWGpmRXVUaURTVGFmZE50MFo4Q0l5enRZMzdPV1dUcWxEV3Z3QlZxb3R6cExHODVLYjVlU0luX2thNzVBdzBHVkYwX3k5Qm1adldGQXR5bTJ6eE1ZbTc?oc=5
+  [+0.35 target raised] DNTH Outperform Rating Reiterated by Baird -- Price Target Raised to $156 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnlMUllFSjRLZ0w3aFJzNUhwU3hxRXhNbkZNSHJwc2NJaEFady00OWg4VzU4TXRUT2RlSXdvN0xfTXZoUFF2eWxlZDVoSHNLTkdXQnNRWUIyamtXcHZ0WFVQRWFxaXozaHdZNEU0NW5uc3k5SFJkNzZQNklROXhtZzBOWUpQV0lmcnZmLW90OWpPa04xaVlsNnRjNlhSRDlsdzRIZXNMeTdkblNU?oc=5
+  [+0.25 partnership] Dianthus challenges Argenx; Cytokinetics sinks on partnership deal - Yahoo Finance (Yahoo Finance)
+    https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHRMS3ZpczV3UG5rRnZMNEdZWktSVUs1MVd4ek01WlRndlpDUmEydjlDeU9BaFJrVnBBSmwtZTdELU9Sb09ZNzRoUTBpOVpBRDlwZ3dYVTJieTI5UnJhX0owRzFoWWNFMnpRa0hyQVgya3hYeDk5eUF2OUlpckE1ekJnYkhTSGdKVExkYnhpMjE4QU91OTZnZGx6RmQ3bG8yLWlUbWhzTVJBdw?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid contracts (open interest / bid-ask spread filters))
+Screen, not advice. Check the news yourself before trading.
+======================================================================
   (CHWY already alerted bullish within 12h; skipping)
-Done: 3 candidates, 0 alerts sent.
+Done: 3 candidates, 1 alerts sent.
