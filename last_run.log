@@ -1,39 +1,56 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   +0.04%  vol 0.3x  no signal
-MSFT   news +0.00   +0.08%  vol 0.3x  no signal
-NVDA   news -0.51   +1.56%  vol 0.4x  bearish  conv 0.31
-AMZN   news +0.00   +1.27%  vol 0.3x  no signal
-GOOGL  news +0.00   -1.38%  vol 0.6x  no signal
-META   news +0.00   +5.36%  vol 0.8x  no signal
-TSLA   news +0.00   -0.57%  vol 0.5x  no signal
-AMD    news -0.39   +4.03%  vol 0.3x  bearish  conv 0.24
-NFLX   news -0.36   +3.98%  vol 0.8x  bearish  conv 0.11
-PLTR   news +0.00   -0.57%  vol 0.4x  no signal
-BIRK   news -0.97   +4.76%  vol 1.8x  bearish  conv 0.29
-WGS    news +0.00   -4.93%  vol 0.6x  no signal
-UEC    news -0.12   +1.22%  vol 0.8x  no signal
-VKTX   news +0.06   -1.96%  vol 1.0x  no signal
-EROC   news -0.23   +0.23%  vol 0.5x  no signal
-TEM    news -0.04   +1.01%  vol 0.3x  no signal
-POWL   news +0.00   -0.10%  vol 0.3x  no signal
-BHF    news -0.59  -12.97%  vol 2.3x  bearish  conv 0.66  <- candidate
-INIO   news +0.00   -0.66%  vol 0.4x  no signal
-CIEN   news -0.93   +2.60%  vol 0.8x  bearish  conv 0.56  <- candidate
-SBSW   news -0.07   +0.66%  vol 0.7x  no signal
-ASST   news -0.28   -6.63%  vol 0.6x  no signal
-WRBY   news +0.00   +5.52%  vol 0.3x  no signal
-APLD   news -0.12   -6.14%  vol 0.6x  no signal
-PPTA   news +0.00   +3.05%  vol 0.3x  no signal
-NWL    news +0.00   +1.97%  vol 0.3x  no signal
-HUN    news -0.65   -2.41%  vol 0.5x  bearish  conv 0.42
-OLN    news +0.03   -1.98%  vol 0.6x  no signal
-URI    news +0.00   +0.91%  vol 0.5x  no signal
-VSEC   news -0.05  +11.62%  vol 0.8x  no signal
-WSC    news -0.04   +2.29%  vol 0.1x  no signal
-SYM    news +0.00   +1.16%  vol 0.7x  no signal
-NBIS   news -0.05   -5.35%  vol 0.5x  no signal
+AAPL   news +0.00   -0.13%  vol 0.4x  no signal
+MSFT   news +0.00   -0.16%  vol 0.3x  no signal
+NVDA   news -0.35   +1.85%  vol 0.5x  no signal
+AMZN   news +0.00   +0.90%  vol 0.4x  no signal
+GOOGL  news +0.00   -1.74%  vol 0.7x  no signal
+META   news +0.15   +5.22%  vol 0.9x  no signal
+TSLA   news +0.00   +0.79%  vol 0.6x  no signal
+AMD    news -0.36   +2.67%  vol 0.4x  bearish  conv 0.21
+NFLX   news -0.60   +2.94%  vol 0.9x  bearish  conv 0.18
+PLTR   news +0.00   -0.53%  vol 0.5x  no signal
+BIRK   news -0.95   +3.08%  vol 2.0x  bearish  conv 0.57  <- candidate
+WGS    news +0.00   -5.67%  vol 0.9x  no signal
+UEC    news -0.41   +2.57%  vol 1.0x  bearish  conv 0.24
+VKTX   news +0.06   -1.77%  vol 1.2x  no signal
+EROC   news -0.21   +0.54%  vol 0.6x  no signal
+TEM    news -0.04   -0.22%  vol 0.4x  no signal
+POWL   news +0.00   +0.85%  vol 0.3x  no signal
+BHF    news -0.54  -13.79%  vol 2.7x  bearish  conv 0.64  <- candidate
+INIO   news +0.00   -0.15%  vol 0.5x  no signal
+CIEN   news -0.99   +0.86%  vol 1.0x  bearish  conv 0.59  <- candidate
+SBSW   news -0.06   +0.00%  vol 0.8x  no signal
+ASST   news -0.26   -7.38%  vol 0.7x  no signal
+WRBY   news +0.00   +5.07%  vol 0.4x  no signal
+APLD   news -0.26   -7.09%  vol 0.7x  no signal
+PPTA   news +0.00   +2.05%  vol 0.3x  no signal
+NWL    news +0.00   +1.97%  vol 0.4x  no signal
+HUN    news -0.60   -2.41%  vol 0.7x  bearish  conv 0.40
+OLN    news +0.06   -1.91%  vol 0.7x  no signal
+URI    news +0.00   +0.73%  vol 0.6x  no signal
+VSEC   news +0.00  +11.08%  vol 1.0x  no signal
+WSC    news +0.00   +1.47%  vol 0.2x  no signal
+SYM    news +0.00   -0.92%  vol 0.8x  no signal
+NBIS   news -0.04   -6.04%  vol 0.6x  no signal
   (BHF bearish but no liquid put within 10% of the price under $600; nothing tradable in a cash account, skipping)
-  (CIEN bearish but no liquid put within 10% of the price under $600 (cheapest $2115); nothing tradable in a cash account, skipping)
-Done: 2 candidates, 0 alerts sent.
+  (CIEN bearish but no liquid put within 10% of the price under $600 (cheapest $1320); nothing tradable in a cash account, skipping)
+
+======================================================================
+BIRK ▼ BEARISH  conviction 0.57  (news -0.95)
+Found via: market mover
+Price $25.78 (+3.1% today, +0.5σ; 5d -22.5%), volume 2.0x normal
+News:
+  [-0.50 downgrade] BIRK Downgraded by Piper Sandler -- Price Target Cut to $30 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjlja1dyVEMtLWYzek5OdHVaYk1vcWJPOGFDT0ZpcDhxNGJPY3VYZW1QRWVoVkl2dllUR2VHOTdCdUtrNkZYUHBYWGx2cmRZd0pTLVd2VFItRkUyNS1KYmprYWpGUjdlUGhBM1E5WlNlNV91UHNoWDNocDdjdHZOdGF4NEgzbUw4MWFYY1BGSFJqR29hWUhHWG13?oc=5
+  [-0.50 downgrade] BIRK Downgraded by Baird to Neutral -- Price Target Cut to $29 - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMingFBVV95cUxQS1ZsRXFsUnlzMHpaMlpIUG1RYmljdEFjaEdMakRtNWlmWklId3dTSGFhUy1hWVBMMUtQLU1RaGlHeWp5M25FcDY0cGZjUVZ3bDB0MUVFRmgxdE9qekVTLVFCM1E1dVVEUkg1LWpvY2FBbG5HWDVSUktiRHBCeTZsb2s0dTdHakFaRHM5OUM1dU5kZmFUT1FfZjJVSlFfdw?oc=5
+  [-0.50 downgrade] Birkenstock Holding Plc downgraded by Robert W. Baird with a new price target - Quantisnow (Quantisnow)
+    https://news.google.com/rss/articles/CBMipAFBVV95cUxNTng0VWVSUU1PU2Vva2FuVzJaOU5Kdmc2WWd6a0E1OG1VY3kwV2xucHVJd245MGh6NUhrRWdXaEJyajhhclNURzc2XzBBLVFoV2N2dGRzX2VuektkdTZ3MWE4VUkxXzBfNFpIc1g2cHByM25QRUhZdDQ3Wl9pT19JN2ZsQmluT2pqNldhVndQWm01dVl6amNOYzh0NXozOHBaU0xISA?oc=5
+Idea: Buy puts (the only way to bet against a stock without a margin account).
+  PUT 25 exp 2027-01-15 (35d) ~$1.05 ($105/contract), bid/ask spread 9.5%, OI 2636, IV 46.2%
+  Breakeven at expiry $23.95 = -7.1% from here. Max loss: the full premium.
+Screen, not advice. Check the news yourself before trading.
+======================================================================
+Done: 3 candidates, 1 alerts sent.
