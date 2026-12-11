@@ -1,37 +1,37 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   -0.36%  vol 0.1x  no signal
-MSFT   news -0.04   -0.98%  vol 0.1x  no signal
-NVDA   news -0.14   -0.17%  vol 0.1x  no signal
-AMZN   news +0.00   +0.68%  vol 0.1x  no signal
-GOOGL  news +0.00   -2.69%  vol 0.2x  no signal
-META   news +0.00   +2.78%  vol 0.2x  no signal
-TSLA   news +0.08   -0.01%  vol 0.1x  no signal
-AMD    news -0.47   +0.76%  vol 0.1x  bearish  conv 0.28
-NFLX   news -0.46   +0.53%  vol 0.1x  bearish  conv 0.27
-PLTR   news +0.00   -3.08%  vol 0.1x  no signal
-BIRK   news -0.56   +2.03%  vol 0.5x  bearish  conv 0.33
-WGS    news +0.00   -0.62%  vol 0.1x  no signal
-UEC    news -0.19   +1.78%  vol 0.1x  no signal
-VKTX   news +0.08   +1.03%  vol 0.3x  no signal
-EROC   news -0.43   -0.46%  vol 0.1x  bearish  conv 0.26
-TEM    news -0.06   -1.35%  vol 0.1x  no signal
-POWL   news -0.04   -1.60%  vol 0.1x  no signal
-BHF    news +0.00  -10.47%  vol 0.5x  no signal
-INIO   news +0.00   +0.15%  vol 0.1x  no signal
-CIEN   news -0.54   +4.17%  vol 0.1x  bearish  conv 0.16
-SBSW   news -0.09   +0.44%  vol 0.2x  no signal
-ASST   news +0.00   -6.69%  vol 0.3x  no signal
-WRBY   news +0.00   +2.25%  vol 0.0x  no signal
-APLD   news -0.16   -5.07%  vol 0.2x  no signal
-PPTA   news +0.00   -0.81%  vol 0.1x  no signal
-NWL    news +0.00   -0.36%  vol 0.1x  no signal
-HUN    news -0.06   -1.61%  vol 0.0x  no signal
-OLN    news +0.03   -1.33%  vol 0.1x  no signal
-URI    news +0.00   -0.03%  vol 0.1x  no signal
-VSEC   news -0.07   +6.30%  vol 0.2x  no signal
-WSC    news +0.01   +0.47%  vol 0.0x  no signal
-SYM    news -0.04   -0.19%  vol 0.3x  no signal
-NBIS   news -0.06   -5.13%  vol 0.2x  no signal
+AAPL   news +0.00   -0.16%  vol 0.2x  no signal
+MSFT   news -0.04   +0.34%  vol 0.2x  no signal
+NVDA   news -0.52   +1.48%  vol 0.3x  bearish  conv 0.31
+AMZN   news +0.00   +2.17%  vol 0.2x  no signal
+GOOGL  news +0.00   -0.88%  vol 0.5x  no signal
+META   news +0.00   +5.65%  vol 0.6x  no signal
+TSLA   news +0.07   +0.05%  vol 0.3x  no signal
+AMD    news -0.44   +4.06%  vol 0.2x  bearish  conv 0.13
+NFLX   news -0.40   +1.63%  vol 0.3x  bearish  conv 0.12
+PLTR   news +0.00   -0.15%  vol 0.3x  no signal
+BIRK   news -0.42   +4.24%  vol 1.4x  bearish  conv 0.13
+WGS    news +0.00   -1.95%  vol 0.3x  no signal
+UEC    news -0.14   +0.10%  vol 0.5x  no signal
+VKTX   news +0.07   -0.54%  vol 0.9x  no signal
+EROC   news -0.32   +2.16%  vol 0.4x  no signal
+TEM    news -0.05   +2.58%  vol 0.3x  no signal
+POWL   news -0.04   +1.79%  vol 0.2x  no signal
+BHF    news +0.00  -12.21%  vol 1.8x  no signal
+INIO   news +0.00   +0.77%  vol 0.3x  no signal
+CIEN   news -0.95   +4.33%  vol 0.6x  bearish  conv 0.29
+SBSW   news -0.08   +1.37%  vol 0.6x  no signal
+ASST   news -0.32   -5.40%  vol 0.5x  no signal
+WRBY   news +0.00   +6.42%  vol 0.2x  no signal
+APLD   news -0.14   -4.85%  vol 0.5x  no signal
+PPTA   news +0.00   +3.90%  vol 0.2x  no signal
+NWL    news +0.00   +2.14%  vol 0.2x  no signal
+HUN    news -0.47   -2.35%  vol 0.3x  bearish  conv 0.32
+OLN    news +0.03   -2.32%  vol 0.3x  no signal
+URI    news +0.00   +2.85%  vol 0.3x  no signal
+VSEC   news -0.06  +10.34%  vol 0.5x  no signal
+WSC    news -0.04   +2.88%  vol 0.1x  no signal
+SYM    news -0.04   +1.31%  vol 0.5x  no signal
+NBIS   news -0.05   -4.89%  vol 0.4x  no signal
 Done: 0 candidates, 0 alerts sent.
