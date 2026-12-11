@@ -1,28 +1,28 @@
 alerted_at,date,days_since,symbol,direction,conviction,price_then,price_now,move_pct,move_in_favor_pct,right,contract,option_price_then,headline
-2026-12-04T09:55:02Z,2026-12-04,7.5,FFIV,bullish,0.98,391.9,397.2,1.35,1.35,yes,,,"F5 (FFIV) to Acquire AI Agent Security Firm Zenity for About $700M, Raises FY2027 Outlook - GuruFocus"
-2026-12-04T09:55:05Z,2026-12-04,7.5,SAIC,bullish,0.96,169.18,159.68,-5.62,-5.62,no,,,SAIC stock lifts fiscal 2027 outlook after strong third quarter - AD HOC NEWS
-2026-12-04T09:55:09Z,2026-12-04,7.5,NTSK,bullish,0.88,37.03,33.24,-10.23,-10.23,no,NTSK270115C00037000,4.3,Why Is Netskope (NTSK) Stock Up in Premarket Trading Today? Q3 Beat and Raised Outlook - GuruFocus
-2026-12-04T09:55:12Z,2026-12-04,7.5,MSTR,bearish,0.82,70.96,60.5,-14.74,14.74,yes,MSTR261231P00065000,6.0,Strategy stock tumbles 15% as death cross flashes (MSTR:NASDAQ) - Seeking Alpha
-2026-12-04T09:55:14Z,2026-12-04,7.5,IONQ,bullish,0.76,34.64,28.75,-17.0,-17.0,no,IONQ261231C00035000,3.6,Own IonQ? Past Jumps Hint At Some Give-Back - Trefis
-2026-12-04T10:00:24Z,2026-12-04,7.5,BIIB,bullish,0.69,308.25,302.51,-1.86,-1.86,no,,,Biogen Inc (BIIB) Shares Surge 18.7% -- What GF Score of 70 Tells Investors - GuruFocus
-2026-12-04T10:00:28Z,2026-12-04,7.5,RSI,bullish,0.65,12.91,12.8,-0.81,-0.81,no,,,"RSI Upgraded by JP Morgan to Overweight, Price Target Held at $18 - GuruFocus"
-2026-12-04T10:00:40Z,2026-12-04,7.5,TENB,bullish,0.6,55.97,53.02,-5.27,-5.27,no,TENB270115C00055000,5.7,Tenable (NASDAQ:TENB) Stock: 13% Surge as Post-Quantum Cryptography Advisory Lifts Cybersecurity and Guidance Rises - Kalkine
-2026-12-04T10:00:46Z,2026-12-04,7.5,CRWD,bullish,0.58,271.62,230.08,-15.29,-15.29,no,,,CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. - Barchart.com
-2026-12-04T10:00:52Z,2026-12-04,7.5,NET,bullish,0.53,373.65,311.25,-16.7,-16.7,no,,,"Cloudflare (NET) Stock Pops 9% as CEO Prince Pushes ""Post-AI"" Encryption Upgrade - Blockonomi"
-2026-12-04T10:08:12Z,2026-12-04,7.4,SAIL,bullish,0.64,27.46,24.38,-11.22,-11.22,no,,,"SailPoint, Inc. (SAIL) Soars 17.7%: Is Further Upside Left in the Stock? - Yahoo Finance"
-2026-12-04T10:08:19Z,2026-12-04,7.4,SNDK,bullish,0.51,101.12,85.8,-15.15,-15.15,no,,,SNDK Stock Surges 12.27% to $101.12 - JournalArta
-2026-12-04T10:16:13Z,2026-12-04,7.4,PANW,bullish,0.72,461.91,438.05,-5.17,-5.17,no,,,Palo Alto PANW and IBM Stock Surge After the NSA Post-Quantum Cybersecurity Warning - FXLeaders
-2026-12-04T15:43:00Z,2026-12-04,7.2,NVDA,bearish,0.5,137.18,127.75,-6.87,6.87,yes,NVDA261231P00125000,4.47,Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report - GuruFocus
-2026-12-07T14:33:42Z,2026-12-07,4.3,S,bullish,0.52,32.83,30.95,-5.73,-5.73,no,,,Novo Nordisk A/S - share repurchase programme - www.marketscreener.com
-2026-12-07T14:33:44Z,2026-12-07,4.3,IONQ,bullish,0.5,31.01,28.75,-7.29,-7.29,no,,,IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer - Yahoo Finance
-2026-12-07T14:33:50Z,2026-12-07,4.3,NVDA,bearish,0.47,129.75,127.75,-1.54,1.54,yes,NVDA270108P00120000,5.4,NVIDIA (NASDAQ:NVDA) Stock Price Target Lowered at Robert W. Baird - MarketBeat
-2026-12-08T14:25:10Z,2026-12-08,3.3,SAIL,bullish,0.52,25.0,24.38,-2.48,-2.48,no,,,"SailPoint Inc (SAIL) Q3 FY2027 Earnings: Revenue of $328.6M Beats Estimate, EPS of $(0.09) Misses Estimate - GuruFocus"
-2026-12-09T15:00:18Z,2026-12-09,2.2,MBX,bullish,0.67,71.56,78.75,10.05,10.05,yes,,,MBX Biosciences Stock Jumps 30% as Monthly Obesity Shot Delivers 10.6% Weight Loss - BigGo Finance
-2026-12-09T15:00:26Z,2026-12-09,2.2,CMCSA,bullish,0.54,27.54,26.45,-3.96,-3.96,no,,,What Is Driving Comcast (NASDAQ:CMCSA) Up About 8% After a Research Upgrade Linked to the NBCUniversal Split? - Kalkine
-2026-12-09T19:46:23Z,2026-12-09,2.0,OC,bullish,0.66,134.81,130.63,-3.1,-3.1,no,,,Owens Corning (NYSE:OC) Upgraded at Vertical Research Partners - MarketBeat
-2026-12-09T19:46:30Z,2026-12-09,2.0,UNFI,bullish,0.51,54.34,55.4,1.95,1.95,yes,,,"UNFI Maintained by UBS at Neutral, Price Target Raised to $56 - GuruFocus"
-2026-12-10T14:59:32Z,2026-12-10,1.2,VAC,bullish,0.66,126.5,127.68,0.93,0.93,yes,,,"VAC Upgraded by Citizens to Market Outperform, $150 Target - GuruFocus"
-2026-12-10T14:59:38Z,2026-12-10,1.2,AVAV,bullish,0.5,141.33,135.01,-4.47,-4.47,no,,,AeroVironment surges 33.8% after earnings beat and raised outlook - JournalArta
-2026-12-10T18:32:00Z,2026-12-10,1.1,CHWY,bullish,0.55,25.57,26.6,4.03,4.03,yes,,,"SA analyst upgrades/downgrades: TSLA, SOFI, CHWY, CRM - Seeking Alpha"
-2026-12-10T21:17:43Z,2026-12-10,1.0,DNTH,bullish,0.75,98.09,100.23,2.18,2.18,yes,,,"Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares - 24/7 Wall St."
-2026-12-11T19:22:12Z,2026-12-11,0.1,BIRK,bearish,0.57,25.78,25.41,-1.42,1.42,yes,BIRK270115P00025000,1.05,BIRK Downgraded by Piper Sandler -- Price Target Cut to $30 - GuruFocus
+2026-12-04T09:55:02Z,2026-12-04,7.5,FFIV,bullish,0.98,391.9,398.95,1.8,1.8,yes,,,"F5 (FFIV) to Acquire AI Agent Security Firm Zenity for About $700M, Raises FY2027 Outlook - GuruFocus"
+2026-12-04T09:55:05Z,2026-12-04,7.5,SAIC,bullish,0.96,169.18,159.94,-5.46,-5.46,no,,,SAIC stock lifts fiscal 2027 outlook after strong third quarter - AD HOC NEWS
+2026-12-04T09:55:09Z,2026-12-04,7.5,NTSK,bullish,0.88,37.03,33.51,-9.51,-9.51,no,NTSK270115C00037000,4.3,Why Is Netskope (NTSK) Stock Up in Premarket Trading Today? Q3 Beat and Raised Outlook - GuruFocus
+2026-12-04T09:55:12Z,2026-12-04,7.5,MSTR,bearish,0.82,70.96,60.69,-14.47,14.47,yes,MSTR261231P00065000,6.0,Strategy stock tumbles 15% as death cross flashes (MSTR:NASDAQ) - Seeking Alpha
+2026-12-04T09:55:14Z,2026-12-04,7.5,IONQ,bullish,0.76,34.64,29.05,-16.14,-16.14,no,IONQ261231C00035000,3.6,Own IonQ? Past Jumps Hint At Some Give-Back - Trefis
+2026-12-04T10:00:24Z,2026-12-04,7.5,BIIB,bullish,0.69,308.25,301.84,-2.08,-2.08,no,,,Biogen Inc (BIIB) Shares Surge 18.7% -- What GF Score of 70 Tells Investors - GuruFocus
+2026-12-04T10:00:28Z,2026-12-04,7.5,RSI,bullish,0.65,12.91,12.8,-0.85,-0.85,no,,,"RSI Upgraded by JP Morgan to Overweight, Price Target Held at $18 - GuruFocus"
+2026-12-04T10:00:40Z,2026-12-04,7.5,TENB,bullish,0.6,55.97,51.92,-7.23,-7.23,no,TENB270115C00055000,5.7,Tenable (NASDAQ:TENB) Stock: 13% Surge as Post-Quantum Cryptography Advisory Lifts Cybersecurity and Guidance Rises - Kalkine
+2026-12-04T10:00:46Z,2026-12-04,7.5,CRWD,bullish,0.58,271.62,231.5,-14.77,-14.77,no,,,CrowdStrike Upgrades Falcon Cloud Security as ARR Surpasses $1 Billion. The Next Leg Higher for CRWD Stock Will Likely Be Slower. - Barchart.com
+2026-12-04T10:00:52Z,2026-12-04,7.5,NET,bullish,0.53,373.65,311.75,-16.57,-16.57,no,,,"Cloudflare (NET) Stock Pops 9% as CEO Prince Pushes ""Post-AI"" Encryption Upgrade - Blockonomi"
+2026-12-04T10:08:12Z,2026-12-04,7.5,SAIL,bullish,0.64,27.46,24.68,-10.12,-10.12,no,,,"SailPoint, Inc. (SAIL) Soars 17.7%: Is Further Upside Left in the Stock? - Yahoo Finance"
+2026-12-04T10:08:19Z,2026-12-04,7.5,SNDK,bullish,0.51,101.12,85.92,-15.03,-15.03,no,,,SNDK Stock Surges 12.27% to $101.12 - JournalArta
+2026-12-04T10:16:13Z,2026-12-04,7.5,PANW,bullish,0.72,461.91,440.99,-4.53,-4.53,no,,,Palo Alto PANW and IBM Stock Surge After the NSA Post-Quantum Cybersecurity Warning - FXLeaders
+2026-12-04T15:43:00Z,2026-12-04,7.3,NVDA,bearish,0.5,137.18,128.11,-6.61,6.61,yes,NVDA261231P00125000,4.47,Why Nvidia (NVDA) Stock Is Falling Today: AI Sell-Off on OpenAI Revenue Report - GuruFocus
+2026-12-07T14:33:42Z,2026-12-07,4.3,S,bullish,0.52,32.83,31.31,-4.63,-4.63,no,,,Novo Nordisk A/S - share repurchase programme - www.marketscreener.com
+2026-12-07T14:33:44Z,2026-12-07,4.3,IONQ,bullish,0.5,31.01,29.05,-6.32,-6.32,no,,,IonQ Secures £12.9 Million UK Government Contract to Develop 256-Qubit Quantum Computer - Yahoo Finance
+2026-12-07T14:33:50Z,2026-12-07,4.3,NVDA,bearish,0.47,129.75,128.11,-1.26,1.26,yes,NVDA270108P00120000,5.4,NVIDIA (NASDAQ:NVDA) Stock Price Target Lowered at Robert W. Baird - MarketBeat
+2026-12-08T14:25:10Z,2026-12-08,3.3,SAIL,bullish,0.52,25.0,24.68,-1.28,-1.28,no,,,"SailPoint Inc (SAIL) Q3 FY2027 Earnings: Revenue of $328.6M Beats Estimate, EPS of $(0.09) Misses Estimate - GuruFocus"
+2026-12-09T15:00:18Z,2026-12-09,2.3,MBX,bullish,0.67,71.56,78.91,10.27,10.27,yes,,,MBX Biosciences Stock Jumps 30% as Monthly Obesity Shot Delivers 10.6% Weight Loss - BigGo Finance
+2026-12-09T15:00:26Z,2026-12-09,2.3,CMCSA,bullish,0.54,27.54,26.38,-4.21,-4.21,no,,,What Is Driving Comcast (NASDAQ:CMCSA) Up About 8% After a Research Upgrade Linked to the NBCUniversal Split? - Kalkine
+2026-12-09T19:46:23Z,2026-12-09,2.1,OC,bullish,0.66,134.81,130.6,-3.12,-3.12,no,,,Owens Corning (NYSE:OC) Upgraded at Vertical Research Partners - MarketBeat
+2026-12-09T19:46:30Z,2026-12-09,2.1,UNFI,bullish,0.51,54.34,55.13,1.45,1.45,yes,,,"UNFI Maintained by UBS at Neutral, Price Target Raised to $56 - GuruFocus"
+2026-12-10T14:59:32Z,2026-12-10,1.3,VAC,bullish,0.66,126.5,127.36,0.68,0.68,yes,,,"VAC Upgraded by Citizens to Market Outperform, $150 Target - GuruFocus"
+2026-12-10T14:59:38Z,2026-12-10,1.3,AVAV,bullish,0.5,141.33,135.25,-4.3,-4.3,no,,,AeroVironment surges 33.8% after earnings beat and raised outlook - JournalArta
+2026-12-10T18:32:00Z,2026-12-10,1.1,CHWY,bullish,0.55,25.57,26.75,4.61,4.61,yes,,,"SA analyst upgrades/downgrades: TSLA, SOFI, CHWY, CRM - Seeking Alpha"
+2026-12-10T21:17:43Z,2026-12-10,1.0,DNTH,bullish,0.75,98.09,100.71,2.67,2.67,yes,,,"Dianthus Stock Soars 21% on a Trial Win, Then Moves to Sell $300 Million of Shares - 24/7 Wall St."
+2026-12-11T19:22:12Z,2026-12-11,0.1,BIRK,bearish,0.57,25.78,25.23,-2.13,2.13,yes,BIRK270115P00025000,1.05,BIRK Downgraded by Piper Sandler -- Price Target Cut to $30 - GuruFocus
