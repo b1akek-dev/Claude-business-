@@ -1,36 +1,41 @@
-  AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
-  skip META: no Nasdaq data for META (info)
-  skip NFLX: The read operation timed out
-  skip RH: The read operation timed out
-  skip BHF: The read operation timed out
-  skip BHFAN: The read operation timed out
+  skip AAPL: The read operation timed out
+  MSFT news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
+  skip GOOGL: The read operation timed out
+  skip BHFAP: The read operation timed out
+  skip ALK: The read operation timed out
+  skip LTGO: Expecting value: line 2 column 1 (char 2)
+  skip VLRS: Expecting value: line 2 column 1 (char 2)
+  skip TRXB: The read operation timed out
+  skip OBE: The read operation timed out
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news +0.00   +0.42%  vol 0.1x  no signal
-MSFT   news -0.74   -0.05%  vol 0.1x  bearish  conv 0.45
-NVDA   news -0.22   +0.58%  vol 0.1x  no signal
-AMZN   news +0.00   +1.23%  vol 0.1x  no signal
-GOOGL  news -0.24   +1.50%  vol 0.2x  no signal
-TSLA   news +0.00   +4.32%  vol 0.3x  no signal
-AMD    news +0.09   +3.07%  vol 0.1x  no signal
-PLTR   news +0.00   +0.12%  vol 0.1x  no signal
-GME    news +0.00   +0.38%  vol 0.3x  no signal
-BBNX   news +0.00   -0.76%  vol 0.1x  no signal
-AGLT   news +0.39   -2.83%  vol 0.3x  bullish  conv 0.24
-ULCC   news +0.00   +0.44%  vol 0.0x  no signal
-MMYT   news +0.00   -2.78%  vol 0.1x  no signal
-IREN   news -0.14   +0.70%  vol 0.2x  no signal
-ALK    news +0.00   -0.31%  vol 0.1x  no signal
-UAL    news +0.51   -1.85%  vol 0.1x  bullish  conv 0.31
-ALGT   news +0.00   -0.92%  vol 0.1x  no signal
-SHOP   news +0.00   +3.44%  vol 0.3x  no signal
-CIFR   news +0.00   +0.61%  vol 0.1x  no signal
-PTEN   news +0.00   +0.27%  vol 0.1x  no signal
-SEZL   news +0.00   +2.40%  vol 0.1x  no signal
-MTDR   news +0.00   +2.75%  vol 0.1x  no signal
-LTM    news +0.19   -1.56%  vol 0.2x  no signal
-CRGY   news +0.00   +1.61%  vol 0.1x  no signal
-MUR    news +0.00   +1.68%  vol 0.1x  no signal
-NOG    news +0.00   +3.12%  vol 0.2x  no signal
-HP     news -0.43   +4.39%  vol 0.1x  bearish  conv 0.13
-Done: 0 candidates, 0 alerts sent.
+MSFT   news -0.68   -0.84%  vol 0.3x  bearish  conv 0.43
+NVDA   news -0.72   -0.35%  vol 0.3x  bearish  conv 0.43
+AMZN   news +0.00   +0.77%  vol 0.3x  no signal
+META   news +0.00   -2.05%  vol 0.5x  no signal
+TSLA   news +0.00   +4.22%  vol 0.6x  no signal
+AMD    news -0.26   +0.94%  vol 0.3x  no signal
+NFLX   news +0.00   -3.56%  vol 0.5x  no signal
+PLTR   news +0.00   -0.48%  vol 0.3x  no signal
+RH     news -0.83   -8.33%  vol 2.0x  bearish  conv 0.72  <- candidate
+GME    news -0.64   +0.10%  vol 0.6x  bearish  conv 0.39
+BHF    news +0.41   +7.40%  vol 0.9x  bullish  conv 0.30
+BBNX   news +0.00   +1.59%  vol 0.3x  no signal
+AGLT   news +0.19   +1.34%  vol 0.8x  no signal
+ULCC   news -0.43   -3.16%  vol 0.3x  bearish  conv 0.29
+MMYT   news +0.00   -5.98%  vol 0.3x  no signal
+IREN   news -0.33   -4.56%  vol 0.5x  no signal
+UAL    news +0.49   -1.82%  vol 0.3x  bullish  conv 0.29
+ALGT   news +0.00   -3.09%  vol 0.2x  no signal
+SHOP   news +0.00   +1.66%  vol 0.6x  no signal
+CIFR   news +0.00   -3.61%  vol 0.4x  no signal
+PTEN   news +0.00   -2.42%  vol 0.3x  no signal
+SEZL   news +0.00   -1.13%  vol 0.3x  no signal
+MTDR   news +0.00   +1.17%  vol 0.3x  no signal
+LTM    news +0.16   -2.98%  vol 0.4x  no signal
+CRGY   news +0.00   -0.70%  vol 0.4x  no signal
+MUR    news +0.00   -0.66%  vol 0.3x  no signal
+NOG    news +0.00   +1.59%  vol 0.6x  no signal
+HP     news -0.70   +3.29%  vol 0.2x  bearish  conv 0.21
+  (RH bearish but options data unavailable (The read operation timed out); nothing tradable in a cash account, skipping)
+Done: 1 candidates, 0 alerts sent.
