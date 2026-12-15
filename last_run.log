@@ -1,2 +1,32 @@
+  AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
+  skip MSFT: The read operation timed out
+  skip GOOGL: The read operation timed out
+  skip TMCI: The read operation timed out
+  skip ORKA: The read operation timed out
+  skip MLKN: The read operation timed out
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
-Market closed (Mon 17:48 ET); nothing to do.
+Scanning 50 symbols (40 from market discovery)
+AAPL   news -0.16   -0.23%  vol 0.1x  no signal
+NVDA   news -0.10   -0.74%  vol 0.1x  no signal
+AMZN   news +0.06   +1.03%  vol 0.1x  no signal
+META   news -0.18   +1.79%  vol 0.2x  no signal
+TSLA   news -0.12   +4.07%  vol 0.2x  no signal
+AMD    news +0.00   +1.03%  vol 0.1x  no signal
+NFLX   news -0.21   -0.90%  vol 0.1x  no signal
+PLTR   news +0.14   +1.22%  vol 0.1x  no signal
+IMNM   news +0.00   +2.43%  vol 0.3x  no signal
+SLS    news -0.14   -9.50%  vol 0.1x  no signal
+ALMR   news +0.04   +1.00%  vol 0.0x  no signal
+UTI    news +0.17   +4.06%  vol 0.3x  no signal
+TRLV   news +0.04   +4.96%  vol 0.1x  no signal
+PRM    news +0.04   +1.02%  vol 0.3x  no signal
+VOYG   news -0.05   +0.21%  vol 0.1x  no signal
+XE     news +0.08   -0.23%  vol 0.1x  no signal
+SHAZ   news +0.00   +3.80%  vol 0.1x  no signal
+BHF    news -0.02   +1.07%  vol 0.1x  no signal
+RH     news -0.79   +3.96%  vol 0.3x  bearish  conv 0.47  <- candidate
+SKYD   news +0.14   +4.07%  vol 0.2x  no signal
+TTWO   news -0.08   -1.06%  vol 0.1x  no signal
+ADNT   news +0.00   -0.77%  vol 0.1x  no signal
+  (RH bearish but no liquid put within 10% of the price under $600; nothing tradable in a cash account, skipping)
+Done: 1 candidates, 0 alerts sent.
