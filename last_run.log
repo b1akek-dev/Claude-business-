@@ -1,46 +1,29 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.16   -1.09%  vol 0.4x  no signal
-MSFT   news +0.35   -1.44%  vol 0.4x  bullish  conv 0.11
-NVDA   news -0.10   -2.31%  vol 0.5x  no signal
-AMZN   news +0.28   +0.13%  vol 0.3x  no signal
-GOOGL  news +0.00   -0.93%  vol 0.3x  no signal
-META   news -0.18   +1.28%  vol 0.4x  no signal
-TSLA   news -0.09   +1.66%  vol 0.5x  no signal
-AMD    news +0.00   +2.31%  vol 0.3x  no signal
-NFLX   news -0.12   -1.97%  vol 0.4x  no signal
-PLTR   news +0.11   +2.97%  vol 0.3x  no signal
-ORKA   news +0.25   -0.18%  vol 0.5x  no signal
-IMNM   news -0.27   +3.04%  vol 0.8x  no signal
-SLS    news -0.61  -17.24%  vol 0.7x  bearish  conv 0.41
-ALMR   news +0.00   +3.46%  vol 0.4x  no signal
-UTI    news +0.13   +1.87%  vol 0.7x  no signal
-TRLV   news +0.00   +3.50%  vol 0.4x  no signal
-PRM    news +0.00   -2.67%  vol 2.0x  no signal
-VOYG   news -0.04   +3.73%  vol 0.4x  no signal
-XE     news +0.00   +2.63%  vol 0.5x  no signal
-SHAZ   news +0.00   +6.24%  vol 0.3x  no signal
-BHF    news +0.00   -2.34%  vol 0.4x  no signal
-RH     news -0.78   -1.35%  vol 1.1x  bearish  conv 0.49  <- candidate
-SKYD   news +0.08   +1.49%  vol 0.8x  no signal
-TTWO   news -0.06   -1.07%  vol 0.4x  no signal
-ADNT   news +0.00   -3.10%  vol 0.4x  no signal
-
-======================================================================
-RH ▼ BEARISH  conviction 0.49  (news -0.78)
-Found via: market mover
-Price $57.29 (-1.4% today, -0.2σ; 5d -35.8%), volume 1.1x normal
-News:
-  [-0.50 downgrade] RH (NYSE:RH) Reaches New 52-Week Low After Analyst Downgrade - MarketBeat (MarketBeat)
-    https://news.google.com/rss/articles/CBMiugFBVV95cUxPeDVxeWpEb2YtaFJ5OGwzZElOaHgyVlFsam1iUjBYcXlxVzlTWk1fTHJwRHI5b2tTSWQ3YS11M1kyckdsZ2J6MlFpRFRHREVLeERtRE1XX1VSVHFZVTFJRk9BLXRQc3FPM3g2V3dzcFN0TnN4Mmx4QkI4VnlPS1pMZVp6RThHU1owTmZjZFFJeXJTRGg5Y1dmRV8yZ2h4eV9CNm1JRDRjRUJyVHpUWWpacVNkQXdTUmI1SXc?oc=5
-  [-0.50 downgrade] RH stock sinks after JPMorgan downgrade - Startup Fortune (Startup Fortune)
-    https://news.google.com/rss/articles/CBMie0FVX3lxTFBlN2w0R25wNzJCaUE3WlJxcllYRkdjSEU1d3J5UnIxMjNzSS1FMVhia1hpb3JvQU9NZlpfSncxRWZrbTR3R0tmMXlWay1YUVhYT1ZHbmxUOURtUVQ1R2lLeGU0RlhHSEhrb2lieTVoUHg0ZGpvX3huUXZrRQ?oc=5
-  [-0.50 downgrade] Why Is RH (NYSE:RH) Down 8.68% to 58.87 After Downgrades Pushed It to a Nine-Year Low? - kalkine.ca (kalkine.ca)
-    https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3pvcmxLWGx6b0tUNGtzdUNTWjB3UzdqRFdUOHpMZWV0TzdrVC1WdU0wZE9JaEQtTWNUWGxsTTVubXZ5bjd3T3ZmNzdxVU82XzVtdGdpVmUyeTF4SGVFWlJVcEg4aXZ3TTRCekI0MV9PMDFfYkZQOWc4ZVNNd21JdzVmYl9EVG1IMjNFZkdSM0V0UmxiZnZzYlNaeW90VDh3eGNTT2REOVd3WW9vQldj?oc=5
-Idea: Buy puts (the only way to bet against a stock without a margin account).
-  PUT 55 exp 2027-01-15 (31d) ~$3.80 ($380/contract), bid/ask spread 10.5%, OI 361, IV 75.8%
-  Breakeven at expiry $51.20 = -10.6% from here. Max loss: the full premium.
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-Done: 1 candidates, 1 alerts sent.
+AAPL   news -0.20   -0.78%  vol 0.5x  no signal
+MSFT   news +0.35   -0.45%  vol 0.5x  bullish  conv 0.21
+NVDA   news -0.09   -2.03%  vol 0.6x  no signal
+AMZN   news +0.21   +0.28%  vol 0.4x  no signal
+GOOGL  news +0.00   -0.94%  vol 0.4x  no signal
+META   news -0.16   +1.25%  vol 0.4x  no signal
+TSLA   news -0.04   +1.31%  vol 0.6x  no signal
+AMD    news +0.00   +3.80%  vol 0.4x  no signal
+NFLX   news -0.11   -1.19%  vol 0.6x  no signal
+PLTR   news +0.10   +2.12%  vol 0.3x  no signal
+ORKA   news +0.23   -1.51%  vol 0.7x  no signal
+IMNM   news -0.24   +0.82%  vol 0.9x  no signal
+SLS    news -0.62  -15.97%  vol 0.8x  bearish  conv 0.41
+ALMR   news +0.00   +4.35%  vol 0.4x  no signal
+UTI    news +0.12   +2.17%  vol 0.8x  no signal
+TRLV   news +0.00   +3.35%  vol 0.5x  no signal
+PRM    news +0.00   -1.87%  vol 2.7x  no signal
+VOYG   news -0.04   +1.32%  vol 0.5x  no signal
+XE     news +0.00   +1.11%  vol 0.6x  no signal
+SHAZ   news +0.00   +8.18%  vol 0.4x  no signal
+BHF    news +0.00   -3.53%  vol 0.5x  no signal
+RH     news -0.36   -1.58%  vol 1.5x  bearish  conv 0.26
+SKYD   news +0.07   +1.19%  vol 1.0x  no signal
+TTWO   news -0.06   -0.70%  vol 0.4x  no signal
+ADNT   news +0.00   -3.58%  vol 0.5x  no signal
+Done: 0 candidates, 0 alerts sent.
