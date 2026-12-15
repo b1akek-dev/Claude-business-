@@ -1,29 +1,29 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.20   -0.78%  vol 0.5x  no signal
-MSFT   news +0.35   -0.45%  vol 0.5x  bullish  conv 0.21
-NVDA   news -0.09   -2.03%  vol 0.6x  no signal
-AMZN   news +0.21   +0.28%  vol 0.4x  no signal
-GOOGL  news +0.00   -0.94%  vol 0.4x  no signal
-META   news -0.16   +1.25%  vol 0.4x  no signal
-TSLA   news -0.04   +1.31%  vol 0.6x  no signal
-AMD    news +0.00   +3.80%  vol 0.4x  no signal
-NFLX   news -0.11   -1.19%  vol 0.6x  no signal
-PLTR   news +0.10   +2.12%  vol 0.3x  no signal
-ORKA   news +0.23   -1.51%  vol 0.7x  no signal
-IMNM   news -0.24   +0.82%  vol 0.9x  no signal
-SLS    news -0.62  -15.97%  vol 0.8x  bearish  conv 0.41
-ALMR   news +0.00   +4.35%  vol 0.4x  no signal
-UTI    news +0.12   +2.17%  vol 0.8x  no signal
-TRLV   news +0.00   +3.35%  vol 0.5x  no signal
-PRM    news +0.00   -1.87%  vol 2.7x  no signal
-VOYG   news -0.04   +1.32%  vol 0.5x  no signal
-XE     news +0.00   +1.11%  vol 0.6x  no signal
-SHAZ   news +0.00   +8.18%  vol 0.4x  no signal
-BHF    news +0.00   -3.53%  vol 0.5x  no signal
-RH     news -0.36   -1.58%  vol 1.5x  bearish  conv 0.26
-SKYD   news +0.07   +1.19%  vol 1.0x  no signal
-TTWO   news -0.06   -0.70%  vol 0.4x  no signal
-ADNT   news +0.00   -3.58%  vol 0.5x  no signal
+AAPL   news -0.22   -1.08%  vol 0.6x  no signal
+MSFT   news +0.31   -1.19%  vol 0.7x  no signal
+NVDA   news -0.30   -2.57%  vol 0.7x  no signal
+AMZN   news +0.19   -0.54%  vol 0.5x  no signal
+GOOGL  news +0.00   -1.24%  vol 0.5x  no signal
+META   news -0.40   +0.55%  vol 0.6x  bearish  conv 0.24
+TSLA   news -0.03   +1.29%  vol 0.7x  no signal
+AMD    news +0.00   +3.80%  vol 0.5x  no signal
+NFLX   news -0.05   -1.20%  vol 0.7x  no signal
+PLTR   news +0.08   +1.49%  vol 0.4x  no signal
+ORKA   news +0.20   -3.35%  vol 0.9x  no signal
+IMNM   news -0.21   -0.68%  vol 1.3x  no signal
+SLS    news -0.57  -19.39%  vol 1.0x  bearish  conv 0.44
+ALMR   news +0.00   +6.14%  vol 0.5x  no signal
+UTI    news +0.07   -3.18%  vol 1.1x  no signal
+TRLV   news +0.00   +2.38%  vol 0.8x  no signal
+PRM    news +0.00   -3.84%  vol 4.0x  no signal
+VOYG   news +0.00   -2.63%  vol 0.7x  no signal
+XE     news +0.00   +2.16%  vol 0.8x  no signal
+SHAZ   news +0.00   +6.48%  vol 0.5x  no signal
+BHF    news +0.00   -2.00%  vol 0.7x  no signal
+RH     news -0.54   -1.77%  vol 1.3x  bearish  conv 0.35
+SKYD   news +0.00   +0.45%  vol 1.2x  no signal
+TTWO   news -0.05   -1.19%  vol 0.5x  no signal
+ADNT   news +0.00   -5.28%  vol 0.7x  no signal
 Done: 0 candidates, 0 alerts sent.
