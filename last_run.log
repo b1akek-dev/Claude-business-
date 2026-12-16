@@ -1,57 +1,37 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
-  skip ACI: The read operation timed out
-  skip GRAL: Expecting value: line 2 column 1 (char 2)
-  skip BBNX: Expecting value: line 2 column 1 (char 2)
-  skip OPI: Expecting value: line 2 column 1 (char 2)
-  skip MITK: The read operation timed out
-  skip EYE: Expecting value: line 2 column 1 (char 2)
-  skip FSLY: The read operation timed out
-  skip DIN: The read operation timed out
-  skip ABVX: no Nasdaq data for ABVX (info)
-  skip VYX: no Nasdaq data for VYX (info)
-  skip ZGN: The read operation timed out
-  skip SHG: The read operation timed out
+  skip GRAL: The read operation timed out
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.08   -0.70%  vol 0.1x  no signal
-MSFT   news +0.08   -0.16%  vol 0.1x  no signal
-NVDA   news +0.25   +2.55%  vol 0.2x  no signal
-AMZN   news +0.04   -1.50%  vol 0.1x  no signal
-GOOGL  news +0.00   -0.26%  vol 0.1x  no signal
-META   news -0.06   +1.45%  vol 0.1x  no signal
-TSLA   news +0.00   +0.06%  vol 0.1x  no signal
-AMD    news -0.21   +4.45%  vol 0.1x  no signal
-NFLX   news +0.00   +0.45%  vol 0.1x  no signal
-PLTR   news +0.00   -0.32%  vol 0.1x  no signal
-ABSI   news -0.19   -4.67%  vol 0.5x  no signal
-SLS    news -0.04   -4.22%  vol 0.2x  no signal
-RLAY   news +0.89   -1.67%  vol 0.1x  bullish  conv 0.53  <- candidate
-MANE   news +0.52   +0.45%  vol 0.2x  bullish  conv 0.32
-WOLF   news +0.20   +1.27%  vol 0.3x  no signal
-WRBY   news -0.06   -4.47%  vol 0.1x  no signal
-VIRT   news +0.00   -0.96%  vol 0.1x  no signal
-NET    news +0.41   +0.90%  vol 0.1x  bullish  conv 0.26
-ORCL   news +0.54   +4.04%  vol 0.3x  bullish  conv 0.37
-FUN    news +0.00   +0.70%  vol 0.1x  no signal
-BLMN   news +0.00   -0.88%  vol 0.1x  no signal
-OCUL   news +0.00   +1.74%  vol 0.1x  no signal
-GENI   news +0.25   -0.92%  vol 0.1x  no signal
-LMND   news +0.15   +0.50%  vol 0.1x  no signal
-
-======================================================================
-RLAY ▲ BULLISH  conviction 0.53  (news +0.89)
-Found via: market mover
-Price $22.43 (-1.7% today, -0.4σ; 5d +16.6%), volume 0.1x normal
-News:
-  [+0.50 upgrade] Analysts Just Made A Notable Upgrade To Their Relay Therapeutics, Inc. (NASDAQ:RLAY) Forecasts - Simply Wall St (Simply Wall St)
-    https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHZDX1VzeXlCZ1JzNThaWUd6dGdVNkdRZVRLd2FNQlFob0toamZKanYwUnh1M3FBM0x0SkREMFdjVzlzUFRfcVFkNEJ4Yk1nT1U1NGtINng2TW56eHZwS3RJbFY4NFJ4UjA0X2xXcHpqbEZGb1Y0Zk13eGZtU3U0WG1BeHVvbDhkRHdxZEpaeTFkTDFLVWJpTUJyX0wybExOVl9RSE1OT3R0N05zbUgxamw4Y0ltV1Z6dENiS1UtR0xqbDkwd1NhcEQxNVQwSjlWSWR0Y09xRm5KUElDZU9wWW0ydEpsX0XSAewBQVVfeXFMTjZ6SzBqeHVnTU9OaVlhM3NCZ2NXVThQRF9XMFpQa2lRSWlJRzBMVTZaeTZNS25iVkw4TW5LRnFSTXhLS1RlRTN0WlFWMFhKd2FWbTVrdDFDS1RlWmFuaFB2MDA2alNWMFB2UXdBa3VVU3pfSHVvRlZFQnJEVGZxSTdOS2YydDdMYmxwNTF6WHlwdFBnUXd0aElwUDlJVGUyRlBvQld5RFN4MlZZZWRwMDk5Y2lYV29HSkdxVGtSclphNUZ6ZWphSTN3VGRtS3BJeFowT2FyZWNrQjNGTHdlMUJjWnVaNzZ5R1NQUFE?oc=5
-  [+0.80 FDA approval] Relay Therapeutics (RLAY) Soars as FDA Opens Door to Faster Drug Approval - Yahoo Finance (Yahoo Finance)
-    https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjlodXJGekFzNVU0S3c1QVJSVC1FbzFzNUFUeXlKVXdpOUlmRmtBSmpscG9OMVFkTzdaeUROcUtDVHNXVXFDMUtoay1nTGNVcFJyN3FxZnhjSU51M1Q1RUZhdUZETU15WkFjSndKMU1UNVpKVkpPbmtFZXU5M0xjMmVEelRnS1NIeUgtV1Y3TGpYZk1LcEZUZkJn?oc=5
-  [+0.25 price up (news follows price)] Relay's 16.5% jump prices an oral answer to vascular malformations, and the FDA just blessed the shortcut - Quantisnow (Quantisnow)
-    https://news.google.com/rss/articles/CBMivwFBVV95cUxNa2phYkdZSEk0R0tBZDF0cUJjZ200QTVQd1RIOVJrTGl0MzRpWi1TOHA5ekJBR2FHcnBHVnBKVzJ3Y2dXRWhFN0ZWam1nMXdiZHZzZk04ckZsdVcyaF9Ib3hKNGNRdjIyeXJ2Z3VYS0E2TUpKc0NrQU9wa2NpV1RVMXFHTS1oaGFTMlp0ZE1oVXNnSDNrLUJSRWFHZUxfS0VhU1VTcnpCS0JPQk5ZOHFUYVNUOHl2Ym9VYnpjdkY2aw?oc=5
-Idea: Buy calls (or shares).
-  (no option suggestion: options data unavailable (The read operation timed out))
-! Volume is below normal: weak confirmation.
-Screen, not advice. Check the news yourself before trading.
-======================================================================
-Done: 1 candidates, 1 alerts sent.
+AAPL   news -0.08   -1.03%  vol 0.3x  no signal
+MSFT   news +0.08   -0.35%  vol 0.2x  no signal
+NVDA   news +0.24   +0.73%  vol 0.3x  no signal
+AMZN   news +0.04   -1.60%  vol 0.3x  no signal
+GOOGL  news +0.00   -0.73%  vol 0.2x  no signal
+META   news -0.06   +1.33%  vol 0.2x  no signal
+TSLA   news +0.00   -0.57%  vol 0.2x  no signal
+AMD    news -0.11   +6.31%  vol 0.3x  no signal
+NFLX   news +0.00   +0.29%  vol 0.2x  no signal
+PLTR   news +0.00   +1.54%  vol 0.2x  no signal
+ABSI   news -0.51   +0.82%  vol 0.8x  bearish  conv 0.31
+SLS    news -0.04   -3.82%  vol 0.3x  no signal
+RLAY   news +0.82   -0.92%  vol 0.2x  bullish  conv 0.49  <- candidate
+MANE   news +0.46   +0.21%  vol 0.3x  bullish  conv 0.28
+WOLF   news +0.19   -0.20%  vol 0.4x  no signal
+ACI    news -0.50   -2.25%  vol 0.3x  bearish  conv 0.33
+BBNX   news +0.05   -0.95%  vol 0.2x  no signal
+WRBY   news -0.06   -3.51%  vol 0.2x  no signal
+VIRT   news +0.00   +1.51%  vol 0.3x  no signal
+NET    news +0.35   +1.59%  vol 0.2x  no signal
+ORCL   news -0.23   +1.60%  vol 0.6x  no signal
+FUN    news +0.00   -0.47%  vol 0.2x  no signal
+BLMN   news +0.00   +0.99%  vol 0.2x  no signal
+EYE    news +0.00   +3.34%  vol 0.1x  no signal
+FSLY   news +0.00   +4.68%  vol 0.2x  no signal
+OCUL   news +0.00   -0.35%  vol 0.2x  no signal
+GENI   news +0.24   -3.95%  vol 0.1x  no signal
+LMND   news +0.14   +2.20%  vol 0.3x  no signal
+ABVX   news +0.00   -0.34%  vol 0.2x  no signal
+VYX    news +0.00   -0.36%  vol 0.1x  no signal
+ZGN    news +0.00   -4.82%  vol 0.5x  no signal
+  (RLAY already alerted bullish within 12h; skipping)
+Done: 1 candidates, 0 alerts sent.
