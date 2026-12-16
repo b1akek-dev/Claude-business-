@@ -1,37 +1,53 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
-  skip GRAL: The read operation timed out
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.08   -1.03%  vol 0.3x  no signal
-MSFT   news +0.08   -0.35%  vol 0.2x  no signal
-NVDA   news +0.24   +0.73%  vol 0.3x  no signal
-AMZN   news +0.04   -1.60%  vol 0.3x  no signal
-GOOGL  news +0.00   -0.73%  vol 0.2x  no signal
-META   news -0.06   +1.33%  vol 0.2x  no signal
-TSLA   news +0.00   -0.57%  vol 0.2x  no signal
-AMD    news -0.11   +6.31%  vol 0.3x  no signal
-NFLX   news +0.00   +0.29%  vol 0.2x  no signal
-PLTR   news +0.00   +1.54%  vol 0.2x  no signal
-ABSI   news -0.51   +0.82%  vol 0.8x  bearish  conv 0.31
-SLS    news -0.04   -3.82%  vol 0.3x  no signal
-RLAY   news +0.82   -0.92%  vol 0.2x  bullish  conv 0.49  <- candidate
-MANE   news +0.46   +0.21%  vol 0.3x  bullish  conv 0.28
-WOLF   news +0.19   -0.20%  vol 0.4x  no signal
-ACI    news -0.50   -2.25%  vol 0.3x  bearish  conv 0.33
-BBNX   news +0.05   -0.95%  vol 0.2x  no signal
-WRBY   news -0.06   -3.51%  vol 0.2x  no signal
-VIRT   news +0.00   +1.51%  vol 0.3x  no signal
-NET    news +0.35   +1.59%  vol 0.2x  no signal
-ORCL   news -0.23   +1.60%  vol 0.6x  no signal
-FUN    news +0.00   -0.47%  vol 0.2x  no signal
-BLMN   news +0.00   +0.99%  vol 0.2x  no signal
-EYE    news +0.00   +3.34%  vol 0.1x  no signal
-FSLY   news +0.00   +4.68%  vol 0.2x  no signal
-OCUL   news +0.00   -0.35%  vol 0.2x  no signal
-GENI   news +0.24   -3.95%  vol 0.1x  no signal
-LMND   news +0.14   +2.20%  vol 0.3x  no signal
-ABVX   news +0.00   -0.34%  vol 0.2x  no signal
-VYX    news +0.00   -0.36%  vol 0.1x  no signal
-ZGN    news +0.00   -4.82%  vol 0.5x  no signal
+AAPL   news -0.07   -0.97%  vol 0.4x  no signal
+MSFT   news +0.07   +0.04%  vol 0.3x  no signal
+NVDA   news +0.22   -0.48%  vol 0.4x  no signal
+AMZN   news +0.04   -1.84%  vol 0.4x  no signal
+GOOGL  news +0.00   -0.38%  vol 0.3x  no signal
+META   news +0.00   +0.91%  vol 0.3x  no signal
+TSLA   news +0.00   -1.42%  vol 0.3x  no signal
+AMD    news +0.35   +4.39%  vol 0.3x  bullish  conv 0.25
+NFLX   news +0.00   +0.79%  vol 0.4x  no signal
+PLTR   news +0.00   +0.72%  vol 0.3x  no signal
+ABSI   news -0.06   +6.93%  vol 1.1x  no signal
+SLS    news -0.04   -5.32%  vol 0.3x  no signal
+RLAY   news +0.79   -2.02%  vol 0.4x  bullish  conv 0.47  <- candidate
+MANE   news +0.43   -0.73%  vol 0.4x  bullish  conv 0.26
+WOLF   news +0.18   -1.61%  vol 0.5x  no signal
+ACI    news -0.46   -1.79%  vol 0.4x  bearish  conv 0.31
+GRAL   news +0.80   +9.20%  vol 1.2x  bullish  conv 0.66  <- candidate
+BBNX   news +0.04   -1.86%  vol 0.3x  no signal
+WRBY   news -0.37   -2.61%  vol 0.3x  bearish  conv 0.25
+VIRT   news +0.00   +2.16%  vol 0.4x  no signal
+NET    news +0.30   -0.29%  vol 0.3x  no signal
+ORCL   news +0.45   -0.46%  vol 0.7x  bullish  conv 0.27
+FUN    news +0.00   -4.07%  vol 0.3x  no signal
+BLMN   news +0.00   +0.99%  vol 0.3x  no signal
+EYE    news +0.00   +3.63%  vol 0.2x  no signal
+FSLY   news +0.00   +2.68%  vol 0.2x  no signal
+OCUL   news +0.00   -1.67%  vol 0.3x  no signal
+GENI   news +0.22   -4.29%  vol 0.2x  no signal
+LMND   news +0.13   +4.13%  vol 0.4x  no signal
+ABVX   news +0.00   -3.44%  vol 0.3x  no signal
+VYX    news +0.00   +0.37%  vol 0.2x  no signal
+ZGN    news +0.00   -4.01%  vol 0.7x  no signal
+
+======================================================================
+GRAL ▲ BULLISH  conviction 0.66  (news +0.80)
+Found via: market mover
+Price $95.00 (+9.2% today, +2.0σ; 5d -14.1%), volume 1.2x normal
+News:
+  [-0.35 target cut] TD Cowen cuts GRAIL stock price target to $150 on guide cut, keeps Buy - Investing.com India (Investing.com India)
+    https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVndNX1g5eGdadGNzMU1mU1NnUkgtTnpLT3doa0twVmU3cTk3bjA4M2tNU3hFaVE5NFpqUjNBelRJVTZIQ2ZENmlxaS1fU0hQOWVIUG5XSFlUd1JpeW9FWFUxa2ZoU2tuVi14OGdoUnVmN0J5NUM5V2NRc1RIM3FaM3hSRmVEcEprVDZsNEVTT3VxaVAwZEVWVUF2aUNYcFpyMmVubTk3YVFzbDF0STdWNnBSdmFfSTc2V2F0X3FibXFUTnNHZkM2Tw?oc=5
+  [+0.80 FDA approval] GRAIL’s Galleri Becomes First FDA-Approved Multi-Cancer Detection Test - TipRanks (TipRanks)
+    https://news.google.com/rss/articles/CBMivgFBVV95cUxOUkRYRnRQU3lGZUFYX0dlYV9kOGZuUDcyT0xrMVdTZl9idmJSM19mcGhJRGRjNkFqQm95bWNBanMwRlhBX01YLTd0NndISUxmbXBRYkNINHJjc0FJcGEwNks3TnBnZ1ljdjFrcXJwazItYVBjR3hnQ3FOSjZxcHdOeDQxODJYRElqMHdYMVdnUGpOWU5fWTdick9EY2lsakZOaXZ0TE1zaGphLW43MlNCSF9xRzVUN0ZqUDNEdjF3?oc=5
+  [+0.80 FDA approval] The FDA approved the first multi-cancer detection test in history, and GRAIL's stock still lost about $500 million - Quantisnow (Quantisnow)
+    https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWdLX2tfMVR1NGVLTXU2SGNPbzBoaEVzQS1sNWp0OXh0RlVhY0YtNGtuWldGbmhmUmxKRGJyZFkxSzlUVlRPeHl5SGtCRlJBZHY2bXdnQ2wxWVl5Z19sd1JlcTVzOWRYcGlpV1ZadDZCN3FfY3dtX0I0Z1hOeHFHRjJCRWE4bENBTTZjcHlYNkRZZVdJenI1VHRRT3dCTlRUd09LYUk0bFpoSFQ1WlM5bFRFYTFRVW1KRDlSbk9NS2JYQlhNZDFqNg?oc=5
+Idea: Buy calls (or shares).
+  (no option suggestion: no liquid call within 10% of the price under $600)
+Screen, not advice. Check the news yourself before trading.
+======================================================================
   (RLAY already alerted bullish within 12h; skipping)
-Done: 1 candidates, 0 alerts sent.
+Done: 2 candidates, 1 alerts sent.
