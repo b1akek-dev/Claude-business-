@@ -1,53 +1,53 @@
   AAPL news: Yahoo Finance: HTTP Error 429: Too Many Requests (skipping Yahoo Finance for the rest of this run)
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
 Scanning 50 symbols (40 from market discovery)
-AAPL   news -0.07   -0.97%  vol 0.4x  no signal
-MSFT   news +0.07   +0.04%  vol 0.3x  no signal
-NVDA   news +0.22   -0.48%  vol 0.4x  no signal
-AMZN   news +0.04   -1.84%  vol 0.4x  no signal
-GOOGL  news +0.00   -0.38%  vol 0.3x  no signal
-META   news +0.00   +0.91%  vol 0.3x  no signal
-TSLA   news +0.00   -1.42%  vol 0.3x  no signal
-AMD    news +0.35   +4.39%  vol 0.3x  bullish  conv 0.25
-NFLX   news +0.00   +0.79%  vol 0.4x  no signal
-PLTR   news +0.00   +0.72%  vol 0.3x  no signal
-ABSI   news -0.06   +6.93%  vol 1.1x  no signal
-SLS    news -0.04   -5.32%  vol 0.3x  no signal
-RLAY   news +0.79   -2.02%  vol 0.4x  bullish  conv 0.47  <- candidate
-MANE   news +0.43   -0.73%  vol 0.4x  bullish  conv 0.26
-WOLF   news +0.18   -1.61%  vol 0.5x  no signal
-ACI    news -0.46   -1.79%  vol 0.4x  bearish  conv 0.31
-GRAL   news +0.80   +9.20%  vol 1.2x  bullish  conv 0.66  <- candidate
-BBNX   news +0.04   -1.86%  vol 0.3x  no signal
-WRBY   news -0.37   -2.61%  vol 0.3x  bearish  conv 0.25
-VIRT   news +0.00   +2.16%  vol 0.4x  no signal
-NET    news +0.30   -0.29%  vol 0.3x  no signal
-ORCL   news +0.45   -0.46%  vol 0.7x  bullish  conv 0.27
-FUN    news +0.00   -4.07%  vol 0.3x  no signal
-BLMN   news +0.00   +0.99%  vol 0.3x  no signal
-EYE    news +0.00   +3.63%  vol 0.2x  no signal
-FSLY   news +0.00   +2.68%  vol 0.2x  no signal
-OCUL   news +0.00   -1.67%  vol 0.3x  no signal
-GENI   news +0.22   -4.29%  vol 0.2x  no signal
-LMND   news +0.13   +4.13%  vol 0.4x  no signal
-ABVX   news +0.00   -3.44%  vol 0.3x  no signal
-VYX    news +0.00   +0.37%  vol 0.2x  no signal
-ZGN    news +0.00   -4.01%  vol 0.7x  no signal
+AAPL   news +0.16   -0.94%  vol 0.4x  no signal
+MSFT   news +0.00   +0.24%  vol 0.4x  no signal
+NVDA   news +0.20   +0.47%  vol 0.5x  no signal
+AMZN   news +0.03   -1.12%  vol 0.4x  no signal
+GOOGL  news +0.00   -0.02%  vol 0.4x  no signal
+META   news +0.00   +1.37%  vol 0.4x  no signal
+TSLA   news +0.12   -1.20%  vol 0.4x  no signal
+AMD    news +0.69   +5.10%  vol 0.4x  bullish  conv 0.46  <- candidate
+NFLX   news +0.00   +1.43%  vol 0.5x  no signal
+PLTR   news +0.00   +1.10%  vol 0.4x  no signal
+ABSI   news +0.26  +13.87%  vol 1.5x  no signal
+SLS    news -0.03   -4.57%  vol 0.4x  no signal
+RLAY   news +0.69   -1.21%  vol 0.5x  bullish  conv 0.41
+MANE   news +0.38   -1.18%  vol 0.4x  bullish  conv 0.23
+WOLF   news +0.16   +0.74%  vol 0.5x  no signal
+ACI    news +0.00   +0.28%  vol 0.6x  no signal
+GRAL   news +0.99  +13.21%  vol 1.5x  bullish  conv 0.80  <- candidate
+BBNX   news +0.04   -0.17%  vol 0.4x  no signal
+WRBY   news -0.34   -1.33%  vol 0.5x  no signal
+VIRT   news +0.00   +2.68%  vol 0.5x  no signal
+NET    news +0.28   -0.54%  vol 0.4x  no signal
+ORCL   news +0.55   -0.56%  vol 0.9x  bullish  conv 0.33
+FUN    news +0.00   -1.63%  vol 0.4x  no signal
+BLMN   news +0.00   +2.75%  vol 0.3x  no signal
+EYE    news +0.00   +5.65%  vol 0.3x  no signal
+FSLY   news +0.00   +2.34%  vol 0.3x  no signal
+OCUL   news +0.00   -2.64%  vol 0.3x  no signal
+GENI   news +0.20   -3.61%  vol 0.3x  no signal
+LMND   news +0.12   +4.58%  vol 0.5x  no signal
+ABVX   news +0.00   -4.34%  vol 0.3x  no signal
+VYX    news +0.00   +0.62%  vol 0.3x  no signal
+ZGN    news +0.00   -6.00%  vol 0.9x  no signal
+  (GRAL already alerted bullish within 12h; skipping)
 
 ======================================================================
-GRAL ▲ BULLISH  conviction 0.66  (news +0.80)
-Found via: market mover
-Price $95.00 (+9.2% today, +2.0σ; 5d -14.1%), volume 1.2x normal
+AMD ▲ BULLISH  conviction 0.46  (news +0.69)
+Price $437.01 (+5.1% today, +0.8σ; 5d -0.2%), volume 0.4x normal
 News:
-  [-0.35 target cut] TD Cowen cuts GRAIL stock price target to $150 on guide cut, keeps Buy - Investing.com India (Investing.com India)
-    https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVndNX1g5eGdadGNzMU1mU1NnUkgtTnpLT3doa0twVmU3cTk3bjA4M2tNU3hFaVE5NFpqUjNBelRJVTZIQ2ZENmlxaS1fU0hQOWVIUG5XSFlUd1JpeW9FWFUxa2ZoU2tuVi14OGdoUnVmN0J5NUM5V2NRc1RIM3FaM3hSRmVEcEprVDZsNEVTT3VxaVAwZEVWVUF2aUNYcFpyMmVubTk3YVFzbDF0STdWNnBSdmFfSTc2V2F0X3FibXFUTnNHZkM2Tw?oc=5
-  [+0.80 FDA approval] GRAIL’s Galleri Becomes First FDA-Approved Multi-Cancer Detection Test - TipRanks (TipRanks)
-    https://news.google.com/rss/articles/CBMivgFBVV95cUxOUkRYRnRQU3lGZUFYX0dlYV9kOGZuUDcyT0xrMVdTZl9idmJSM19mcGhJRGRjNkFqQm95bWNBanMwRlhBX01YLTd0NndISUxmbXBRYkNINHJjc0FJcGEwNks3TnBnZ1ljdjFrcXJwazItYVBjR3hnQ3FOSjZxcHdOeDQxODJYRElqMHdYMVdnUGpOWU5fWTdick9EY2lsakZOaXZ0TE1zaGphLW43MlNCSF9xRzVUN0ZqUDNEdjF3?oc=5
-  [+0.80 FDA approval] The FDA approved the first multi-cancer detection test in history, and GRAIL's stock still lost about $500 million - Quantisnow (Quantisnow)
-    https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWdLX2tfMVR1NGVLTXU2SGNPbzBoaEVzQS1sNWp0OXh0RlVhY0YtNGtuWldGbmhmUmxKRGJyZFkxSzlUVlRPeHl5SGtCRlJBZHY2bXdnQ2wxWVl5Z19sd1JlcTVzOWRYcGlpV1ZadDZCN3FfY3dtX0I0Z1hOeHFHRjJCRWE4bENBTTZjcHlYNkRZZVdJenI1VHRRT3dCTlRUd09LYUk0bFpoSFQ1WlM5bFRFYTFRVW1KRDlSbk9NS2JYQlhNZDFqNg?oc=5
+  [+0.25 price up (news follows price)] AMD Jumps 6% on Report of Expanded China Chip Sales Under Trump - GuruFocus (GuruFocus)
+    https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHNnRlBtLVdEaW1jalhpT1pvMmpJZXd6bWdibE5sdjJkT1M5RWl1WC1xZzc4aUZmQWllVk9ucVRvQU14SlZtVVA0Ri1hTEk3MWJ4S3A0dnFObXRJVFFabnF5MktReGtKRnRQN1Fhd1JPRk9rSDVfUlg0RXdXUG9uNWlYRV8xMktmZU5fa0pwbFdDMEFnQ0lacTRjeDR1M0VzY09n?oc=5
+  [+0.25 partnership] AMD jumps as chip-export optimism and new enterprise AI partnership lift sentiment - Quiver Quantitative (Quiver Quantitative)
+    https://news.google.com/rss/articles/CBMitgFBVV95cUxNLW9PWEtHalJGcUI4cW5xV2RPZGNsZ04tR1lBZWJ1ZmRSSzR4UVdvT21uSzB5ZTJvZ0h4dnE3UmhnTUZ5ZlMtSWJHUlJOdzJJeXRWbFRVaWg2V2pkb2VuLUtNTGJUVjRUbXNrVXNqN05TZ1hJMFN2MW41ejdKVmdjbkN0R0JVQjktZ0RrYTRIdG9FbHlnakROblR1V3V1b0JvWVhRb2NwcVZUOUsta2dGTW4wOGhYdw?oc=5
+  [+0.25 price up (news follows price)] AMD Rises 5% as Semiconductor Stocks Rally on China Chip Hopes - grafa.com (grafa.com)
+    https://news.google.com/rss/articles/CBMinAFBVV95cUxPb25PTWkyUnlEVXhKV2ppZDJDc2ZVQVF3RHB4ZmM0aTBIcGJLeHBYUHN2MXhzbngxejFnWFh1Y011RmkySUlGbmJQYnZYM1hpeWhIN1RXSUFIV2tFc1lscWFCUzVxaWw3Wlc3UzZhUlhURUhRT0EwemVBR1p0SjRxSExlTlU0eDRKNDNidGtnQkFDcV9PZGgxTE56WV8?oc=5
 Idea: Buy calls (or shares).
-  (no option suggestion: no liquid call within 10% of the price under $600)
+  (no option suggestion: no liquid call within 10% of the price under $600 (cheapest $1958))
+! Volume is below normal: weak confirmation.
 Screen, not advice. Check the news yourself before trading.
 ======================================================================
-  (RLAY already alerted bullish within 12h; skipping)
 Done: 2 candidates, 1 alerts sent.
