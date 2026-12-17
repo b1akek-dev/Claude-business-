@@ -41,3 +41,16 @@
   2. Hire a Mexican-national guide through a Mexican company.
   3. Form your own Mexican company and get a work visa for yourself (slow and expensive).
 - Before either: talk to a Mexican attorney. The guide-licensing sources found so far are weak.
+
+## Lead: friend's insurance setup (~$130/vehicle/month, renters bring their own insurance)
+If this is real commercial rental coverage, it's **much cheaper than my estimate** (~$1.6k/yr vs ~$6k) and improves the margin by ~$3–4k/yr per truck. Before copying it, ask your friend:
+1. **Who is the insurer or broker?** Call them first.
+2. **Is it a commercial policy that lists rental to the public as the use?** A personal auto policy almost always excludes renting the vehicle out, so a claim would likely be denied.
+3. **Has he had a claim yet, and did they pay?** An untested policy is a guess.
+4. **What do his customers do with the vehicles?** Pavement only, or dirt roads?
+
+Risks of the "renters bring their own insurance" model:
+- Many personal policies **exclude off-road use** or **don't cover vehicles rented from individuals or small businesses**. Collect each renter's declarations page and confirm before handing over keys.
+- **Tourists** (out-of-state or international) often have no usable coverage. Offer or require a supplemental policy, or decline them.
+- **Renters' insurance doesn't cover your mistakes.** If your brakes fail or your maintenance was bad, they sue you, and only *your* liability policy responds.
+- **It's worthless in Mexico.** Baja always needs a Mexican policy.
