@@ -1,19 +1,2 @@
-  market screener unavailable: The read operation timed out
-  skip AAPL: The read operation timed out
-  skip MSFT: The read operation timed out
-  skip NVDA: The read operation timed out
-  skip AMZN: The read operation timed out
-  skip GOOGL: The read operation timed out
-  skip META: The read operation timed out
-  skip TSLA: The read operation timed out
-  skip AMD: The read operation timed out
-  skip NFLX: The read operation timed out
-  skip PLTR: The read operation timed out
-  skip IVA: The read operation timed out
-  skip FRHC: The read operation timed out
-  skip TE: The read operation timed out
-  skip MDLN: The read operation timed out
-  skip CADL: The read operation timed out
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
-Scanning 15 symbols (5 from market discovery)
-Done: 0 candidates, 0 alerts sent.
+Market closed (Thu 16:15 ET); nothing to do.
