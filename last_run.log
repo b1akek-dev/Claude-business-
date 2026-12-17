@@ -9,9 +9,8 @@
   skip AMD: The read operation timed out
   skip NFLX: The read operation timed out
   skip PLTR: The read operation timed out
-  skip AREC: The read operation timed out
-  skip CLBT: The read operation timed out
-  skip SMR: The read operation timed out
+  skip YSWY: The read operation timed out
+  skip MTN: The read operation timed out
 (no config.json; using defaults. Copy config.example.json to config.json to customize.)
-Scanning 13 symbols (3 from market discovery)
+Scanning 12 symbols (2 from market discovery)
 Done: 0 candidates, 0 alerts sent.
