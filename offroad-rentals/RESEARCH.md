@@ -102,3 +102,33 @@ _Researched 2026-12-17. Prices come from booking sites and listings, so check th
 - Insurance: [Leavitt off-road rental guide](https://www.leavitt.com/lrh/blog/the-business-owners-guide-to-off-road-vehicle-rental-insurance), [Prime Insurance ATV rental](https://www.primeis.com/product-lines/commercial-liability/atv-rental-insurance/), [X Insurance](https://www.xinsurance.com/risk-class/atv-rental-insurance/)
 - Mexico: [State Dept Mexico advisory](https://travel.state.gov/en/international-travel/travel-advisories/mexico.html?os=avdF), [Fox News on Level 3 states, Jun 2026](https://www.foxnews.com/travel/americans-warned-popular-travel-routes-this-summer-could-carry-crime-kidnapping-risks), [Baja Bound rentals](https://bajabound.com/before/permits/mexicocarrentals), [Auto Rental News: fleets into Mexico](https://www.autorentalnews.com/articles/expanding-your-rental-fleet-to-cross-into-mexico), [Mexpro rental to Mexico](https://www.mexpro.com/blog/drive-rental-car-mexico/), [Airbnb: Mexico guide credentials](https://www.airbnb.com/help/article/4070), [Expat Focus: work permits](https://www.expatfocus.com/mexico/guide/mexico-work-permits-and-working-legally)
 - Routes: [Laguna Hanson (onX)](https://www.onxmaps.com/offroad/trails/mx/baja-california/laguna-hanson-route), [Expedition Portal: Viva Baja](https://expeditionportal.com/viva-baja/), [National Geographic: Baja off-roading](https://www.nationalgeographic.com/travel/article/baja-california-offroading-adventure-mexico)
+
+## 8. Update: rentals only, run alongside the tile business, loan-funded
+
+_Added after you said: rentals only, keep the tile company, low capital, likely loans. Every number here is my **estimate**. Check the loan rates with a real lender._
+
+### The debt math is the problem
+
+| | Cheaper rig (used Tacoma/4Runner + light build) | Full rig (Wrangler/4Runner + full build) |
+|---|---|---|
+| All-in cost, 100% financed | ~$35k | ~$50k |
+| Payment @ ~9%, 60 mo | **~$727/mo (~$8.7k/yr)** | **~$1,038/mo (~$12.5k/yr)** |
+| Gross @ 120 nights × $175 | ~$21k | ~$21k–$27k |
+| Operating costs (~50%; insurance, repairs, tires, cleaning, fees) | ~$10.5k | ~$11–13k |
+| **Left after loan payment** | **~$2k/yr** | **~$0 or negative** |
+
+So one fully financed rig roughly breaks even in year 1. You keep building equity in the truck, but a bad month (a blown transmission, or a summer with no bookings) comes out of your pocket or your tile income. **Don't finance a premium build.** Buy a cheap, reliable, boring rig.
+
+### Lower-capital ways to start (ranked)
+
+1. **Rent camp kits, not trucks (~$5k–$10k).** Rent rooftop tents, fridges, recovery gear and a curated route plus campsite package to people who already own 4x4s. A lot of San Diego locals and visitors have the truck but not the setup. The liability is much lower because they drive their own vehicle, and it tests whether your routes sell. You can likely fund it without a loan, or with a small one.
+2. **One cheap rig, financed (~$30k–$35k).** A used Tacoma or 4Runner with a modest build. Weekend-heavy rentals fit around weekday tile work. Use a lockbox or self check-in, and pay a cleaner per turnover.
+3. **Manage other people's rigs (near $0 capital).** Owners of built-out overland rigs that sit idle hand them to you to rent out, and you take 25–40%. The catch is that their insurance and your contracts have to allow dirt roads, which is the same insurance problem as before.
+4. **Dual-use work truck (be careful).** Buying one truck that does tile work on weekdays and gets rented on weekends sounds efficient. But tools in the bed, work wear, and commercial insurance covering both uses make it messy. Ask your broker before trying it.
+
+### Loan guardrails
+
+- **Keep it separate from the tile company.** Use a new LLC with its own bank account. Don't put tile-business assets up as collateral. A rollover lawsuit or a defaulted truck loan shouldn't be able to reach your main income.
+- **Expect a personal guarantee anyway.** New businesses almost always need one, so you're personally on the hook regardless.
+- **Options to price out:** an SBA microloan (up to $50k, through local nonprofit lenders), a credit-union auto loan (usually the cheapest), or equipment financing. A personal auto loan plus a commercial rental use may break the loan or insurance terms, so disclose the use up front.
+- **Order of operations is unchanged:** insurance quote → demand test → loan. Don't borrow until a broker has quoted dirt-road rental coverage.
