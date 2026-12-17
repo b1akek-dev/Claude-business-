@@ -132,3 +132,31 @@ So one fully financed rig roughly breaks even in year 1. You keep building equit
 - **Expect a personal guarantee anyway.** New businesses almost always need one, so you're personally on the hook regardless.
 - **Options to price out:** an SBA microloan (up to $50k, through local nonprofit lenders), a credit-union auto loan (usually the cheapest), or equipment financing. A personal auto loan plus a commercial rental use may break the loan or insurance terms, so disclose the use up front.
 - **Order of operations is unchanged:** insurance quote → demand test → loan. Don't borrow until a broker has quoted dirt-road rental coverage.
+
+## 9. Vehicle choice and route lineup (with $5k cash in)
+
+### FJ Cruiser vs XJ, and what I'd actually buy
+
+| Vehicle | Rough used price (verify locally) | Verdict for **renting to strangers** |
+|---|---|---|
+| Jeep Cherokee XJ (97–01) | $5k–$15k, and clean ones are no longer cheap | **No.** It's 25+ years old with a weak roof structure, no stability control and dated airbags. When something breaks on a renter, a lawyer asks why you rented out a 25-year-old Jeep. Commercial insurers may also refuse it or charge more because of its age. Great personal toy, bad rental. |
+| Toyota FJ Cruiser (07–14) | High. It holds value like a collectible. | Reliable, but you pay a "cool tax." Poor rear visibility and a cramped back seat. It probably blows the $5k-down budget. |
+| **4th-gen 4Runner (03–09)** | ~$10k–$15k for higher miles | **Best pick.** Bulletproof V6, real low range, huge parts supply, roomy for 2 and gear. |
+| **Lexus GX470 (03–09)** | Similar or lower | **Equal best pick.** Land Cruiser Prado underneath, with a V8 and more comfort. Watch for cooling-system issues. |
+
+**Budget (estimate):** truck $12k + mechanical refresh (timing belt, cooling, brakes, suspension, fluids) $2.5k + tires and a mild lift $2k + RTT $2k + fridge/power $1k + kitchen, recovery gear and an inReach $1.5k ≈ **$21k**. That's $5k down and a **~$16k loan, about $330/mo** at ~9% over 60 months. **Buy one truck, not two.**
+
+### Route lineup: "4 seasons, 1 truck"
+
+You're right to offer more routes. They cost you scouting time, not capital. But **launch with 4 well-scouted routes, not 15.** Every route needs GPX, campsite pins, fuel and water notes, cell-coverage notes, a bail-out plan and a seasonal-closure check.
+
+| Route | Type | Best months | Notes |
+|---|---|---|---|
+| Anza-Borrego: Fish Creek Wash → Split Mountain / Wind Caves | Desert | Oct–Apr | Sandy wash, easy 4x4. Classic first trip. |
+| Anza-Borrego: Blair Valley → Font's Point sunset | Desert | Oct–Apr | Primitive camping and pictograph hike. Most "Instagrammable." |
+| Mount Laguna: Kitchen Creek / Pine Creek dispersed | Mountain | Apr–Nov | Graded dirt at ~5,800 ft. **No wood or charcoal fires at dispersed sites in Cleveland NF.** Pitch it as stargazing plus a camp stove. |
+| Big Bear / Holcomb Valley (San Bernardino NF) | Mountain | May–Oct | ~2.5 hr drive. A summer anchor when the desert is too hot. Check fire restrictions. |
+
+Desert in winter plus mountains in summer covers most of the calendar and solves part of the seasonality problem.
+
+**Rule for renters:** easy, graded or wash routes only. No rock crawling. Put it in writing, in the contract and the route guide, and back it with a GPS tracker on the truck.
