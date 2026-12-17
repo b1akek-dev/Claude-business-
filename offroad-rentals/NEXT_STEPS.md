@@ -32,3 +32,12 @@
 - Spreadsheet of per-truck numbers (loan, insurance, utilization scenarios)
 - Route guide template / sample Anza-Borrego route package
 - Landing page for the demand test
+
+## Baja expansion: do you need someone with a Mexican passport? (answered 2026-12-17)
+**Not exactly. It depends which Baja product you mean.**
+- **Self-drive (renters take your truck to Baja):** no Mexican partner needed. You need Mexican-issued insurance (bought through a broker like Baja Bound), a written permission letter from your LLC, and your US policy must allow Mexico travel. Renters need passports and an FMM tourist permit for trips past the border zone. The Baja peninsula generally doesn't need a vehicle import permit (TIP). Verify all of this before offering it. This is the easy, low-cost Baja option.
+- **Guided trips (you or your staff leading tours in Mexico):** a passport alone doesn't solve it. What matters is legal authorization to work and to run a tourism business in Mexico. Options, best first:
+  1. **Partner with an existing licensed Mexican tour operator.** They handle guides and permits; you supply the trucks and customers.
+  2. Hire a Mexican-national guide through a Mexican company.
+  3. Form your own Mexican company and get a work visa for yourself (slow and expensive).
+- Before either: talk to a Mexican attorney. The guide-licensing sources found so far are weak.
